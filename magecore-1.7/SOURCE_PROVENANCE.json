@@ -1,0 +1,173 @@
+{
+  "prepared_date": "2026-11-28",
+  "source_archive_label": "MageCore.zip",
+  "source_archive_bytes": 39219270,
+  "source_archive_sha256": "b4cf12995b67fda8626a02ca3333b2a610d6981d8f6e2d2fbb16551282eb506a",
+  "source_declared_version": "0.1.7-prealpha",
+  "source_contract_id": "OSG-3",
+  "package_status": "SANITIZED_SOURCE_SUBSET_NOT_OPERATIONALLY_VALIDATED",
+  "retained_original_files": 21,
+  "original_file_members": 86,
+  "excluded_file_members": 65,
+  "excluded_categories": {
+    "Local inventories and generated state": 12,
+    "Machine-specific configuration": 3,
+    "Pilot code, fixtures, outputs and nested backup": 33,
+    "Source-specific utilities": 9,
+    "Compiled caches": 8
+  },
+  "modified_retained_files": [
+    {
+      "file": "docs/MINING_PROTOCOL.md",
+      "change": "Remove workspace-specific wording or unnecessary attribution chronology; technical distinctions and unresolved status retained."
+    },
+    {
+      "file": "docs/MAGE_CORE.md",
+      "change": "Remove workspace-specific wording or unnecessary attribution chronology; technical distinctions and unresolved status retained."
+    },
+    {
+      "file": "adapters/codex/mage-core/SKILL.md",
+      "change": "Remove workspace-specific wording or unnecessary attribution chronology; technical distinctions and unresolved status retained."
+    },
+    {
+      "file": "TODO.md",
+      "change": "Remove workspace-specific wording or unnecessary attribution chronology; technical distinctions and unresolved status retained."
+    },
+    {
+      "file": "README.md",
+      "change": "Replace local-project history and private paths with a subset-specific, unconfigured guide and explicit validation limits."
+    }
+  ],
+  "retained_files": [
+    {
+      "path": "AGENTS.md",
+      "source_sha256": "1186adfe777b44861341186493f365269b20bbe710bd4637fbd05662e4112a92",
+      "packaged_sha256": "1186adfe777b44861341186493f365269b20bbe710bd4637fbd05662e4112a92",
+      "unchanged": true
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "5e306b14ce54a326f7b7dda01b8288193cab609116b7293dc491a7fcc7b79b24",
+      "packaged_sha256": "b9cd9bb69a804d370997b4c7d547df72abb7c96b3d1e09d0029b6375f003bc7e",
+      "unchanged": false
+    },
+    {
+      "path": "TODO.md",
+      "source_sha256": "b1d311598597e70e9054c0de0305632bcc36b1f6dc6d6e178640a495df01a21e",
+      "packaged_sha256": "5e037ff5ae3e588448aeaa6ac4821432f639741eeaa109549842bef2d134d6df",
+      "unchanged": false
+    },
+    {
+      "path": "adapters/codex/mage-core/SKILL.md",
+      "source_sha256": "98c103399d2c701c52b15e0b91ce0338ede280a954140155c07426d4d8d4f325",
+      "packaged_sha256": "23e0294a1ad4b50ebd6c5332adfcbc53d96974cc14adac51ee5c1a6e507d5d01",
+      "unchanged": false
+    },
+    {
+      "path": "adapters/codex/mage-core/agents/openai.yaml",
+      "source_sha256": "7fe0e5fbbbae621f3e8b5fe2c9ce5b775890d8ed7903a1eb3fc56cd4cbcc5f17",
+      "packaged_sha256": "7fe0e5fbbbae621f3e8b5fe2c9ce5b775890d8ed7903a1eb3fc56cd4cbcc5f17",
+      "unchanged": true
+    },
+    {
+      "path": "adapters/codex/mage-core/references/operating-contract.md",
+      "source_sha256": "b950914aaa82305cf1b3f47bca537e90840f0a6ba1a6b0c6e4612ab19f82a705",
+      "packaged_sha256": "b950914aaa82305cf1b3f47bca537e90840f0a6ba1a6b0c6e4612ab19f82a705",
+      "unchanged": true
+    },
+    {
+      "path": "docs/MAGE_CORE.md",
+      "source_sha256": "f15f9f33b2e3bbd078117021536869cfabb5385a4101a0b5e875894ce903883e",
+      "packaged_sha256": "3a94f56fbcb9fcb036fd3acaf9f5bcc3280d94beb046c9ac2e2a2abb056a1246",
+      "unchanged": false
+    },
+    {
+      "path": "docs/MINING_PROTOCOL.md",
+      "source_sha256": "793e1d93a42a9c062e7d6eb63d9234bcb2f22edce3db457515c291297486c737",
+      "packaged_sha256": "f1171620f7b1880d5b5a21a8b189760fa57605031321f673e02c557cf9ae671c",
+      "unchanged": false
+    },
+    {
+      "path": "docs/OSG3_CONTRACT.md",
+      "source_sha256": "0ece3fb43a8b55a7bd9f0047868510697c7efd94fdf316130a2a34a49be4a224",
+      "packaged_sha256": "0ece3fb43a8b55a7bd9f0047868510697c7efd94fdf316130a2a34a49be4a224",
+      "unchanged": true
+    },
+    {
+      "path": "docs/PORTABILITY.md",
+      "source_sha256": "08ffbf4f904a149254326bf6d419b50bc87aceab267c615bf3728bce4f275be0",
+      "packaged_sha256": "08ffbf4f904a149254326bf6d419b50bc87aceab267c615bf3728bce4f275be0",
+      "unchanged": true
+    },
+    {
+      "path": "mage-core.json",
+      "source_sha256": "d5ad9cdf0dbbe51a5346a95e85859c26b0f8a22207695533735955885d1e7972",
+      "packaged_sha256": "d5ad9cdf0dbbe51a5346a95e85859c26b0f8a22207695533735955885d1e7972",
+      "unchanged": true
+    },
+    {
+      "path": "schemas/mage-project.schema.json",
+      "source_sha256": "e92e4f2abc312ef57361038500b788702cfef3064bd053e57cb80728b7819014",
+      "packaged_sha256": "e92e4f2abc312ef57361038500b788702cfef3064bd053e57cb80728b7819014",
+      "unchanged": true
+    },
+    {
+      "path": "templates/mage-project.json",
+      "source_sha256": "38d2215a9c88152e579881be250b093068ee1911e02febb65b1595a1d5b3926f",
+      "packaged_sha256": "38d2215a9c88152e579881be250b093068ee1911e02febb65b1595a1d5b3926f",
+      "unchanged": true
+    },
+    {
+      "path": "tools/Attach-MageCore.ps1",
+      "source_sha256": "07066ded58bbe96cc53f6efc96459ab17c9511d0c6b37fefec86eb0b83d319f5",
+      "packaged_sha256": "07066ded58bbe96cc53f6efc96459ab17c9511d0c6b37fefec86eb0b83d319f5",
+      "unchanged": true
+    },
+    {
+      "path": "tools/Install-CodexSkill.ps1",
+      "source_sha256": "1691770f75b887114c42ccc45e6bbf89662ec8b4990f584e29a38c1b8fd01250",
+      "packaged_sha256": "1691770f75b887114c42ccc45e6bbf89662ec8b4990f584e29a38c1b8fd01250",
+      "unchanged": true
+    },
+    {
+      "path": "tools/Invoke-CorpusInventory.ps1",
+      "source_sha256": "4c8b125ce361d782e87bc71820c585254cc5b73631e9b4b14cd946fb8c3e117f",
+      "packaged_sha256": "4c8b125ce361d782e87bc71820c585254cc5b73631e9b4b14cd946fb8c3e117f",
+      "unchanged": true
+    },
+    {
+      "path": "tools/Invoke-StreamingCorpusInventory.ps1",
+      "source_sha256": "33d9434fb494d06c640f3df513de80dd3ecaa4c121f63ce1148beee30b182042",
+      "packaged_sha256": "33d9434fb494d06c640f3df513de80dd3ecaa4c121f63ce1148beee30b182042",
+      "unchanged": true
+    },
+    {
+      "path": "tools/Test-MageCore.ps1",
+      "source_sha256": "3d86bae5fbf695184da3f5271b5d522882582bd694a5705aae9f4b3d29feed0c",
+      "packaged_sha256": "3d86bae5fbf695184da3f5271b5d522882582bd694a5705aae9f4b3d29feed0c",
+      "unchanged": true
+    },
+    {
+      "path": "tools/audit_existing_classification.py",
+      "source_sha256": "10e2f139670511eac6a9f633973cf22533d5ddb5a3026556b577fb5c692e0b63",
+      "packaged_sha256": "10e2f139670511eac6a9f633973cf22533d5ddb5a3026556b577fb5c692e0b63",
+      "unchanged": true
+    },
+    {
+      "path": "tools/audit_inventory.py",
+      "source_sha256": "25a032276acbd9c458639c1803e57359dfcb1a0aec754b5cd3f23ee6de360b43",
+      "packaged_sha256": "25a032276acbd9c458639c1803e57359dfcb1a0aec754b5cd3f23ee6de360b43",
+      "unchanged": true
+    },
+    {
+      "path": "tools/validate_mining_config.py",
+      "source_sha256": "b96919d4d58abf4c8cee9a66b7b9a520ffce3c5d06e9e375648e441185fc474a",
+      "packaged_sha256": "b96919d4d58abf4c8cee9a66b7b9a520ffce3c5d06e9e375648e441185fc474a",
+      "unchanged": true
+    }
+  ],
+  "private_ledger_packaged": false,
+  "source_tools_executed": false,
+  "approval_scope": "Sanitize a separate core subset, preserve originals, exclude private/local material, perform bounded static checks and provide a new ZIP.",
+  "proof_limit": "Source identity and bounded sanitization checks do not establish anonymity, admission, compatibility, security enforcement or runtime behavior."
+}

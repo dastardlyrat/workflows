@@ -1,0 +1,36 @@
+{
+  "schema_version": "0.1",
+  "core_id": "mage-core",
+  "name": "Meta Amorphous Guarded Environment Gestalt",
+  "short_name": "MAGE",
+  "version": "0.1.7-prealpha",
+  "contract": {
+    "id": "OSG-3",
+    "name": "Overlay System Gestalt",
+    "suffix": "3",
+    "suffix_meaning_status": "USER_DECLARED",
+    "suffix_meaning": {
+      "mode": "MULTIVALENT",
+      "meanings": [
+        "third build where the OSG expert-system identity held",
+        "third OS in the DOS-Windows-OS/2 lineage"
+      ],
+      "distinctness": "completely unique disparate system",
+      "technical_mapping_status": "UNRESOLVED"
+    },
+    "path": "docs/OSG3_CONTRACT.md",
+    "acronym_expansion_status": "USER_DECLARED"
+  },
+  "authority_model": "advisory-model-deterministic-enforcement",
+  "attachment_schema": "schemas/mage-project.schema.json",
+  "codex_skill": "adapters/codex/mage-core",
+  "mining_protocol": "docs/MINING_PROTOCOL.md",
+  "tools": {
+    "attach": "tools/Attach-MageCore.ps1",
+    "core_validation": "tools/Test-MageCore.ps1",
+    "mining_preflight": "tools/validate_mining_config.py",
+    "physical_inventory": "tools/Invoke-CorpusInventory.ps1",
+    "inventory_audit": "tools/audit_inventory.py",
+    "existing_classification_audit": "tools/audit_existing_classification.py"
+  }
+}

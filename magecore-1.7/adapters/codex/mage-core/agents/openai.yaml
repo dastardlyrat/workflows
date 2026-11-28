@@ -1,0 +1,4 @@
+interface:
+  display_name: "MAGE Core"
+  short_description: "Guarded OSG-3 project environment workflow"
+  default_prompt: "Use $mage-core to attach or operate this project inside a guarded OSG-3 MAGE environment."

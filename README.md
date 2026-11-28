@@ -9,6 +9,7 @@ Reusable procedures and small tools for acquiring data, preserving exact source 
 | Generic data acquisition | Plan a bounded collection, preserve raw captures, track provenance and derivatives, handle gaps, and validate delivery. Includes seven blank JSON templates. | [Guide](data-acquisition/README.md) |
 | Callable source extraction | Extract and independently verify all 1,138 lines of the supplied callable-registry source without executing its JavaScript. Retains the explicit source profile and historical coverage partitions. | [Guide](callable-registry/extraction/README.md) |
 | Callable registry integration | Register local factories, create and clone callable instances with owned state, and rebuild a locally produced descriptor. Includes the ES module and a runnable example. | [Guide](callable-registry/integration/README.md) |
+| MAGE Core sanitized subset | Inspect the source-declared 0.1.7-prealpha contracts, attachment template, adapter and general tools in an unconfigured, sanitized core subset. | [Guide](magecore-1.7/README.md) |
 
 These workflows can be used independently. The extraction workflow is bound to the supplied source profile; adapting it to another source requires an agreed profile and rules.
 
@@ -21,6 +22,7 @@ These workflows can be used independently. The extraction workflow is bound to t
 ├── callable-registry/
 │   ├── extraction/
 │   └── integration/
+├── magecore-1.7/
 └── downloads/
     ├── generic-data-acquisition-workflow-2026-11-28.zip
     ├── repeatable-callable-extraction-workflow-sanitized.zip
@@ -64,6 +66,14 @@ node example.mjs
 The example uses the source's `math.add.v1` pattern, checks plain-state isolation between original and cloned callables, and reconstructs a locally produced descriptor. It requires no additional packages. Read the [integration workflow](callable-registry/integration/WORKFLOW.md) before adapting factories or accepting descriptors from elsewhere.
 
 The saved embedded smoke check and example passed. Accessor-option enforcement, schema-version validation, automatic metadata forwarding, cross-field/built-in graph identity, and registry admission or factory trust remain unresolved or application-specific. The passing examples do not establish complete behavior or security.
+
+## MAGE Core sanitized subset
+
+[magecore-1.7/](magecore-1.7/README.md) contains the unfurled sanitized source subset. The directory label follows the requested repository layout; the source-declared version remains **0.1.7-prealpha**, not a version upgrade.
+
+It retains 21 source files, including the core identity, contracts, schema, unconfigured attachment template, skill adapter and eight unchanged general tools. The remaining package files provide sanitization, provenance, validation and integrity records. Local inventories, configurations, pilot material, generated state, caches, nested backups and source-specific utilities were excluded.
+
+The package records static privacy, JSON, Python AST, PowerShell syntax, internal-reference and integrity checks. MAGE tools were not executed during sanitization or this repository import. No project is attached and no source is configured. Review the [subset README](magecore-1.7/README.md) and its [validation limits](magecore-1.7/VALIDATION.json) before any separately authorized use. Future runtime descriptors and audit outputs can contain local paths and need their own handling.
 
 ## Downloads
 

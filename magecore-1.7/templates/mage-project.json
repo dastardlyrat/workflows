@@ -1,0 +1,26 @@
+{
+  "schema_version": "0.1",
+  "osg_contract": "OSG-3",
+  "project": {
+    "id": "PROJECT_ID",
+    "root": "ABSOLUTE_PROJECT_PATH"
+  },
+  "core": {
+    "id": "mage-core",
+    "path": "ABSOLUTE_MAGE_CORE_PATH",
+    "version": "0.1.7-prealpha"
+  },
+  "attachment": {
+    "mode": "reference",
+    "created_utc": "YYYY-MM-DDTHH:MM:SSZ"
+  },
+  "authority": {
+    "external_scope": "deny_unlisted",
+    "destructive_actions": "explicit_confirmation",
+    "model_role": "advisory"
+  },
+  "paths": {
+    "state": ".mage/state",
+    "output": ".mage/output"
+  }
+}

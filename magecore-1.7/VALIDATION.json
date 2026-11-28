@@ -1,0 +1,57 @@
+{
+  "status": "PASS_STATIC_ONLY",
+  "static_checks": 352,
+  "retained_source_files": 21,
+  "unchanged_tools": 8,
+  "modified_documents": 5,
+  "excluded_file_members": 65,
+  "python_ast_parsed": [
+    "tools/audit_existing_classification.py",
+    "tools/audit_inventory.py",
+    "tools/validate_mining_config.py"
+  ],
+  "powershell_syntax_parse": [
+    {
+      "file": "tools/Attach-MageCore.ps1",
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "tools/Install-CodexSkill.ps1",
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "tools/Invoke-CorpusInventory.ps1",
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "tools/Invoke-StreamingCorpusInventory.ps1",
+      "error_count": 0,
+      "errors": []
+    },
+    {
+      "file": "tools/Test-MageCore.ps1",
+      "error_count": 0,
+      "errors": []
+    }
+  ],
+  "json_parsed": [
+    "mage-core.json",
+    "schemas/mage-project.schema.json",
+    "SOURCE_PROVENANCE.json",
+    "templates/mage-project.json",
+    "VALIDATION.json"
+  ],
+  "relative_links_verified": 13,
+  "template_status": "Intentionally unconfigured placeholders; JSON and required keys checked, not a real-project or full date-format validation.",
+  "privacy_review": "Retained text scanned and reviewed; no personal filesystem paths or email addresses detected. Source terminology remains attributable and is not proven anonymous.",
+  "archive_crc_scope": "Retained members verified while read; excluded payloads were not decoded. Final ZIP CRC checked separately.",
+  "source_tools_executed": false,
+  "project_attached": false,
+  "inventory_run": false,
+  "private_ledger_included": false,
+  "original_archive_sha256_unchanged": true,
+  "proof_limit": "Static privacy, syntax, references and integrity only. No source tool, installation, attachment, inventory or runtime security test."
+}
