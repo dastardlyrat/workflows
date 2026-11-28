@@ -29,6 +29,7 @@ The two callable guides use the same registered source. Read **extraction** for 
 | Knowledge Core Alpha 0.3.0a1 | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
 | Omnifact Reference v0.8.0 | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
 | Forensic image reconstruction | [ZIP](downloads/forensic-image-reconstruction.zip) |
+| Kondar forensic 2D raster study | [ZIP parts and reassembly](downloads/kondar-forensic/README.md) |
 
 From a checkout at the repository root, verify the downloads against [SHA256SUMS](downloads/SHA256SUMS):
 

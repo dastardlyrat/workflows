@@ -6,6 +6,8 @@
 
 ## Start here
 
+[Download and reassemble the original study ZIP](../../downloads/kondar-forensic/README.md)
+
 | Goal | Open |
 | --- | --- |
 | Inspect the original as supplied | [Exact source PNG](source/00_kondar_original.png) |
