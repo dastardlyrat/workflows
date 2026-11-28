@@ -1,0 +1,2607 @@
+{
+  "schema_version": "1.0.0",
+  "subject": "Kondar",
+  "attribution": {
+    "original_artwork": "Philippe L. Stuart",
+    "platform": "Facebook",
+    "basis": "User-supplied attribution",
+    "post_url": null
+  },
+  "canvas": {
+    "size_px": [
+      1536,
+      2048
+    ],
+    "mode": "RGBA",
+    "bits_per_channel": 8,
+    "alpha_range": [
+      255,
+      255
+    ],
+    "orientation": "Use as supplied. Origin top-left, x right, y down. Rectangles [x0,y0,x1,y1) use exclusive maxima.",
+    "color_interpretation": "Untagged PNG. Treat stored RGB codes as sRGB only when deriving relative Y. Source is 8-bit SDR with no calibrated luminance."
+  },
+  "composition": {
+    "view": "Torso roughly towards viewer, face turns toward image-right. Exact camera parameters are unknown.",
+    "silhouette": "Broad uneven shoulders, narrow harnessed waist, large hip armor, near shin clipped at bottom, image-right boot visible.",
+    "depth_cues": "2D overlaps, highlights and apparent size. The image-left side reads forward through the broad near plate and lower knee.",
+    "white_border": "The crown approaches the top edge and the near shin intersects the bottom edge. Keep white negative space and source crop.",
+    "occlusion_pairs": [
+      [
+        "goggles",
+        "scalp"
+      ],
+      [
+        "upper_cross",
+        "neck"
+      ],
+      [
+        "upper_cross",
+        "chest"
+      ],
+      [
+        "waist_crest",
+        "waist"
+      ],
+      [
+        "cuff_r",
+        "shaft_r"
+      ],
+      [
+        "diagonal_l",
+        "hip_l"
+      ]
+    ]
+  },
+  "region_method": "Manual overlapping image-plane windows, not segmented pixels. Anchor points locate salient features within them.",
+  "regions": [
+    {
+      "group": "head",
+      "id": "scalp",
+      "label": "Scalp silhouette",
+      "bbox_xyxy": [
+        673,
+        1,
+        924,
+        185
+      ],
+      "anchor_xy": [
+        751,
+        43
+      ],
+      "observation": "A pale, rounded, apparently bare dome sweeps back on image-left. A thin irregular dark contour encloses cream-to-pink color. The black goggle assembly interrupts the upper right silhouette.",
+      "uncertainty": "Hair length, hairline, stubble and the hidden back of the head are unresolved.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "goggles",
+      "label": "Goggles and head strap",
+      "bbox_xyxy": [
+        680,
+        8,
+        964,
+        183
+      ],
+      "anchor_xy": [
+        850,
+        67
+      ],
+      "observation": "Large black forehead housing carries a vivid round blue-cyan near optic and a partly visible darker blue optic at upper right. The near glass contains turquoise and navy lobes and small highlights. A black band angles around the near side past a cool light rectangular buckle.",
+      "uncertainty": "The housing may read as goggles, but lens technology and rear strap routing are unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "brows",
+      "label": "Red-orange brow accents",
+      "bbox_xyxy": [
+        747,
+        102,
+        963,
+        182
+      ],
+      "anchor_xy": [
+        804,
+        160
+      ],
+      "observation": "Jagged orange-brown temple start leads into a flattened bright red near brow band. At the far right a red outward-pointing brushlike shape projects from the face contour.",
+      "uncertainty": "The drawing leaves the medium open: hair, attached pieces and paint are possible readings.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "eye_near",
+      "label": "Near eye",
+      "bbox_xyxy": [
+        812,
+        169,
+        904,
+        213
+      ],
+      "anchor_xy": [
+        858,
+        186
+      ],
+      "observation": "Narrow eye opening with a pale wedge, a small dark iris/pupil area and broken ink above and below. Gaze reads toward image-right beneath the red brow. The eye sits well below the goggle optic.",
+      "uncertainty": "Exact iris color and illuminated eyelid volume are unresolved.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "far_socket",
+      "label": "Far brow, eye area and temple",
+      "bbox_xyxy": [
+        888,
+        98,
+        948,
+        233
+      ],
+      "anchor_xy": [
+        918,
+        159
+      ],
+      "observation": "Layered pink line shapes and stepped creases on the far plane approach the nose bridge. A second iris is not clearly readable.",
+      "uncertainty": "Do not duplicate the near eye to fill the far socket.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "ear_near",
+      "label": "Near ear and gold loop",
+      "bbox_xyxy": [
+        680,
+        136,
+        752,
+        238
+      ],
+      "anchor_xy": [
+        710,
+        207
+      ],
+      "observation": "A large pale ear sits beneath the angled black band. At the lower ear a gold-to-olive loop with a dark center and edge is visible.",
+      "uncertainty": "The opposite ear is hidden.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "nose",
+      "label": "Broken nose contour",
+      "bbox_xyxy": [
+        873,
+        170,
+        934,
+        267
+      ],
+      "anchor_xy": [
+        917,
+        245
+      ],
+      "observation": "A short projecting hooked/angled contour turns back sharply at the tip. Broken dark strokes suggest bridge and nostril around a light pink nose plane.",
+      "uncertainty": "Projection in depth and the far nostril are unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "face_marks",
+      "label": "Cheek, temple and facial marks",
+      "bbox_xyxy": [
+        724,
+        154,
+        929,
+        290
+      ],
+      "anchor_xy": [
+        788,
+        244
+      ],
+      "observation": "Angular cheek division lines, a small isolated pointed mark and sharp folds continue from the eye/nose region toward the jaw. Near cheek reads cream while far planes tend pink.",
+      "uncertainty": "Treat these as source marks. Scar depth, cut edges and biological cause are undetermined.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "mouth",
+      "label": "Mouth and teeth",
+      "bbox_xyxy": [
+        814,
+        241,
+        920,
+        323
+      ],
+      "anchor_xy": [
+        872,
+        285
+      ],
+      "observation": "Mouth opens in a tight asymmetrical grimace. Pale clustered teeth sit in a dark slit bracketed by a lilac/pink edge. Tiny red and orange strokes sit above or beside the mouth.",
+      "uncertainty": "Tooth count and far mouth corner are ambiguous.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "head",
+      "id": "chin_accent",
+      "label": "Red-orange chin form",
+      "bbox_xyxy": [
+        789,
+        275,
+        924,
+        396
+      ],
+      "anchor_xy": [
+        873,
+        337
+      ],
+      "observation": "A sharply edged red shape hangs below the mouth and extends diagonally to a yellow-orange lower-left rim, with a red plane toward image-right and dark parallel strokes at the rim.",
+      "uncertainty": "Its relation to hair, armor or a surface treatment is unresolved.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "neck",
+      "label": "Neck and exposed upper chest",
+      "bbox_xyxy": [
+        650,
+        185,
+        949,
+        460
+      ],
+      "anchor_xy": [
+        756,
+        340
+      ],
+      "observation": "A thick cream and pink near neck sweeps into an open triangular upper-chest area divided by angular drawn lines. Crossed black bands sit in front of it.",
+      "uncertainty": "The back neckline and collar attachment are concealed.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "collar_l",
+      "label": "Image-left pointed collar",
+      "bbox_xyxy": [
+        585,
+        187,
+        656,
+        376
+      ],
+      "anchor_xy": [
+        625,
+        312
+      ],
+      "observation": "A tall thin dark blade-like costume collar rises at the base of the near shoulder with muted bronze and cool gray bands.",
+      "uncertainty": "The side facing away from the camera is unseen.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "collar_r",
+      "label": "Image-right pointed collar",
+      "bbox_xyxy": [
+        914,
+        211,
+        1011,
+        365
+      ],
+      "anchor_xy": [
+        965,
+        267
+      ],
+      "observation": "A long sharp collar plane angles upward and right alongside the head. Muted warm and cool stripes give it a reflective reading.",
+      "uncertainty": "The underlying hardware is unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "upper_cross",
+      "label": "Crossed chest straps",
+      "bbox_xyxy": [
+        670,
+        310,
+        899,
+        457
+      ],
+      "anchor_xy": [
+        760,
+        386
+      ],
+      "observation": "Two narrow black paths cross above the exposed chest, making an X. Wider black drops flank this area and run to the circular fittings.",
+      "uncertainty": "Trace the drawn overlaps in image space. Back routing is unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "chest",
+      "label": "Chest and abdominal field",
+      "bbox_xyxy": [
+        500,
+        392,
+        997,
+        775
+      ],
+      "anchor_xy": [
+        753,
+        584
+      ],
+      "observation": "Cream shifts into light pink/lilac across the open torso. Branching angular lines break it into cells across both sides and down the center, with the darkest mass supplied by straps. Dark triangular side cuts frame the lower rib area.",
+      "uncertainty": "Lines may denote surface design, contours or fissures. Skin damage or literal cracks should remain alternate interpretations.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "rings_l",
+      "label": "Image-left chest ring",
+      "bbox_xyxy": [
+        634,
+        592,
+        712,
+        662
+      ],
+      "anchor_xy": [
+        674,
+        627
+      ],
+      "observation": "Thin warm gold/orange rim surrounds a pale-pink center. Vertical broad strap reaches its top and a black branch leaves toward the left waist.",
+      "uncertainty": "A hole through the hardware cannot be proven from the center color.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "rings_r",
+      "label": "Image-right chest ring",
+      "bbox_xyxy": [
+        793,
+        584,
+        873,
+        663
+      ],
+      "anchor_xy": [
+        831,
+        622
+      ],
+      "observation": "Warm-toned circular ring lies slightly higher than the other. A heavy strap exits down-right and another dark leg of the harness continues toward the waist.",
+      "uncertainty": "Do not symmetrize the two ring positions.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "waist",
+      "label": "Waist harness and lower fittings",
+      "bbox_xyxy": [
+        554,
+        641,
+        957,
+        1110
+      ],
+      "anchor_xy": [
+        740,
+        780
+      ],
+      "observation": "Dense black intersecting bands bridge the narrow waist, then fork along bare pale hip panels. Two warm lower circles are partly masked by straps and the center ornament; wider bands wrap the upper thighs.",
+      "uncertainty": "The exact placement of overlapping edges is local to this view. The backside is unseen.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "torso",
+      "id": "waist_crest",
+      "label": "Pale waist crest",
+      "bbox_xyxy": [
+        670,
+        808,
+        891,
+        1170
+      ],
+      "anchor_xy": [
+        806,
+        1005
+      ],
+      "observation": "Ivory/off-white layered central plate with a pointed crown, bilateral curved hooks, dark openings and a tapered split lower tip. It reads as an abstract skull-like ornament from this angle.",
+      "uncertainty": "Animal species and construction are not established.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "arms",
+      "id": "sleeve_l",
+      "label": "Image-left shaggy sleeve",
+      "bbox_xyxy": [
+        202,
+        227,
+        680,
+        848
+      ],
+      "anchor_xy": [
+        422,
+        503
+      ],
+      "observation": "Massive nearly black shoulder swells beyond the torso, then tapers diagonally toward image-left. Repeated short blunt nubs break the edge. Interior detail is largely lost in black.",
+      "uncertainty": "The source cannot decide between fur, loops, knots or other clustered surface structures.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "arms",
+      "id": "sleeve_r",
+      "label": "Image-right shaggy sleeve",
+      "bbox_xyxy": [
+        868,
+        251,
+        1322,
+        1035
+      ],
+      "anchor_xy": [
+        1133,
+        575
+      ],
+      "observation": "Broad round shoulder descends to a bend and then a long dark sleeve. Repeated blunt protrusions continue almost to the cuff, with a mainly black interior.",
+      "uncertainty": "No exact textile weave or underlying arm circumference can be recovered.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "arms",
+      "id": "hand_l",
+      "label": "Exposed image-left grip",
+      "bbox_xyxy": [
+        98,
+        738,
+        317,
+        968
+      ],
+      "anchor_xy": [
+        211,
+        824
+      ],
+      "observation": "Pale pink segmented knuckles and fingers wrap the dark prop. A large top knuckle cluster is crossed by the grip, and narrow pale fingertips reappear below.",
+      "uncertainty": "Overlapping fingers and prop prevent a full digit count from this view.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "arms",
+      "id": "cuff_r",
+      "label": "Image-right cuff and occluded grip",
+      "bbox_xyxy": [
+        1133,
+        998,
+        1356,
+        1164
+      ],
+      "anchor_xy": [
+        1220,
+        1074
+      ],
+      "observation": "Nubby black wrist mass eclipses the hand where the long dark shaft passes. This creates a continuous silhouette with the sleeve.",
+      "uncertainty": "Finger positions and even the exact visible edge of the glove are indeterminate.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "props",
+      "id": "guard_l",
+      "label": "Image-left black handle and radiating shapes",
+      "bbox_xyxy": [
+        38,
+        728,
+        460,
+        1008
+      ],
+      "anchor_xy": [
+        325,
+        892
+      ],
+      "observation": "Dark piece runs through the pale grip, with branching points to image-left and around the hand. Near the image-right edge of the fist there is a small round raised element with warm highlights.",
+      "uncertainty": "Recorded as a visual prop silhouette. The individual overlapping dark components are not fully separable.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "props",
+      "id": "diagonal_l",
+      "label": "Diagonal foreground prop",
+      "bbox_xyxy": [
+        304,
+        871,
+        760,
+        1199
+      ],
+      "anchor_xy": [
+        484,
+        1029
+      ],
+      "observation": "Long flattened dark form travels down-right in front of the legs; the edge turns into saw-like steps near the center. It crosses over the near upper thigh and fades into the dark field toward image-right.",
+      "uncertainty": "The full endpoint becomes difficult to separate against the armor.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "props",
+      "id": "shaft_r",
+      "label": "Image-right shaft",
+      "bbox_xyxy": [
+        1111,
+        816,
+        1367,
+        1716
+      ],
+      "anchor_xy": [
+        1201,
+        1378
+      ],
+      "observation": "A short piece projects diagonally above the cuff. Below the cuff a long slightly bent dark shaft descends with a narrow cool highlight and merges into the hooked head.",
+      "uncertainty": "The shaft cross-section and hidden segment behind the cuff are unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "props",
+      "id": "hook_r",
+      "label": "Image-right hooked silhouette",
+      "bbox_xyxy": [
+        1031,
+        1399,
+        1329,
+        1779
+      ],
+      "anchor_xy": [
+        1289,
+        1699
+      ],
+      "observation": "Large black curved head with two points, a deep light opening and an outer near-vertical right edge. The high point on image-right is taller than the left spur. A pale bevel line borders part of the cutout.",
+      "uncertainty": "Describe thickness, materials and any backside surface only as render choices.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "hip_l",
+      "label": "Image-left hip plate and joint",
+      "bbox_xyxy": [
+        545,
+        1049,
+        772,
+        1283
+      ],
+      "anchor_xy": [
+        637,
+        1094
+      ],
+      "observation": "Rounded upper armor encroaches on the pale hip. A circular black inset with concentric gray rings and a tiny highlight appears near the top; the diagonal prop crosses over the plate.",
+      "uncertainty": "The line between the plate and adjacent diagonal prop becomes low contrast.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "hip_r",
+      "label": "Image-right hip plate and joint",
+      "bbox_xyxy": [
+        767,
+        1061,
+        972,
+        1290
+      ],
+      "anchor_xy": [
+        944,
+        1106
+      ],
+      "observation": "Small warm-gray round cap with dark center sits high on the right plate. Below it a narrow bright strip marks a rounded surface turning into dark panels.",
+      "uncertainty": "Internal joint structure is unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "thigh_l",
+      "label": "Image-left thigh armor",
+      "bbox_xyxy": [
+        511,
+        1100,
+        765,
+        1630
+      ],
+      "anchor_xy": [
+        626,
+        1349
+      ],
+      "observation": "Large dark taper shows a wide gray highlight band and muted olive-bronze side planes. Broad downward-pointing facets divide the thigh from stacked knee-adjacent sections.",
+      "uncertainty": "Projection and surface shine vary with the rendering assumption.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "thigh_r",
+      "label": "Image-right thigh armor",
+      "bbox_xyxy": [
+        768,
+        1106,
+        1020,
+        1506
+      ],
+      "anchor_xy": [
+        932,
+        1330
+      ],
+      "observation": "Narrow dark thigh has a cooler bright arc, black angular planes and warm side facets. It leads toward a higher apparent knee.",
+      "uncertainty": "Apparent width and knee offset chiefly describe the 2D pose.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "tabs_l",
+      "label": "Four image-left red-edged protrusions",
+      "bbox_xyxy": [
+        386,
+        1201,
+        553,
+        1564
+      ],
+      "anchor_xy": [
+        455,
+        1262
+      ],
+      "observation": "Four distinct dark rounded tabs project from the outside of the near thigh. Upper tabs cant down toward their roots; the lower tabs flatten or cant the other direction. Red-muted edges and small pink highlights distinguish them.",
+      "uncertainty": "Function is unspecified. AI versions often interpret them as canisters.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "tabs_r",
+      "label": "Two partly visible image-right red-edged protrusions",
+      "bbox_xyxy": [
+        976,
+        1198,
+        1030,
+        1313
+      ],
+      "anchor_xy": [
+        1003,
+        1224
+      ],
+      "observation": "Two short warm red/dark forms peek out on the far outer thigh edge.",
+      "uncertainty": "Two are visible; total count cannot be determined.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "knee_l",
+      "label": "Image-left circular knee armor",
+      "bbox_xyxy": [
+        519,
+        1562,
+        774,
+        1819
+      ],
+      "anchor_xy": [
+        709,
+        1696
+      ],
+      "observation": "Large nearly black circular central boss surrounded by overlapping gunmetal and bronze facets, with triangular studs and an uneven angular outline.",
+      "uncertainty": "The circle is a visual landmark, not the anatomical joint center.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "knee_r",
+      "label": "Image-right knee armor",
+      "bbox_xyxy": [
+        814,
+        1414,
+        1034,
+        1643
+      ],
+      "anchor_xy": [
+        966,
+        1551
+      ],
+      "observation": "Smaller dark layered knee with a high cool streak and short irregular points. Below it the silhouette bends inward relative to the thigh.",
+      "uncertainty": "Some layered components merge into the surrounding black.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "shin_l",
+      "label": "Image-left shin and bottom crop",
+      "bbox_xyxy": [
+        526,
+        1740,
+        775,
+        2048
+      ],
+      "anchor_xy": [
+        650,
+        1910
+      ],
+      "observation": "Stacked chevrons and muted bronze planes sit above a long cool reflected streak. The near shin continues under the bottom edge.",
+      "uncertainty": "No image-left foot is recoverable.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "shin_r",
+      "label": "Image-right shin and ankle",
+      "bbox_xyxy": [
+        822,
+        1562,
+        1006,
+        1911
+      ],
+      "anchor_xy": [
+        897,
+        1782
+      ],
+      "observation": "Angular pieces alternate bronze and silver-gray streaks. Small blade-like protrusions break the silhouette near the ankle.",
+      "uncertainty": "Unseen surfaces remain open.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "legs",
+      "id": "boot_r",
+      "label": "Image-right pointed boot",
+      "bbox_xyxy": [
+        835,
+        1774,
+        1148,
+        2000
+      ],
+      "anchor_xy": [
+        1070,
+        1958
+      ],
+      "observation": "Visible boot sweeps out to the right. Layered facets and split angular points form an elongated clawlike silhouette, with warm gray reflections on top.",
+      "uncertainty": "The sole and hidden heel surfaces are unknown.",
+      "evidence_class": "manual_source_annotation"
+    },
+    {
+      "group": "frame",
+      "id": "background",
+      "label": "Paper-white field and marginal marks",
+      "bbox_xyxy": [
+        0,
+        0,
+        1536,
+        2048
+      ],
+      "anchor_xy": [
+        1400,
+        350
+      ],
+      "observation": "Broad white field separates the outer silhouette. There is no drawn horizon or ground. Very small isolated marks, including at the lower-right edge, are retained in the original bytes.",
+      "uncertainty": "Whether isolated marks belong to the intended design is unresolved.",
+      "evidence_class": "manual_source_annotation"
+    }
+  ],
+  "landmarks": {
+    "crown": {
+      "xy": [
+        783,
+        4
+      ],
+      "xy_over_frame_size": [
+        0.50976562,
+        0.00195312
+      ]
+    },
+    "near_optic_center": {
+      "xy": [
+        858,
+        66
+      ],
+      "xy_over_frame_size": [
+        0.55859375,
+        0.03222656
+      ]
+    },
+    "near_eye": {
+      "xy": [
+        858,
+        186
+      ],
+      "xy_over_frame_size": [
+        0.55859375,
+        0.09082031
+      ]
+    },
+    "ear_loop": {
+      "xy": [
+        709,
+        207
+      ],
+      "xy_over_frame_size": [
+        0.46158854,
+        0.10107422
+      ]
+    },
+    "nose_tip": {
+      "xy": [
+        920,
+        246
+      ],
+      "xy_over_frame_size": [
+        0.59895833,
+        0.12011719
+      ]
+    },
+    "tooth_row": {
+      "xy": [
+        873,
+        284
+      ],
+      "xy_over_frame_size": [
+        0.56835938,
+        0.13867188
+      ]
+    },
+    "chin_accent_tip": {
+      "xy": [
+        832,
+        392
+      ],
+      "xy_over_frame_size": [
+        0.54166667,
+        0.19140625
+      ]
+    },
+    "collar_l_tip": {
+      "xy": [
+        588,
+        190
+      ],
+      "xy_over_frame_size": [
+        0.3828125,
+        0.09277344
+      ]
+    },
+    "collar_r_tip": {
+      "xy": [
+        1008,
+        215
+      ],
+      "xy_over_frame_size": [
+        0.65625,
+        0.10498047
+      ]
+    },
+    "strap_crossing": {
+      "xy": [
+        758,
+        387
+      ],
+      "xy_over_frame_size": [
+        0.49348958,
+        0.18896484
+      ]
+    },
+    "chest_ring_l": {
+      "xy": [
+        674,
+        627
+      ],
+      "xy_over_frame_size": [
+        0.43880208,
+        0.30615234
+      ]
+    },
+    "chest_ring_r": {
+      "xy": [
+        832,
+        622
+      ],
+      "xy_over_frame_size": [
+        0.54166667,
+        0.30371094
+      ]
+    },
+    "waist_crest_apex": {
+      "xy": [
+        790,
+        813
+      ],
+      "xy_over_frame_size": [
+        0.51432292,
+        0.39697266
+      ]
+    },
+    "waist_crest_lower_tip": {
+      "xy": [
+        810,
+        1164
+      ],
+      "xy_over_frame_size": [
+        0.52734375,
+        0.56835938
+      ]
+    },
+    "hand_l_grip": {
+      "xy": [
+        210,
+        837
+      ],
+      "xy_over_frame_size": [
+        0.13671875,
+        0.40869141
+      ]
+    },
+    "cuff_r_center": {
+      "xy": [
+        1226,
+        1082
+      ],
+      "xy_over_frame_size": [
+        0.79817708,
+        0.52832031
+      ]
+    },
+    "hip_disc_l": {
+      "xy": [
+        637,
+        1094
+      ],
+      "xy_over_frame_size": [
+        0.41471354,
+        0.53417969
+      ]
+    },
+    "hip_disc_r": {
+      "xy": [
+        944,
+        1106
+      ],
+      "xy_over_frame_size": [
+        0.61458333,
+        0.54003906
+      ]
+    },
+    "knee_disc_l": {
+      "xy": [
+        701,
+        1700
+      ],
+      "xy_over_frame_size": [
+        0.45638021,
+        0.83007812
+      ]
+    },
+    "knee_plate_r": {
+      "xy": [
+        965,
+        1544
+      ],
+      "xy_over_frame_size": [
+        0.62825521,
+        0.75390625
+      ]
+    },
+    "shin_l_bottom": {
+      "xy": [
+        648,
+        2047
+      ],
+      "xy_over_frame_size": [
+        0.421875,
+        0.99951172
+      ]
+    },
+    "boot_r_toe": {
+      "xy": [
+        1138,
+        1983
+      ],
+      "xy_over_frame_size": [
+        0.74088542,
+        0.96826172
+      ]
+    },
+    "hook_high_tip": {
+      "xy": [
+        1298,
+        1405
+      ],
+      "xy_over_frame_size": [
+        0.84505208,
+        0.68603516
+      ]
+    },
+    "hook_left_tip": {
+      "xy": [
+        1034,
+        1611
+      ],
+      "xy_over_frame_size": [
+        0.67317708,
+        0.78662109
+      ]
+    }
+  },
+  "projected_metrics": [
+    {
+      "start": "crown",
+      "end": "chin_accent_tip",
+      "delta_xy_px": [
+        49,
+        388
+      ],
+      "distance_px": 391.0818
+    },
+    {
+      "start": "near_optic_center",
+      "end": "near_eye",
+      "delta_xy_px": [
+        0,
+        120
+      ],
+      "distance_px": 120.0
+    },
+    {
+      "start": "collar_l_tip",
+      "end": "collar_r_tip",
+      "delta_xy_px": [
+        420,
+        25
+      ],
+      "distance_px": 420.7434
+    },
+    {
+      "start": "chest_ring_l",
+      "end": "chest_ring_r",
+      "delta_xy_px": [
+        158,
+        -5
+      ],
+      "distance_px": 158.0791
+    },
+    {
+      "start": "hip_disc_l",
+      "end": "hip_disc_r",
+      "delta_xy_px": [
+        307,
+        12
+      ],
+      "distance_px": 307.2344
+    },
+    {
+      "start": "knee_disc_l",
+      "end": "knee_plate_r",
+      "delta_xy_px": [
+        264,
+        -156
+      ],
+      "distance_px": 306.6464
+    },
+    {
+      "start": "waist_crest_apex",
+      "end": "waist_crest_lower_tip",
+      "delta_xy_px": [
+        20,
+        351
+      ],
+      "distance_px": 351.5693
+    },
+    {
+      "start": "hand_l_grip",
+      "end": "cuff_r_center",
+      "delta_xy_px": [
+        1016,
+        245
+      ],
+      "distance_px": 1045.1225
+    },
+    {
+      "start": "hook_high_tip",
+      "end": "hook_left_tip",
+      "delta_xy_px": [
+        -264,
+        206
+      ],
+      "distance_px": 334.8612
+    }
+  ],
+  "source_pixel_swatches": [
+    {
+      "id": "white_field",
+      "xy": [
+        1410,
+        350
+      ],
+      "rgba": [
+        255,
+        255,
+        255,
+        255
+      ],
+      "rgb_hex": "#ffffff",
+      "relative_Y_assuming_sRGB": 1.0
+    },
+    {
+      "id": "scalp_cream",
+      "xy": [
+        702,
+        115
+      ],
+      "rgba": [
+        240,
+        229,
+        209,
+        255
+      ],
+      "rgb_hex": "#f0e5d1",
+      "relative_Y_assuming_sRGB": 0.79167337
+    },
+    {
+      "id": "cheek_pale",
+      "xy": [
+        766,
+        218
+      ],
+      "rgba": [
+        240,
+        236,
+        211,
+        255
+      ],
+      "rgb_hex": "#f0ecd3",
+      "relative_Y_assuming_sRGB": 0.83219319
+    },
+    {
+      "id": "chest_lilac",
+      "xy": [
+        782,
+        573
+      ],
+      "rgba": [
+        234,
+        208,
+        237,
+        255
+      ],
+      "rgb_hex": "#ead0ed",
+      "relative_Y_assuming_sRGB": 0.687186
+    },
+    {
+      "id": "pink_hand",
+      "xy": [
+        184,
+        840
+      ],
+      "rgba": [
+        235,
+        208,
+        225,
+        255
+      ],
+      "rgb_hex": "#ebd0e1",
+      "relative_Y_assuming_sRGB": 0.68210161
+    },
+    {
+      "id": "ink_sleeve",
+      "xy": [
+        473,
+        390
+      ],
+      "rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "rgb_hex": "#000000",
+      "relative_Y_assuming_sRGB": 0.0
+    },
+    {
+      "id": "optic_cyan",
+      "xy": [
+        849,
+        67
+      ],
+      "rgba": [
+        10,
+        221,
+        235,
+        255
+      ],
+      "rgb_hex": "#0addeb",
+      "relative_Y_assuming_sRGB": 0.57775591
+    },
+    {
+      "id": "optic_navy",
+      "xy": [
+        869,
+        61
+      ],
+      "rgba": [
+        40,
+        93,
+        145,
+        255
+      ],
+      "rgb_hex": "#285d91",
+      "relative_Y_assuming_sRGB": 0.10324152
+    },
+    {
+      "id": "brow_red",
+      "xy": [
+        834,
+        166
+      ],
+      "rgba": [
+        127,
+        6,
+        11,
+        255
+      ],
+      "rgb_hex": "#7f060b",
+      "relative_Y_assuming_sRGB": 0.04666437
+    },
+    {
+      "id": "chin_orange",
+      "xy": [
+        811,
+        330
+      ],
+      "rgba": [
+        253,
+        184,
+        1,
+        255
+      ],
+      "rgb_hex": "#fdb801",
+      "relative_Y_assuming_sRGB": 0.55165818
+    },
+    {
+      "id": "chin_red",
+      "xy": [
+        871,
+        334
+      ],
+      "rgba": [
+        194,
+        0,
+        0,
+        255
+      ],
+      "rgb_hex": "#c20000",
+      "relative_Y_assuming_sRGB": 0.11469334
+    },
+    {
+      "id": "ring_yellow",
+      "xy": [
+        801,
+        618
+      ],
+      "rgba": [
+        221,
+        148,
+        35,
+        255
+      ],
+      "rgb_hex": "#dd9423",
+      "relative_Y_assuming_sRGB": 0.3667331
+    },
+    {
+      "id": "crest_ivory",
+      "xy": [
+        799,
+        974
+      ],
+      "rgba": [
+        243,
+        241,
+        242,
+        255
+      ],
+      "rgb_hex": "#f3f1f2",
+      "relative_Y_assuming_sRGB": 0.88376085
+    },
+    {
+      "id": "steel_gray",
+      "xy": [
+        611,
+        1230
+      ],
+      "rgba": [
+        168,
+        168,
+        168,
+        255
+      ],
+      "rgb_hex": "#a8a8a8",
+      "relative_Y_assuming_sRGB": 0.39157248
+    },
+    {
+      "id": "bronze_panel",
+      "xy": [
+        727,
+        1414
+      ],
+      "rgba": [
+        121,
+        107,
+        72,
+        255
+      ],
+      "rgb_hex": "#796b48",
+      "relative_Y_assuming_sRGB": 0.15048217
+    },
+    {
+      "id": "tab_red",
+      "xy": [
+        454,
+        1219
+      ],
+      "rgba": [
+        216,
+        151,
+        145,
+        255
+      ],
+      "rgb_hex": "#d89791",
+      "relative_Y_assuming_sRGB": 0.38776481
+    },
+    {
+      "id": "shaft_highlight",
+      "xy": [
+        1207,
+        1340
+      ],
+      "rgba": [
+        65,
+        65,
+        65,
+        255
+      ],
+      "rgb_hex": "#414141",
+      "relative_Y_assuming_sRGB": 0.05286065
+    }
+  ],
+  "unknowns": [
+    "Unseen reverse side and true depth",
+    "Physical scale and camera intrinsics",
+    "Hidden far ear and eyes",
+    "Image-left foot beyond the frame",
+    "Hand pose beneath the image-right cuff",
+    "Material identity for the sleeves, face lines, chin form, armor and red-edged tabs"
+  ],
+  "render_controls": {
+    "source_view_priority": "Original raster controls silhouette, crop, proportions and codes. AI references are candidate treatments.",
+    "keep": [
+      "Turned head and asymmetrical expression",
+      "Pale scalp with black/blue optics",
+      "Red-orange brow and chin accents",
+      "Thin gold earring and four visible or partly visible gold/orange harness rings",
+      "Black nubby sleeves",
+      "Pale branching chest lines",
+      "Ivory waist crest",
+      "Near round knee, four near tabs and two far tabs visible",
+      "Near leg crop and image-right pointed boot",
+      "Two dark prop silhouettes with their overlaps"
+    ],
+    "interpretive_only": [
+      "Aged or shaved skin",
+      "Leather or textile finish",
+      "Fissure depth",
+      "Strap routing behind the head/body",
+      "Canister construction",
+      "Unseen surfaces and new views"
+    ]
+  },
+  "references": {
+    "canonical": {
+      "path": "source/00_kondar_original.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "RGBA",
+      "byte_length": 1566780,
+      "sha256": "cbf5d544816b94066e108e046fe12828f0663d0c27da1f72db8d32a49b7ae42c",
+      "evidence_class": "supplied_original"
+    },
+    "pixel_identical_duplicate": {
+      "path": "source/01_kondar_pixel_identical_duplicate.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "RGBA",
+      "byte_length": 1566780,
+      "sha256": "1c2c4a727e5bbea0d4e056b1d8f8acb495b3e88a2b13fd215ec8a3dc55107f86",
+      "rgba_matches_canonical": true
+    },
+    "ai_generated": [
+      {
+        "id": "AI01",
+        "title": "Full figure progression",
+        "archive_entry": "Three-panel armored figure progression.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Three renditions retain the same general frame, silhouette, props and turned head. The central and right panels introduce more naturalistic surface shading and a warmer exposed torso. These panels study treatment at roughly the same pose.",
+        "path": "references/ai01_three-panel-armored-figure-progression.png",
+        "size_px": [
+          1774,
+          887
+        ],
+        "mode": "RGB",
+        "byte_length": 2037577,
+        "sha256": "3dc7b2f1908ff7cc4429d0071918d8c830b3e538f1bfa19087e88e2a1e86773a"
+      },
+      {
+        "id": "AI02",
+        "title": "Near-source full figure",
+        "archive_entry": "Armored Sentinel with Midnight Lens.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Preserves the pale skin planes, cyan forehead optic, red chin form and white field, while giving sleeves and leg plates more texture and volume than the drawing.",
+        "path": "references/ai02_armored-sentinel-with-midnight-lens.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 1853749,
+        "sha256": "bd346380a1fda8a640e0efe40f414e4a7d3411cb18f3d899fb9577bcb1ccfd18"
+      },
+      {
+        "id": "AI03",
+        "title": "Full figure realization",
+        "archive_entry": "Lifelike Armored Portrait in White Studio.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Adds photographic skin and armor reflections while retaining much of the asymmetric stance and the distinct black shoulder mass. Background tone begins to read as studio lighting.",
+        "path": "references/ai03_lifelike-armored-portrait-in-white-studio.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 2144428,
+        "sha256": "ae074b390d1079f04e2eec072aa3e8e3c56d804f40414ab4537178394b02138a"
+      },
+      {
+        "id": "AI04",
+        "title": "Full figure costume realization",
+        "archive_entry": "Practical Fantasy Warrior Portrait.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Interprets the nubby black mass as a costume surface, changes the clarity of fasteners and edges and adds more material shading to the armor.",
+        "path": "references/ai04_practical-fantasy-warrior-portrait.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 2195043,
+        "sha256": "bc9bf4013fd64ac021c3a9130253e9c4ebbf357fb0fc2b6c647852170a011998"
+      },
+      {
+        "id": "AI05",
+        "title": "Humanized full figure",
+        "archive_entry": "Real human in a fantasy costume(1).png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Warm flesh tones and naturalistic facial volume reduce the original graphic pink fields. The torso reads as a body under a leather harness and the armor as wearable construction.",
+        "path": "references/ai05_real-human-in-a-fantasy-costume-1.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 2150335,
+        "sha256": "d90f59fd60700c528b59bc52eb0624167cf5d6a9eda93a594f41e1c0e30ef05e"
+      },
+      {
+        "id": "AI06",
+        "title": "Weathered full figure",
+        "archive_entry": "Goggles, red accents, weathered sneer.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Deepens skin texture and facial expression while keeping red and cyan accents. Treat the complexion and face microdetail as generated.",
+        "path": "references/ai06_goggles-red-accents-weathered-sneer.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 2184424,
+        "sha256": "d6192d829c93a2938712aff02e8cfee28332f3ee48bf33a78382d66dd210f134"
+      },
+      {
+        "id": "AI07",
+        "title": "Head, near three-quarter view",
+        "archive_entry": "Weathered Face with Blue Goggles-1(1).png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Adds shaved stubble, aged skin, a dentition treatment, surface wear and a 3D reading of the red chin form. Retains the gold ear loop and high blue optic.",
+        "path": "references/ai07_weathered-face-with-blue-goggles-1-1.png",
+        "size_px": [
+          1199,
+          1312
+        ],
+        "mode": "RGB",
+        "byte_length": 3059523,
+        "sha256": "4967f61f4800854d31473b2c2c67be4e4a9fca2882dac734a8ba3f31718dcfb8"
+      },
+      {
+        "id": "AI08",
+        "title": "Head, three-view sheet",
+        "archive_entry": "Three-view goggled head turnaround-2(1).png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Moves toward a more lateral silhouette across the panels. Useful for checking how the AI carried the optic, brow and chin accents through generated views. Camera angles and feature correspondences are uncalibrated.",
+        "path": "references/ai08_three-view-goggled-head-turnaround-2-1.png",
+        "size_px": [
+          2172,
+          724
+        ],
+        "mode": "RGB",
+        "byte_length": 3060267,
+        "sha256": "642584175f2c920d1833595b0dd9c673650a5f7180d9aba46325867780841f92"
+      },
+      {
+        "id": "AI09",
+        "title": "Head, near profile",
+        "archive_entry": "Near-profile portrait with red and blue gear-3.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Supplies a round stubbled rear cranium, wraparound strap with buckle, rear neck and profile nose. These portions are unobserved or foreshortened in the drawing.",
+        "path": "references/ai09_near-profile-portrait-with-red-and-blue-gear-3.png",
+        "size_px": [
+          1312,
+          1199
+        ],
+        "mode": "RGB",
+        "byte_length": 2933405,
+        "sha256": "920813b7d29d9b710d3623ce883959d90399c8430498dfc2a2925cf5f4504616"
+      },
+      {
+        "id": "AI10",
+        "title": "Torso and arms, near front",
+        "archive_entry": "Fantasy performer torso costume study-1.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Clarifies the generated crossed bands, circular fittings, sleeve texture, bare chest and waist crest. Warm skin tone, anatomy and discrete curled fabric texture are rendering decisions.",
+        "path": "references/ai10_fantasy-performer-torso-costume-study-1.png",
+        "size_px": [
+          1536,
+          1024
+        ],
+        "mode": "RGB",
+        "byte_length": 2520868,
+        "sha256": "3a3f5f1add54d25c40dfac0841a1914637170d8dfb60cfba2914d1b1af31e6f0"
+      },
+      {
+        "id": "AI11",
+        "title": "Torso and arms, three-view sheet",
+        "archive_entry": "Three-angle black bolero and leather harness-2.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Rotates a generated bolero-like sleeve assembly and harness from near-front toward the side. The model resolves material separation that the original black areas do not establish.",
+        "path": "references/ai11_three-angle-black-bolero-and-leather-harness-2.png",
+        "size_px": [
+          2172,
+          724
+        ],
+        "mode": "RGB",
+        "byte_length": 2794773,
+        "sha256": "03c4659cb3ffc2af67d9221dd69e713637d5079b3148100ed56529811e5febf6"
+      },
+      {
+        "id": "AI12",
+        "title": "Torso and arms, side angle",
+        "archive_entry": "Side-angle fantasy costume study-3.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Shows a thick looped sleeve in side view and a bent arm; this proposes sleeve volume, contour and hand placement beyond the source view.",
+        "path": "references/ai12_side-angle-fantasy-costume-study-3.png",
+        "size_px": [
+          1774,
+          887
+        ],
+        "mode": "RGB",
+        "byte_length": 1862999,
+        "sha256": "7cee7f5950afb9711114cb52f45cefab591f8b576790520f45461273a8409165"
+      },
+      {
+        "id": "AI13",
+        "title": "Legs, primary view",
+        "archive_entry": "Armored legs with red canisters-1.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Gives the red-edged projections a canister-like construction and resolves broad reflective plate shapes around the knees and ankles. It supplies joints and finishes through a generated material interpretation.",
+        "path": "references/ai13_armored-legs-with-red-canisters-1.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 2400050,
+        "sha256": "93211ddcaee705640c6e72f24d44aea60c1bea5dc7151bced798b29c4bb4470f"
+      },
+      {
+        "id": "AI14",
+        "title": "Legs, multi-view sheet",
+        "archive_entry": "Armored Leg Turnaround with Red Canisters-2.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Studies how plate seams and a line of red-ended cylinders might wrap around the leg. Panel boundaries and unshown fasteners in the source are model-specific.",
+        "path": "references/ai14_armored-leg-turnaround-with-red-canisters-2.png",
+        "size_px": [
+          1774,
+          887
+        ],
+        "mode": "RGB",
+        "byte_length": 2362706,
+        "sha256": "4a98c21cb48d9758967c70070d17d1a3828157d3bb449fb53780c4628ef4084b"
+      },
+      {
+        "id": "AI15",
+        "title": "Leg, outer angle",
+        "archive_entry": "Outer-angle armored leg study-3.png",
+        "evidence_class": "AI_generated_reference",
+        "observation": "Isolates a side view with red cylinders, overlapping outer plates and joint edges. Outer-side mounting geometry is a model proposal.",
+        "path": "references/ai15_outer-angle-armored-leg-study-3.png",
+        "size_px": [
+          1086,
+          1448
+        ],
+        "mode": "RGB",
+        "byte_length": 1894618,
+        "sha256": "69662f9c98398cee415c9b26ea91762fa88f84ac8c2f251986597ebde185aa55"
+      }
+    ],
+    "legacy": {
+      "composition": "legacy/composition.json",
+      "proportions": "legacy/proportions.json",
+      "color": "legacy/color_theory.json",
+      "relationship": "Earlier rasters from the byte-identical canonical source. Legacy coordinates and terminology are preserved."
+    }
+  },
+  "views": {
+    "landmarks": "views/source_landmarks.png",
+    "reference_inventory": "views/reference_contact_sheet.jpg",
+    "source_crops": {
+      "head": {
+        "file": "views/crop_head.png",
+        "bbox_xyxy": [
+          580,
+          0,
+          1018,
+          435
+        ]
+      },
+      "torso": {
+        "file": "views/crop_torso.png",
+        "bbox_xyxy": [
+          480,
+          175,
+          1015,
+          1190
+        ]
+      },
+      "left_grip": {
+        "file": "views/crop_left_grip.png",
+        "bbox_xyxy": [
+          35,
+          720,
+          485,
+          1012
+        ]
+      },
+      "right_cuff": {
+        "file": "views/crop_right_cuff.png",
+        "bbox_xyxy": [
+          1105,
+          804,
+          1372,
+          1169
+        ]
+      },
+      "legs": {
+        "file": "views/crop_legs.png",
+        "bbox_xyxy": [
+          380,
+          1035,
+          1150,
+          2048
+        ]
+      },
+      "right_prop": {
+        "file": "views/crop_right_prop.png",
+        "bbox_xyxy": [
+          1018,
+          808,
+          1373,
+          1781
+        ]
+      }
+    }
+  },
+  "derived_layers": [
+    {
+      "path": "rasters/1024_square_rgb.png",
+      "size_px": [
+        1024,
+        1024
+      ],
+      "mode": "RGB",
+      "byte_length": 432359,
+      "sha256": "87f62810255a6a0c97a53ce81c2a85940cd62fec1bba1b73470a35e8c722645d",
+      "placement_xyxy": [
+        128,
+        0,
+        896,
+        1024
+      ],
+      "scalar_source_to_content": 0.5,
+      "padding_rgb": [
+        255,
+        255,
+        255
+      ],
+      "resample": "LANCZOS",
+      "method": "Aspect-fit onto a white square"
+    },
+    {
+      "path": "rasters/0512_square_rgb.png",
+      "size_px": [
+        512,
+        512
+      ],
+      "mode": "RGB",
+      "byte_length": 138067,
+      "sha256": "70e6e2fcb4b43f482328f7ca77bd73439f2adae3dee5d1719751d490ee45e9c1",
+      "placement_xyxy": [
+        64,
+        0,
+        448,
+        512
+      ],
+      "scalar_source_to_content": 0.25,
+      "padding_rgb": [
+        255,
+        255,
+        255
+      ],
+      "resample": "LANCZOS",
+      "method": "Aspect-fit onto a white square"
+    },
+    {
+      "path": "rasters/0512_square_l.png",
+      "size_px": [
+        512,
+        512
+      ],
+      "mode": "L",
+      "byte_length": 55879,
+      "sha256": "eed85a3c989446c525adb87c434138b5281c0cd0e74b3ee1d979fdf6abf9be94",
+      "placement_xyxy": [
+        64,
+        0,
+        448,
+        512
+      ],
+      "scalar_source_to_content": 0.25,
+      "padding_rgb": [
+        255,
+        255,
+        255
+      ],
+      "resample": "LANCZOS",
+      "method": "Aspect-fit onto a white square"
+    },
+    {
+      "path": "rasters/0064_square_l.png",
+      "size_px": [
+        64,
+        64
+      ],
+      "mode": "L",
+      "byte_length": 1808,
+      "sha256": "e22a649cf38cc0019c156c9689ac045e82a17c054228df4e740b7f4c38417b85",
+      "placement_xyxy": [
+        8,
+        0,
+        56,
+        64
+      ],
+      "scalar_source_to_content": 0.03125,
+      "padding_rgb": [
+        255,
+        255,
+        255
+      ],
+      "resample": "BOX",
+      "method": "Aspect-fit onto a white square"
+    },
+    {
+      "path": "rasters/0016_square_l.png",
+      "size_px": [
+        16,
+        16
+      ],
+      "mode": "L",
+      "byte_length": 280,
+      "sha256": "255476bf08070dcf61449d54f04642b3df92206992f23667a60d68745b4c88c4",
+      "placement_xyxy": [
+        2,
+        0,
+        14,
+        16
+      ],
+      "scalar_source_to_content": 0.0078125,
+      "padding_rgb": [
+        255,
+        255,
+        255
+      ],
+      "resample": "BOX",
+      "method": "Aspect-fit onto a white square"
+    },
+    {
+      "path": "rasters/1024h_source_rgb.png",
+      "size_px": [
+        768,
+        1024
+      ],
+      "mode": "RGB",
+      "byte_length": 425497,
+      "sha256": "2b5adfdb9516c871a683b9e09220286e0b39d8aa09a84ffd77c88c4ae00bb642",
+      "alignment": "source aspect, half scale",
+      "resample": "LANCZOS"
+    },
+    {
+      "path": "rasters/native_gray.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 546829,
+      "sha256": "3b2ce5314683732311e74b222e974702667ec56454315ed0c5234a796dac66d2",
+      "alignment": "native",
+      "method": "Pillow RGB-to-L, display-code grayscale"
+    },
+    {
+      "path": "rasters/native_8_tones.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 157395,
+      "sha256": "2841d67068e6a4e0dad38ed7207e1c668d177aed821b27b58f2de927a29b55a5",
+      "alignment": "native",
+      "method": "Input gray code buckets of width 32, mapped to 8 evenly spaced display gray codes"
+    },
+    {
+      "path": "rasters/native_contours.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 545360,
+      "sha256": "4943889989e741fea674ab29b4dbc01196a131b6d685df02d42c856b9e75054e",
+      "alignment": "native",
+      "method": "Inverted Pillow FIND_EDGES with the outer 1 px set white. Includes texture and noise cues."
+    },
+    {
+      "path": "rasters/native_nonwhite_candidate.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 48393,
+      "sha256": "f5ff25d9ad6e88d29fca9661703be32dbb68f7f165e2cb83c53910801797e824",
+      "alignment": "native",
+      "method": "White pixels mark any source pixel with min(R,G,B) < 249, including residual speckles."
+    },
+    {
+      "path": "rasters/native_approx_head.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 6542,
+      "sha256": "ebcbdf0da1ff2cce9f77bacd0ad6ee8ed7530fe9280dae76ece8a2f65356674a",
+      "alignment": "native",
+      "method": "Manually drawn broad polygon guide intersected with the nonwhite candidate raster. Overlap and edge leakage are expected.",
+      "polygons_xy": [
+        [
+          [
+            673,
+            1
+          ],
+          [
+            877,
+            0
+          ],
+          [
+            931,
+            16
+          ],
+          [
+            969,
+            68
+          ],
+          [
+            962,
+            151
+          ],
+          [
+            939,
+            177
+          ],
+          [
+            940,
+            226
+          ],
+          [
+            926,
+            274
+          ],
+          [
+            920,
+            320
+          ],
+          [
+            860,
+            399
+          ],
+          [
+            799,
+            384
+          ],
+          [
+            752,
+            360
+          ],
+          [
+            695,
+            269
+          ],
+          [
+            676,
+            204
+          ]
+        ]
+      ]
+    },
+    {
+      "path": "rasters/native_approx_torso.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 12572,
+      "sha256": "3774804e9d9ac9e0ba5257253fa1a4c5c601e686f8e5c086b9391333260f729d",
+      "alignment": "native",
+      "method": "Manually drawn broad polygon guide intersected with the nonwhite candidate raster. Overlap and edge leakage are expected.",
+      "polygons_xy": [
+        [
+          [
+            585,
+            186
+          ],
+          [
+            658,
+            218
+          ],
+          [
+            746,
+            337
+          ],
+          [
+            784,
+            389
+          ],
+          [
+            876,
+            345
+          ],
+          [
+            1009,
+            206
+          ],
+          [
+            964,
+            389
+          ],
+          [
+            992,
+            546
+          ],
+          [
+            984,
+            676
+          ],
+          [
+            945,
+            767
+          ],
+          [
+            936,
+            987
+          ],
+          [
+            958,
+            1108
+          ],
+          [
+            894,
+            1181
+          ],
+          [
+            687,
+            1181
+          ],
+          [
+            550,
+            1084
+          ],
+          [
+            579,
+            827
+          ],
+          [
+            545,
+            701
+          ],
+          [
+            500,
+            625
+          ],
+          [
+            505,
+            546
+          ],
+          [
+            646,
+            488
+          ],
+          [
+            606,
+            365
+          ]
+        ]
+      ]
+    },
+    {
+      "path": "rasters/native_approx_arms.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 17241,
+      "sha256": "b3336548d8f66c49723d929b95e1c3fba51fde74fd2fe6bcf423e0a0090307c9",
+      "alignment": "native",
+      "method": "Manually drawn broad polygon guide intersected with the nonwhite candidate raster. Overlap and edge leakage are expected.",
+      "polygons_xy": [
+        [
+          [
+            200,
+            738
+          ],
+          [
+            249,
+            601
+          ],
+          [
+            305,
+            547
+          ],
+          [
+            312,
+            424
+          ],
+          [
+            409,
+            298
+          ],
+          [
+            547,
+            239
+          ],
+          [
+            632,
+            225
+          ],
+          [
+            679,
+            395
+          ],
+          [
+            648,
+            497
+          ],
+          [
+            513,
+            549
+          ],
+          [
+            487,
+            635
+          ],
+          [
+            412,
+            716
+          ],
+          [
+            329,
+            832
+          ],
+          [
+            320,
+            900
+          ],
+          [
+            275,
+            977
+          ],
+          [
+            192,
+            959
+          ],
+          [
+            92,
+            917
+          ],
+          [
+            99,
+            778
+          ],
+          [
+            129,
+            727
+          ]
+        ],
+        [
+          [
+            889,
+            385
+          ],
+          [
+            989,
+            251
+          ],
+          [
+            1095,
+            269
+          ],
+          [
+            1226,
+            402
+          ],
+          [
+            1245,
+            612
+          ],
+          [
+            1265,
+            648
+          ],
+          [
+            1322,
+            776
+          ],
+          [
+            1318,
+            983
+          ],
+          [
+            1358,
+            1051
+          ],
+          [
+            1348,
+            1166
+          ],
+          [
+            1158,
+            1154
+          ],
+          [
+            1133,
+            1106
+          ],
+          [
+            1166,
+            971
+          ],
+          [
+            1160,
+            875
+          ],
+          [
+            1107,
+            790
+          ],
+          [
+            1104,
+            727
+          ],
+          [
+            1045,
+            701
+          ],
+          [
+            1013,
+            559
+          ],
+          [
+            940,
+            525
+          ]
+        ]
+      ]
+    },
+    {
+      "path": "rasters/native_approx_legs.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 19745,
+      "sha256": "38342068603bc706816b3c5927734fb8079fecccb3aa7a1f83cdeb8aa5f49816",
+      "alignment": "native",
+      "method": "Manually drawn broad polygon guide intersected with the nonwhite candidate raster. Overlap and edge leakage are expected.",
+      "polygons_xy": [
+        [
+          [
+            541,
+            1138
+          ],
+          [
+            621,
+            1047
+          ],
+          [
+            718,
+            1084
+          ],
+          [
+            775,
+            1194
+          ],
+          [
+            749,
+            1345
+          ],
+          [
+            772,
+            1644
+          ],
+          [
+            785,
+            1757
+          ],
+          [
+            777,
+            1941
+          ],
+          [
+            732,
+            2047
+          ],
+          [
+            580,
+            2047
+          ],
+          [
+            516,
+            1851
+          ],
+          [
+            507,
+            1676
+          ],
+          [
+            514,
+            1556
+          ],
+          [
+            405,
+            1570
+          ],
+          [
+            382,
+            1491
+          ],
+          [
+            381,
+            1286
+          ],
+          [
+            430,
+            1192
+          ],
+          [
+            533,
+            1215
+          ]
+        ],
+        [
+          [
+            770,
+            1161
+          ],
+          [
+            850,
+            1115
+          ],
+          [
+            947,
+            1071
+          ],
+          [
+            991,
+            1201
+          ],
+          [
+            1035,
+            1204
+          ],
+          [
+            1027,
+            1325
+          ],
+          [
+            1023,
+            1502
+          ],
+          [
+            1035,
+            1590
+          ],
+          [
+            998,
+            1640
+          ],
+          [
+            968,
+            1776
+          ],
+          [
+            1012,
+            1854
+          ],
+          [
+            1152,
+            1951
+          ],
+          [
+            1150,
+            2000
+          ],
+          [
+            911,
+            2004
+          ],
+          [
+            812,
+            1865
+          ],
+          [
+            815,
+            1690
+          ],
+          [
+            854,
+            1576
+          ],
+          [
+            800,
+            1461
+          ],
+          [
+            791,
+            1303
+          ]
+        ]
+      ]
+    },
+    {
+      "path": "rasters/native_approx_props.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 16977,
+      "sha256": "b516b26412179db6f2318205adefeffef89def0f608415df6c8b8cdc47278f94",
+      "alignment": "native",
+      "method": "Manually drawn broad polygon guide intersected with the nonwhite candidate raster. Overlap and edge leakage are expected.",
+      "polygons_xy": [
+        [
+          [
+            38,
+            729
+          ],
+          [
+            129,
+            771
+          ],
+          [
+            119,
+            730
+          ],
+          [
+            149,
+            735
+          ],
+          [
+            171,
+            780
+          ],
+          [
+            296,
+            850
+          ],
+          [
+            345,
+            850
+          ],
+          [
+            354,
+            903
+          ],
+          [
+            461,
+            959
+          ],
+          [
+            450,
+            986
+          ],
+          [
+            559,
+            1063
+          ],
+          [
+            761,
+            1156
+          ],
+          [
+            762,
+            1204
+          ],
+          [
+            562,
+            1116
+          ],
+          [
+            393,
+            1018
+          ],
+          [
+            369,
+            1009
+          ],
+          [
+            289,
+            990
+          ],
+          [
+            200,
+            963
+          ],
+          [
+            83,
+            941
+          ],
+          [
+            89,
+            863
+          ],
+          [
+            40,
+            868
+          ]
+        ],
+        [
+          [
+            1328,
+            812
+          ],
+          [
+            1370,
+            833
+          ],
+          [
+            1350,
+            899
+          ],
+          [
+            1308,
+            986
+          ],
+          [
+            1285,
+            1138
+          ],
+          [
+            1240,
+            1148
+          ],
+          [
+            1227,
+            1307
+          ],
+          [
+            1242,
+            1397
+          ],
+          [
+            1209,
+            1569
+          ],
+          [
+            1234,
+            1504
+          ],
+          [
+            1298,
+            1396
+          ],
+          [
+            1325,
+            1455
+          ],
+          [
+            1334,
+            1555
+          ],
+          [
+            1335,
+            1690
+          ],
+          [
+            1299,
+            1782
+          ],
+          [
+            1177,
+            1779
+          ],
+          [
+            1086,
+            1738
+          ],
+          [
+            1025,
+            1610
+          ],
+          [
+            1083,
+            1624
+          ],
+          [
+            1117,
+            1658
+          ],
+          [
+            1164,
+            1490
+          ],
+          [
+            1181,
+            1383
+          ],
+          [
+            1170,
+            1283
+          ],
+          [
+            1189,
+            1124
+          ],
+          [
+            1210,
+            990
+          ],
+          [
+            1280,
+            893
+          ]
+        ]
+      ]
+    },
+    {
+      "path": "rasters/native_region_bits.png",
+      "size_px": [
+        1536,
+        2048
+      ],
+      "mode": "L",
+      "byte_length": 54653,
+      "sha256": "050b138753d722246a6741cbb91bdffe1b4f8c7b7ed04e994981d3b2a43bc750",
+      "alignment": "native",
+      "method": "Overlapping guide labels. OR the bit flags for memberships. Pixel value 0 means no guide assigned.",
+      "bit_flags": {
+        "head": 1,
+        "torso": 2,
+        "arms": 4,
+        "legs": 8,
+        "props": 16
+      }
+    }
+  ],
+  "source_rgba_sha256": "c49fa71647d5e572971931e9f6a9d26a8f61222a151784d1c2e9254ec0b2bc2f"
+}
