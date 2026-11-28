@@ -1,0 +1,18 @@
+# Graphic media workflows
+
+Preserve an image, map visible details in pixel coordinates, and verify that the original file can be recovered from JSON. Start with the reusable workflow for your own artwork or other authorized material. Use the Kondar study to see what a completed archive looks like.
+
+| Start here | What you’ll find | Download |
+| --- | --- | --- |
+| [Forensic Image Reconstruction](forensic-image-reconstruction/README.md) | A blank annotation template and a Python tool to build a 2D raster study and restore the original image. | [Workflow ZIP](../downloads/forensic-image-reconstruction.zip) |
+| [Kondar forensic study](kondar-forensic/README.md) | A completed study of the artwork by Philippe L. Stuart, with 39 annotated regions, 24 landmarks, and 15 AI reference images. | [Original study ZIP parts and reassembly](../downloads/kondar-forensic/README.md) |
+
+## Make a study
+
+1. Choose one canonical image. Record its attribution and the scope of your use. Note the crop, silhouette, visible overlaps, and features the view conceals.
+2. Fill in the [blank study template](forensic-image-reconstruction/templates/study.json) with region boxes, landmarks, and color sample points. Record reference views and label AI-generated surfaces as interpretations.
+3. Build the raster archive and inspect the overlay, grayscale, tonal, and contour layers against the source. Restore the original from the JSON and compare its SHA-256 with the source file’s hash.
+
+The workflow produces 2D image data. The full raster archive embeds the original file and any metadata it carries. Use the smaller study index for reading and annotation, and review the source before sharing the full archive.
+
+[Back to Workflows](../README.md)
