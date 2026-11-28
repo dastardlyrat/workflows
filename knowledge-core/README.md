@@ -1,48 +1,28 @@
 # Knowledge Core Alpha 0.3.0a1
 
-## Access and release status - 2026-11-28
+Knowledge Core is a local catalog that records where a file was observed separately from which bytes it contained. This alpha can search catalogued metadata, perform opt-in content operations, and export, verify, and restore a snapshot. It does not synthesize knowledge or infer relationships.
 
-This repository and its [Knowledge Core download](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) are **private staging**. The archive filename's `public-anonymous` label describes the supplied build, not anonymous public accessibility. Unauthenticated visitors cannot download it from this private repository. Artifact-level anonymization does not itself publish a release or change access permissions. No separate public release is established by this index; publication would require its own approved destination and verified public readback.
+[Download the anonymous ZIP](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) · [Archive checksums](../downloads/SHA256SUMS). This copy is staged in a private repository; anonymity describes the archive, not access to it.
 
-This directory indexes the **privately staged anonymous Knowledge Core Alpha 0.3.0a1** package stored in the repository's download area.
+## Try it on the bundled sample
 
-## Download
+Extract the ZIP, then open a terminal in the extracted package. Use Python **3.11+** with SQLite **FTS5** support; no third-party package is required. Start with a fresh test database and keep it outside the scanned directory.
 
-- [Knowledge Core Alpha 0.3.0a1 anonymous ZIP](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip)
-- Repository checksum index: [downloads/SHA256SUMS](../downloads/SHA256SUMS)
-
-SHA-256:
-
-```text
-ad51c823dfe696e94d0d3191fab4603399e59aae6509ca6267e3fa56769745fd
+```sh
+python tools/verify_install.py
+python kc.py init --db sample.sqlite3
+python kc.py scan --db sample.sqlite3 examples/corpus
+python kc.py search --db sample.sqlite3 "sample.md"
 ```
 
-## Implemented alpha surface
+This sequence catalogs metadata without requesting file-content hashes or text indexing. On Windows use `py -3` if appropriate; Windows was not exercised in the recorded release validation. Use the included README for content-read flags, explicit schema migration, supported formats, snapshot commands, and filesystem requirements.
 
-The package provides a local CLI vertical slice with:
+## Choose how much data to retain
 
-- filesystem inventory and append-preserved scan observations;
-- separate occurrence UUIDs and SHA-256 content versions;
-- metadata-only scanning by default, with explicit content-read/index flags;
-- metadata search and SQLite FTS5 text search;
-- append-only user assertions;
-- structured extraction for supported text, JSON, CSV, HTML, XML, DOCX and ZIP-inventory cases;
-- SQLite, JSONL and XML snapshot representations;
-- independent snapshot verification and fresh-database restore.
+- **Metadata only:** record file occurrences and search the catalog without retaining file text.
+- **Content fingerprint and extraction:** hashing is opt-in. Extraction requires a catalogued hash and an explicit content read, and rejects a source whose current bytes no longer match. Retaining or indexing extracted text requires a separate flag. ZIP extraction is member inventory only.
+- **Snapshot handoff:** the archive carries SQLite, JSONL, and XML representations with an internal manifest. Export requires explicit permission, including a separate content-export flag when text has been retained. Verification checks snapshot consistency; restore uses a fresh database.
 
-The executable is not the full Knowledge Core architecture and does not implement canonical `hexdocID`, signed provenance, remote replication, multiwriter operation, semantic/vector retrieval, or automatic semantic derivation.
+The packaged receipts report **51 runtime tests passing**, a clean-install smoke pass, and **23 internal manifest files verified**. That evidence does not establish historical authenticity, hostile-file safety, or production crash durability. Semantic derivation, vector retrieval, remote replication, multiwriter operation, signed provenance, and canonical `hexdocID` are outside this alpha. Package sanitization does not guarantee unlinkability to other history.
 
-## Verification boundary
-
-The supplied package receipts record:
-
-- **51/51 runtime tests passing**;
-- clean-install smoke: **PASS**;
-- **23/23** internal release-manifest files verified;
-- package-level identifier/path sanitization checks.
-
-Windows compatibility was not executed in the recorded release validation. Snapshot verification establishes internal agreement with the package manifest, not independently authenticated historical origin.
-
-## Privacy boundary
-
-This is the artifact-level anonymous build. Direct personal/account identifiers, private paths, repository handles and exact build-host fingerprints were removed from the supplied evidence package. The package does not claim protection against stylometric linkage or comparison with separately published development history.
+[Back to Workflows](../README.md)

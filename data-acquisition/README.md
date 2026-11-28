@@ -1,16 +1,23 @@
 # Generic data acquisition workflow
 
-Use this package to plan and carry out bounded data acquisition, preserve raw captures, record provenance, validate outputs and deliver a traceable result. It is reusable across files, exports, APIs, records and other source types after their requirements are specified. It provides instructions and blank templates, not automated source connectors.
+Use this workflow when the handoff needs to show **what was collected, where it came from, what changed, and what could not be recovered**. It works with files, exports, API responses, and records once the source, access, and capture rules have been defined. The package supplies instructions and blank records; it does not connect to sources or enforce permissions.
 
-## Start
+## Run a bounded batch
 
-1. Read [WORKFLOW.md](WORKFLOW.md) and [DATA_HANDLING_RULES.md](DATA_HANDLING_RULES.md).
-2. Fill a copy of [JOB_SETUP.json](templates/JOB_SETUP.json) with the purpose, sources, access boundaries, destinations and completion criteria.
-3. Use [BATCH_PLAN.json](templates/BATCH_PLAN.json) to define a bounded batch and obtain approval before production.
-4. Fill copies of the remaining templates as acquisition, transformation, validation and exception events occur. [TEMPLATE_GUIDE.md](TEMPLATE_GUIDE.md) explains the fields and status meanings.
+1. **Define the job.** Copy [Job Setup](templates/JOB_SETUP.json) and record the objective, approved sources, exclusions, destinations, and acceptance criteria.
+2. **Identify the source.** Use [Source Record](templates/SOURCE_RECORD.json) to distinguish what the source claims from what you observed. Inspect only what is needed to define the capture.
+3. **Get clearance.** Fill a [Batch Plan](templates/BATCH_PLAN.json) with the selection, method, limits, expected outputs, and validation. A new production scope starts `CLOSED`; approval is separate from a template field or tool result.
+4. **Preserve the capture.** Record raw bytes when available, along with selection, timestamp and timezone, tool version, byte count, and SHA-256 in an [Acquisition Record](templates/ACQUISITION_RECORD.json). For an export or query, document the capture boundary rather than calling the result the whole source.
+5. **Transform copies and report gaps.** Keep raw captures unchanged. Record derivatives in a [Transformation Record](templates/TRANSFORMATION_RECORD.json), and partial results, blockers, or approved changes of approach in a [Wall and Pivot Record](templates/WALL_AND_PIVOT_RECORD.json).
+6. **Verify the handoff.** Use a [Validation Record](templates/VALIDATION_RECORD.json) to report the checks performed, what passed, any gaps, and the acceptance decision if one was made.
 
-Keep the original blank templates. Null and empty fields mean unfilled; they do not establish absence, zero, permission or successful completion. Choose record rules from the actual source requirements before collecting data.
+Keep the original templates blank. Their null and empty fields are unfilled placeholders, not evidence of absence, zero, permission, or completion. Keep credentials out of routine records, and resolve any conflict between raw preservation and handling rules before collection.
 
-Each new production scope defaults to CLOSED under this workflow. Human clearance, acquisition progress, data integrity and final acceptance remain separate states. Templates do not technically enforce permissions or authorize software.
+## Reference and evidence
 
-The package includes no personal paths, named datasets, historical backlog or source payloads. PACKAGE_INFO.json identifies its scope, and VALIDATION.json records the package checks. MANIFEST.sha256 covers all delivered files except itself.
+- [Full procedure](WORKFLOW.md) · [Data handling rules](DATA_HANDLING_RULES.md) · [Template guide](TEMPLATE_GUIDE.md)
+- [Package scope](PACKAGE_INFO.json) · [Recorded validation](VALIDATION.json) · [Checkout checksums](MANIFEST.sha256) · [Original ZIP](../downloads/generic-data-acquisition-workflow-2026-11-28.zip)
+
+The recorded 573 checks cover the templates, blank defaults, links, privacy scans, preservation, and package integrity. No acquisition or source code execution was performed in that validation.
+
+[Back to Workflows](../README.md)

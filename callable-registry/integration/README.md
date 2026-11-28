@@ -1,28 +1,31 @@
-# Callable registry integration workflow
+# Callable registry: integration example
 
-Use this ES module to register local callable factories, create callable instances with owned state, clone those instances, and reconstruct a locally produced descriptor with the same registered type. The module is unchanged from the registered source bytes.
+Register a local factory, create a callable with its own state, clone it, and rebuild it from a descriptor. This guide runs a small example against the unchanged registered ES module. For evidence about the source bytes themselves, see [Callable source extraction](../extraction/README.md).
 
-## Start here
+## Run the example
 
-1. Extract the complete folder from the ZIP.
-2. Open a terminal in that folder and run `node --version`. The packaged checks used **v24.14.0**; other runtimes have not been checked here.
-3. Run `node example.mjs`. It imports the module beside it and checks the worked example. No package installation is required for this example.
-4. Read [WORKFLOW.md](WORKFLOW.md) before adapting the factory or accepting descriptors from elsewhere.
+From this directory, use Node.js. The recorded checks used **v24.14.0**; the example needs no additional packages.
 
-The example expects result 15 with counts 1, 2 and 2 for the first original call, clone call and next original call. Rebuilding the original descriptor then produces result 15 with count 3 while the original stays at count 2.
+```sh
+node --version
+node example.mjs
+```
 
-## Files
+[The example](example.mjs) uses a local `math.add.v1` factory. Every call returns 15. Watch the execution counts to see which state changed:
 
-- `callable-registry.mjs`: the original module bytes reconstructed from verified line records.
-- `example.mjs`: a generated integration example using the source's math.add.v1 pattern.
-- `WORKFLOW.md`: the integration sequence, data boundaries and unresolved limits.
-- `SOURCE_PROVENANCE.json`: source hash and reconstruction method; origin-machine references are omitted.
-- `VALIDATION.json`: the two bounded execution results. Current status: **PASS**.
-- `STATIC_EXTRACTION_REPORT.md`: sanitized historical static analysis with source-line references. Its unexecuted-test wording applies to that earlier mining run; current executions are in VALIDATION.json.
-- `MANIFEST.sha256`: hashes of the packaged files.
+| Step | Returned count | What it checks |
+| --- | ---: | --- |
+| Call the original | 1 | The factory created working local state. |
+| Clone, then call the clone | 2 | The clone started with a copy of the original count. |
+| Call the original again | 2 | Calling the clone did not advance the original. |
+| Rebuild the original’s descriptor and call it | 3 | The rebuilt callable advanced while the original stayed at 2. |
 
-Start with ordinary data properties and locally registered factories. Descriptor schema validation, accessor-policy enforcement, metadata forwarding and some graph-identity behavior require application decisions or further controlled work; see WORKFLOW.md.
+## Before you adapt it
 
-## Privacy
+Start with plain data and factories registered by your application. Treat a descriptor as data, not permission to install or run a factory. Validate its version and shape and allowlist its type before accepting an externally supplied descriptor. Do not rely on automatic metadata forwarding, accessor policy enforcement, or preservation of shared references across fields or repeated built-ins; those cases are outside the example’s proof.
 
-Personal filesystem paths, project-specific record identifiers, external evidence references and raw runtime logs have been removed. The module and integration example are unchanged. The static report retains line references into the packaged module.
+The [validation record](VALIDATION.json) preserves two bounded results: the embedded smoke check and the worked example. The [static report](STATIC_EXTRACTION_REPORT.md) predates those executions. Sanitization preserved the module and example bytes while omitting private paths, external evidence locations, project IDs, and raw logs.
+
+[Integration workflow and API details](WORKFLOW.md) · [Source provenance](SOURCE_PROVENANCE.json) · [Checkout checksums](MANIFEST.sha256) · [Original ZIP](../../downloads/callable-registry-integration-workflow-sanitized.zip)
+
+[Back to Workflows](../../README.md)

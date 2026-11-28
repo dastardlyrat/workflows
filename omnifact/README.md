@@ -1,24 +1,23 @@
 # Omnifact Reference v0.8.0
 
-Omnifact is a research reference for governing an artifact throughout its lifecycle. The payload keeps its native format. The surrounding records track identity, provenance, authority, validation, generation history, and recovery evidence.
+Omnifact is a research implementation for governing artifacts across their lifecycle. It keeps the payload in its native format and records identity, provenance, authority, validation, generation history, and recovery evidence alongside it.
 
-## Download and verify
+[Download the anonymous ZIP](../downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) · [Archive checksums](../downloads/SHA256SUMS). This copy is staged in a private repository. Its filename does not imply public access or hide hosting account metadata.
 
-[Omnifact Reference v0.8.0 anonymous ZIP](../downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) · [Archive checksums](../downloads/SHA256SUMS)
+## Start with one construction plan
 
-```text
-SHA-256  1a56b97d3aaba26efed4fcea3792f56f67f1f824d85f06a166473f7ac7be3e34
-Bytes    174428
-```
+Extract the ZIP and look under `examples/composition/`. Follow the three inputs in order:
 
-This is a privately staged copy of the anonymous release candidate. The archive's label describes the package, not access to this repository or anonymity of the hosting account or commit history.
+1. **Profile:** supplies configuration and constraints.
+2. **Recipe:** specifies a construction and what it requires.
+3. **Construction request:** provides explicit choices for a particular plan.
 
-## What v0.8.0 adds
+Read the sample inputs beside `VALIDATION_STATUS.md`. v0.8.0 preserves configuration lineage, reports conflicts instead of silently picking a winner, refuses ambiguous capability bindings, and records plan and payload digests when a construction is committed. Profiles and recipes can declare required authority; they cannot grant it. Planning and committing are separate.
 
-Profiles and recipes, together with an explicit construction request, produce a plan for Omnifact-GEN. The reference preserves configuration lineage, flags unresolved conflicts, refuses ambiguous capability bindings, and records the plan and payload digests when validation permits a commit. Profiles and recipes can require authority but cannot grant it.
+## Inspect the evidence
 
-## Inspect the reference
+The reference targets **Python 3.11+**. Use `RELEASE_MANIFEST.json` to verify the extracted payload. The package metadata and manifest identify v0.8.0; the README inside the unchanged ZIP still has a v0.7.0 heading.
 
-The package targets Python 3.11 or later. Start with `VALIDATION_STATUS.md` for v0.8.0 scope, `examples/composition/` for sample inputs, and `RELEASE_MANIFEST.json` for internal file hashes. The extracted `README.md` carries an older heading; the release manifest and package metadata identify this archive as v0.8.0.
+The package records **141 pytest passes** and **55 reference harness passes**. That evidence covers the documented reference scope. It does not establish production isolation, full Loss Recovery / Maximum Salvage, Reconstruction / Transmigration, or an independent external attester.
 
-The supplied receipts record 141 pytest passes and 55 reference harness passes. Those receipts cover the documented reference behavior. They do not establish production isolation, full loss recovery and maximum salvage, reconstruction and transmigration, or independent external attestation.
+[Back to Workflows](../README.md)

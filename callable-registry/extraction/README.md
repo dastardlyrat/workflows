@@ -1,30 +1,26 @@
-# Repeatable callable source extraction
+# Callable registry: exact source extraction
 
-Extract the registered callable-registry source as exact text and verify the saved records without executing its JavaScript. The source snapshot matches the registered SHA-256 `cd7b296ea18077fd55416be3b0008bac398043c02038ec1d76ac17172459bc8e`.
+Recover every line of the registered callable-registry source as evidence, without executing its JavaScript. A separate verifier checks that the line records reconstruct the approved source byte for byte.
 
-## Run the workflow
+## Run the extractor and verifier
 
-Use Python 3.10 or newer. The supplied checks used Python 3.14.3. No extra packages are required. In a terminal inside this folder, run:
+Use Python **3.10+**, with no additional packages. The saved validation used Python 3.14.3. From this directory:
 
-```text
+```sh
 python extract.py --output run-01
 python verify.py run-01
 ```
 
-On Windows, use `py -3` instead of `python` if that is your installed Python command. Choose a new output folder for each run. The parent folder must exist. The tool refuses an existing output path and does not overwrite it.
+On Windows, use `py -3` if that is your Python launcher. Choose a new output directory under an existing parent. The extractor refuses an existing destination and rejects a source that does not match the approved profile. Use `--source path-to-file` only to point to another copy of the same registered bytes; a different source needs its own reviewed profile.
 
-The extractor writes a source snapshot, exact line records, the profile, a source manifest, a short report and a hash manifest. The separate verifier checks file integrity, each one-based line quotation, coverage, historical partition labels and exact byte reconstruction. A PASS is limited to those checks.
+## Read the result
 
-## Explicit source profile
+- The output keeps the source snapshot, exact one-based line records, the profile, a source manifest, a summary, and file hashes together.
+- The [extraction profile](EXTRACTION_PROFILE.json) pins UTF-8 with LF endings, the byte count, the SHA-256 digest, and **1,138 lines**. The historical split is **197 earlier lines and 941 complementary lines**. Those labels preserve extraction coverage; they do not identify function boundaries or assign meaning to markers.
+- This schema reproduces the approved source and coverage, not earlier generated reports. Keep the full output directory as the evidence package.
 
-EXTRACTION_PROFILE.json fixes the source hash, byte count and 1,138-line UTF-8 LF representation. It retains the eight historical ranges containing 197 earlier lines and the complementary 941 lines in tranches of 236 / 235 / 235 / 235. These are historical coverage labels, not function boundaries or a meaning assigned to source markers.
+The [validation record](VALIDATION.json) reports successful extraction and independent verification, plus rejection of a wrong source hash, an existing output path, and a changed quotation even after its fixture manifest was refreshed. The package omits origin-machine paths, project record IDs, and raw runtime logs. Neither the captured JavaScript nor its embedded self-test was run for this extraction.
 
-The new tool preserves all source lines in one record set; its schema is different from the historical extraction JSON. It reproduces source coverage and identity rather than byte-for-byte reproducing earlier generated reports.
+[Full workflow](WORKFLOW.md) · [Source provenance](SOURCE_PROVENANCE.json) · [Checkout checksums](MANIFEST.sha256) · [Original ZIP](../../downloads/repeatable-callable-extraction-workflow-sanitized.zip)
 
-For another copy of the same source, use `--source path-to-file`. A changed hash, encoding or profile is a new source scope requiring review and approval. Do not edit the profile merely to bypass a mismatch. A CLI option or generated status is not human production clearance.
-
-See WORKFLOW.md for the steps, SOURCE_PROVENANCE.json for the reconstruction basis, and VALIDATION.json for the positive and rejection checks. The package does not run the module's embedded self-test.
-
-## Privacy
-
-This copy omits origin-machine locations, project record identifiers and raw runtime logs. Routine extractor output records use package-local source references. The source bytes and approved identity checks are retained.
+For the separate, bounded runtime example, see [Callable registry integration](../integration/README.md). [Back to Workflows](../../README.md)
