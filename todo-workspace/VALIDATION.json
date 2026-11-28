@@ -1,0 +1,54 @@
+{
+  "package": "todo-workspace-local",
+  "version": "1.0.0-local.1",
+  "review_date": "2026-11-28",
+  "result": "PASS",
+  "scope": "Local-only workflow, supplied unit tests, and synthetic CLI exercise; no network component or transport testing.",
+  "environment": {
+    "operating_system": "Windows",
+    "python_version": "3.14.3",
+    "minimum_declared_python": "3.11",
+    "third_party_dependencies": []
+  },
+  "unit_tests": {
+    "tests_run": 16,
+    "failures": 0,
+    "errors": 0,
+    "result": "PASS"
+  },
+  "synthetic_cli": {
+    "empty_initialization": true,
+    "zero_initial_tasks": true,
+    "reinitialization_refused": true,
+    "add_pending_task": true,
+    "sync": true,
+    "check": true,
+    "reports": true,
+    "master_exports": true,
+    "explicit_done_state_and_checkbox": true,
+    "duplicate_task_refused_without_registry_change": true
+  },
+  "release_checks": {
+    "allowlist_enforced": true,
+    "empty_starter_data": true,
+    "workflow_source_preserved": true,
+    "supplied_tests_preserved": true,
+    "network_component_excluded": true,
+    "original_scan_configuration_excluded": true,
+    "original_sanitization_receipts_excluded": true,
+    "generated_state_excluded": true,
+    "selected_files_reviewed_for_private_content": true,
+    "bounded_pattern_screen": "No matches requiring redaction in the selected release files."
+  },
+  "unchanged_code_sha256": {
+    "Todo/workspace-workflow-meta/workflow.py": "37cb3529e4c03fbea64b09a1b73007d4dff62d91543472330abb6022a8bca599",
+    "Todo/workspace-workflow-meta/tests/test_workflow.py": "318300057afbd1a42fa1993e2ccb892b1cda47f94e768fed2ac9fe3d06923446"
+  },
+  "limits": [
+    "Tests cover their stated cases; no universal correctness or concurrency guarantee.",
+    "No network, two-machine, deployment, or security certification is asserted.",
+    "The implementation is unchanged; this release is a packaging and documentation derivative.",
+    "Generated local records can contain task text and machine paths and require separate review before sharing.",
+    "No new project-wide license is assigned."
+  ]
+}

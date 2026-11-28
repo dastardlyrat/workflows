@@ -8,6 +8,7 @@ Start here when you need to collect data without losing its provenance, preserve
 
 | If you need to… | Start here | What to expect |
 | --- | --- | --- |
+| Maintain local task records and explicit state history | [Todo Workspace Local](todo-workspace/README.md) | An empty Python workflow with source pins, checklist alignment, reports, and master export. No network transport is bundled. |
 | Collect and hand off a bounded set of data | [Data acquisition](data-acquisition/README.md) | Seven blank templates for scope, raw captures, transformations, exceptions, and validation. No connector or dataset is bundled. |
 | Preserve and verify exact source text | [Callable source extraction](callable-registry/extraction/README.md) | All 1,138 lines of the registered source, with an independent byte-for-byte reconstruction check. The JavaScript is not executed. |
 | Try callable creation, cloning, and reconstruction | [Callable registry integration](callable-registry/integration/README.md) | An unchanged ES module and a small Node example that demonstrates independent state. |
@@ -22,6 +23,7 @@ The two callable guides use the same registered source. Read **extraction** for 
 
 | Package | Download |
 | --- | --- |
+| Todo Workspace Local 1.0.0-local.1 | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
 | Data acquisition | [ZIP](downloads/generic-data-acquisition-workflow-2026-11-28.zip) |
 | Callable source extraction | [ZIP](downloads/repeatable-callable-extraction-workflow-sanitized.zip) |
 | Callable registry integration | [ZIP](downloads/callable-registry-integration-workflow-sanitized.zip) |
