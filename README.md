@@ -15,6 +15,7 @@ Reusable procedures and small tools for acquiring data, preserving exact source 
 | Callable registry integration | Register local factories, create and clone callable instances with owned state, and rebuild a locally produced descriptor. Includes the ES module and a runnable example. | [Guide](callable-registry/integration/README.md) |
 | MAGE Core sanitized subset | Inspect the source-declared 0.1.7-prealpha contracts, attachment template, adapter and general tools in an unconfigured, sanitized core subset. | [Guide](magecore-1.7/README.md) |
 | Knowledge Core Alpha 0.3 | Inspect and locally evaluate the anonymous Knowledge Core alpha: provenance-conscious cataloging, structured extraction, search, three-format snapshots, and verified restore. | [Release index](knowledge-core/README.md) |
+| Omnifact Reference v0.8.0 | Review the governed artifact lifecycle and profile/recipe composition reference. | [Release index](omnifact/README.md) |
 
 These workflows can be used independently. The extraction workflow is bound to the supplied source profile; adapting it to another source requires an agreed profile and rules.
 
@@ -29,11 +30,13 @@ These workflows can be used independently. The extraction workflow is bound to t
 │   └── integration/
 ├── magecore-1.7/
 ├── knowledge-core/
+├── omnifact/
 └── downloads/
     ├── generic-data-acquisition-workflow-2026-11-28.zip
     ├── repeatable-callable-extraction-workflow-sanitized.zip
     ├── callable-registry-integration-workflow-sanitized.zip
     ├── knowledge-core-alpha-0.3.0a1-public-anonymous.zip
+    ├── omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip
     └── SHA256SUMS
 ```
 
@@ -96,6 +99,7 @@ Automatic synopsis, synthesis, implication generation and relationship derivatio
 - [Sanitized callable extraction ZIP](downloads/repeatable-callable-extraction-workflow-sanitized.zip)
 - [Sanitized callable integration ZIP](downloads/callable-registry-integration-workflow-sanitized.zip)
 - [Knowledge Core Alpha 0.3 anonymous ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip)
+- [Omnifact Reference v0.8.0 anonymous ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip)
 - [Archive checksums](downloads/SHA256SUMS)
 
 Each workflow directory also contains `MANIFEST.sha256` for its own files. From the repository root, systems with `sha256sum` can verify the ZIPs with:
