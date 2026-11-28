@@ -1,6 +1,6 @@
 # Workflows
 
-Start here when you need to collect data without losing its provenance, preserve source text exactly, or evaluate a reference implementation against its recorded checks. The six guides are independent: pick the one that fits your task.
+Start here when you need to collect data without losing its provenance, preserve source text exactly, or evaluate a reference implementation against its recorded checks. Pick the workflow that fits your task.
 
 **Private staging.** Everything linked here is in this private repository. A ZIP labeled `public-anonymous` is an anonymized build, not a public download link.
 
@@ -14,6 +14,7 @@ Start here when you need to collect data without losing its provenance, preserve
 | Inspect MAGE Core’s project attachment and mining contracts | [MAGE Core](magecore-1.7/README.md) | A sanitized prealpha subset with an unconfigured template and static validation. |
 | Build and restore a local catalog | [Knowledge Core Alpha 0.3.0a1](knowledge-core/README.md) | A Python CLI with opt-in content reads and verified snapshot restore. |
 | Evaluate artifact construction and governance | [Omnifact Reference v0.8.0](omnifact/README.md) | A Python reference for provenance, validation, authority, and profile/recipe composition. |
+| Archive and reconstruct an image from JSON | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) | Original-byte recovery, point and region annotations, and derived 2D rasters. |
 
 The two callable guides use the same registered source. Read **extraction** for evidence that the source bytes were preserved. Read **integration** to see what the local example does with those bytes. Their validation results answer different questions.
 
@@ -27,6 +28,7 @@ The two callable guides use the same registered source. Read **extraction** for 
 | MAGE Core | [Browse the retained subset](magecore-1.7/) |
 | Knowledge Core Alpha 0.3.0a1 | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
 | Omnifact Reference v0.8.0 | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
+| Forensic image reconstruction | [ZIP](downloads/forensic-image-reconstruction.zip) |
 
 From a checkout at the repository root, verify the downloads against [SHA256SUMS](downloads/SHA256SUMS):
 
