@@ -1,6 +1,10 @@
 # Knowledge Core Alpha 0.3.0a1
 
-This directory indexes the **anonymous public Knowledge Core Alpha 0.3.0a1** package stored in the repository's download area.
+## Access and release status - 2026-11-28
+
+This repository and its [Knowledge Core download](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) are **private staging**. The archive filename's `public-anonymous` label describes the supplied build, not anonymous public accessibility. Unauthenticated visitors cannot download it from this private repository. Artifact-level anonymization does not itself publish a release or change access permissions. No separate public release is established by this index; publication would require its own approved destination and verified public readback.
+
+This directory indexes the **privately staged anonymous Knowledge Core Alpha 0.3.0a1** package stored in the repository's download area.
 
 ## Download
 
@@ -30,7 +34,7 @@ The executable is not the full Knowledge Core architecture and does not implemen
 
 ## Verification boundary
 
-The packaged public receipts record:
+The supplied package receipts record:
 
 - **51/51 runtime tests passing**;
 - clean-install smoke: **PASS**;
@@ -41,4 +45,4 @@ Windows compatibility was not executed in the recorded release validation. Snaps
 
 ## Privacy boundary
 
-This is the artifact-level anonymous build. Direct personal/account identifiers, private paths, repository handles and exact build-host fingerprints were removed from the public evidence package. The package does not claim protection against stylometric linkage or comparison with separately published development history.
+This is the artifact-level anonymous build. Direct personal/account identifiers, private paths, repository handles and exact build-host fingerprints were removed from the supplied evidence package. The package does not claim protection against stylometric linkage or comparison with separately published development history.

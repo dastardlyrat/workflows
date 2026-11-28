@@ -1,5 +1,9 @@
 # Workflows
 
+## Access and release status - 2026-11-28
+
+This repository and its [Knowledge Core download](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) are **private staging**. The archive filename's `public-anonymous` label describes the supplied build, not anonymous public accessibility. Unauthenticated visitors cannot download it from this private repository. Artifact-level anonymization does not itself publish a release or change access permissions. No separate public release is established by this index; publication would require its own approved destination and verified public readback.
+
 Reusable procedures and small tools for acquiring data, preserving exact source text, and integrating registered callable behavior. Each workflow includes its own instructions, provenance or scope information, validation record, and integrity manifest.
 
 ## Choose a workflow
@@ -80,7 +84,7 @@ The package records static privacy, JSON, Python AST, PowerShell syntax, interna
 
 ## Knowledge Core Alpha 0.3.0a1
 
-[knowledge-core/](knowledge-core/README.md) indexes the anonymous public Knowledge Core Alpha 0.3.0a1 package. This release is a local CLI vertical slice for knowledge cataloging: filesystem observations, separate occurrence/content identity, opt-in SHA-256 hashing and text indexing, structured extraction for supported formats, metadata/full-text search, user assertions, and SQLite+JSONL+XML snapshot verification and restore.
+[knowledge-core/](knowledge-core/README.md) indexes the privately staged anonymous Knowledge Core Alpha 0.3.0a1 package. This release is a local CLI vertical slice for knowledge cataloging: filesystem observations, separate occurrence/content identity, opt-in SHA-256 hashing and text indexing, structured extraction for supported formats, metadata/full-text search, user assertions, and SQLite+JSONL+XML snapshot verification and restore.
 
 The supplied anonymous package records **51/51 runtime tests passing**, a successful clean-install smoke workflow, and **23/23** internal release-manifest files verified. Those receipts are bounded evidence for the packaged alpha; they do not establish source authenticity, hostile-filesystem security, production crash durability, or Windows compatibility. Windows was not executed during the recorded release validation.
 
