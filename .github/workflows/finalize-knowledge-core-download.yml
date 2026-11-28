@@ -1,0 +1,59 @@
+name: Finalize Knowledge Core download
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.upload/knowledge-core-0.3.0a1/READY'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  reconstruct:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Reconstruct and verify anonymous release
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import base64
+          import hashlib
+
+          stage = Path(".upload/knowledge-core-0.3.0a1")
+          parts = sorted(stage.glob("part-*.b64"))
+          if not parts:
+              raise SystemExit("No upload parts found")
+
+          encoded = "".join(p.read_text(encoding="ascii").strip() for p in parts)
+          data = base64.b64decode(encoded, validate=True)
+          expected = "ad51c823dfe696e94d0d3191fab4603399e59aae6509ca6267e3fa56769745fd"
+          actual = hashlib.sha256(data).hexdigest()
+          if actual != expected:
+              raise SystemExit(f"SHA-256 mismatch: {actual}")
+
+          out = Path("downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip")
+          out.write_bytes(data)
+          print(f"wrote {out} ({len(data)} bytes) sha256={actual}")
+          PY
+
+          grep 'downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip' downloads/SHA256SUMS | sha256sum --check -
+
+      - name: Commit verified download
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip
+          git rm -r .upload/knowledge-core-0.3.0a1
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+            exit 0
+          fi
+          git commit -m "Finalize anonymous Knowledge Core Alpha 0.3 download"
+          git push
