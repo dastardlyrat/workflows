@@ -8,7 +8,7 @@ The objective is persistent intelligibility: an artifact should remain inspectab
 
 [Download the anonymous reference ZIP](../downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) · [SHA-256 checksums](../downloads/SHA256SUMS) · [Workflow index](../README.md)
 
-The repository is currently private staging. The archive omits personal author attribution; this does not anonymize hosting accounts or commit metadata.
+This copy is publicly downloadable from Workflows. The archive omits personal author attribution; this does not anonymize hosting accounts or commit metadata.
 
 ## Architecture
 

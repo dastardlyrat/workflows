@@ -2,7 +2,7 @@
 
 Start here when you need to collect data without losing its provenance, preserve source text exactly, or evaluate a reference implementation against its recorded checks. Pick the workflow that fits your task.
 
-**Private staging.** Everything linked here is in this private repository. A ZIP labeled `public-anonymous` is an anonymized build, not a public download link.
+**Public repository.** The guides and downloads in this repository are publicly accessible. Where a ZIP is labeled `public-anonymous`, that describes the package contents; it does not anonymize the GitHub account or commit history.
 
 ## Choose a starting point
 

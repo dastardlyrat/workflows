@@ -2,7 +2,7 @@
 
 Knowledge Core is a local catalog that records where a file was observed separately from which bytes it contained. This alpha can search catalogued metadata, perform opt-in content operations, and export, verify, and restore a snapshot. It does not synthesize knowledge or infer relationships.
 
-[Download the anonymous ZIP](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) · [Archive checksums](../downloads/SHA256SUMS). This copy is staged in a private repository; anonymity describes the archive, not access to it.
+[Download the anonymous ZIP](../downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) · [Archive checksums](../downloads/SHA256SUMS). This copy is publicly downloadable here. Anonymization applies to the archive, not the hosting account or commit history.
 
 ## Try it on the bundled sample
 
