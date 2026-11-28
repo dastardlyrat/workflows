@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "rules": [
+    {"id":"R01","priority":10,"field":"board_error","equals":true,"decision":"conflict","reason":"The task marker is missing or duplicated. Repair the board identity before synchronization."},
+    {"id":"R02","priority":20,"field":"source_missing","equals":true,"decision":"source-review","reason":"The pinned source is unavailable. Preserve the task and resolve its locator."},
+    {"id":"R03","priority":30,"field":"source_changed","equals":true,"decision":"source-review","reason":"Source bytes differ from the collected pin. Review the change before relying on the old task text."},
+    {"id":"R04","priority":40,"field":"origin_review","equals":true,"decision":"source-review","reason":"Assistant origin or currentness remains unconfirmed for this project copy."},
+    {"id":"R05","priority":50,"field":"state","equals":"done","decision":"completed-record","reason":"Completion is recorded by a local checklist or explicit state update; no implementation proof is inferred."},
+    {"id":"R06","priority":60,"field":"state","equals":"deferred","decision":"hold","reason":"The task is deferred. Retain it outside the next-work queue."},
+    {"id":"R07","priority":70,"field":"state","equals":"blocked","decision":"blocked","reason":"A recorded prerequisite is unresolved."},
+    {"id":"R08","priority":80,"field":"state","equals":"rejected","decision":"hold","reason":"The task is rejected and retained for history."},
+    {"id":"R09","priority":90,"field":"state","equals":"review","decision":"human-review","reason":"The task records a design question or human review gate."},
+    {"id":"R10","priority":100,"field":"state","equals":"proposed","decision":"proposal-review","reason":"The task remains a proposal; collection does not admit it as active work."},
+    {"id":"R11","priority":110,"field":"state","equals":"partial","decision":"partial-work","reason":"Only part of the obligation is implemented; retain its remaining work."},
+    {"id":"R12","priority":120,"field":"state","equals":"pending","decision":"candidate-work","reason":"The record is pending and has no detected workflow hold. Execution still requires its own task scope."}
+  ],
+  "default": {"decision":"human-review","reason":"No rule covers these facts. Preserve the record for review."}
+}

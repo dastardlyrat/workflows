@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "name": "Todo Workspace Local",
+  "version": "1.0.0-local.1",
+  "project_type": "local-workflow-expert-system",
+  "todo_root": "..",
+  "input_snapshot": "../tasks.json",
+  "source_pins": "../_scan/selected-sources.json",
+  "purpose": "Maintain explicit Todo records, source evidence, state history, and review decisions.",
+  "capabilities": [
+    "maintain-local-task-state",
+    "synchronize-known-checkboxes",
+    "export-portable-master-list"
+  ],
+  "limits": [
+    "No task execution",
+    "No autonomous source admission",
+    "No inferred completion",
+    "No credentials or personal task data bundled",
+    "No network transport bundled"
+  ]
+}
