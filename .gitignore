@@ -1,0 +1,6 @@
+# Generated extraction runs and local Python environments.
+**/run-*/
+**/.callable-extraction-*/
+**/__pycache__/
+*.py[cod]
+.venv/

@@ -1,0 +1,23 @@
+{
+  "package": "generic-data-acquisition-workflow",
+  "version": "1.0",
+  "prepared_date": "2026-11-28",
+  "scope": "Instructions and seven blank templates; no acquisition engine or acquired source payloads.",
+  "approval": {
+    "response": "yes but make it generic data acquisition",
+    "scope": "Generalize the workflow across source types; remove domain/project-specific references; preserve previous packages and provide a new verified ZIP."
+  },
+  "derivation_basis": [
+    {
+      "role": "prior_workflow",
+      "sha256": "bd9bb0a5e9b27fe5fde96fd0e56d1b9047bb04915f038fc46c2f35ad1682d5fd"
+    },
+    {
+      "role": "prior_template_guide",
+      "sha256": "cbb081a17ffe8f8f3591320faf22482b2ad24913399a1d1cc8dea1b61e086101"
+    }
+  ],
+  "adaptation": "Rewritten for general acquisition; private locators, domain-specific classifications, historical reports, backlog, named sources and prior runtime results are excluded.",
+  "template_count": 7,
+  "data_acquired_by_packaging": false
+}

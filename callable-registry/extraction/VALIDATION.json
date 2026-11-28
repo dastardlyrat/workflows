@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "check": "extraction",
+      "result": "PASS"
+    },
+    {
+      "check": "independent_verification",
+      "result": "PASS"
+    },
+    {
+      "check": "wrong_hash_rejected",
+      "result": "PASS"
+    },
+    {
+      "check": "existing_output_preserved",
+      "result": "PASS"
+    },
+    {
+      "check": "altered_quotation_rejected",
+      "result": "PASS"
+    }
+  ],
+  "independent_verifier_checks": 2510,
+  "source_lines_verified": 1138,
+  "source_sha256": "cd7b296ea18077fd55416be3b0008bac398043c02038ec1d76ac17172459bc8e",
+  "source_bytes_unchanged": true,
+  "source_javascript_executed": false,
+  "privacy_checks": {
+    "personal_filesystem_paths_removed": true,
+    "project_record_ids_removed": true,
+    "raw_runtime_logs_removed": true,
+    "routine_generated_records_checked_for_local_paths": true,
+    "archive_metadata_normalized": true
+  },
+  "scope": "Package content and routine generated outputs inspected; extractor and verifier behavior rechecked. No source JavaScript execution."
+}

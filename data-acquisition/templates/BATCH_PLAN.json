@@ -1,0 +1,23 @@
+{
+  "template_status": "UNFILLED",
+  "batch_id": null,
+  "job_id": null,
+  "gate_state": "CLOSED",
+  "intended_outcome": null,
+  "governing_requirements_and_reports": [],
+  "source_scope_and_identity_requirements": null,
+  "selection_and_acquisition_rules": null,
+  "parsing_or_transformation_rules": null,
+  "record_schema_reference": null,
+  "record_byte_time_and_cost_limits": null,
+  "outputs_and_exact_destinations": null,
+  "validation_plan": null,
+  "exclusions": [],
+  "human_approval": {
+    "response": null,
+    "attributable_locator": null,
+    "approved_scope": null
+  },
+  "allowed_soft_wall_pivots": [],
+  "hard_wall_stop_conditions": []
+}

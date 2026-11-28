@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "checks": 573,
+  "template_count": 7,
+  "required_template_fields_checked": 83,
+  "templates_blank": true,
+  "new_batch_default": "CLOSED",
+  "relative_links_verified": 12,
+  "project_or_domain_specific_references_found": false,
+  "personal_or_drive_paths_found": false,
+  "previous_output_files_preserved": 245,
+  "data_acquisition_performed": false,
+  "source_code_execution_performed": false,
+  "proof_limit": "Documentation, template fields, blank defaults, reference scanning, links, preservation and package integrity only; this is not validation of an acquisition connector or a future dataset."
+}

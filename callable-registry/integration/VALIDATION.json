@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "node_version_used_for_saved_checks": "v24.14.0",
+  "saved_execution_results": [
+    {
+      "check_id": "embedded_source_smoke_test",
+      "historical_status": "PASS",
+      "result": {
+        "ok": true,
+        "tested": [
+          "registered callable clone",
+          "callable internal state copy",
+          "post-clone state divergence",
+          "circular object clone"
+        ]
+      }
+    },
+    {
+      "check_id": "packaged_integration_example",
+      "historical_status": "PASS",
+      "result": {
+        "ok": true,
+        "firstResult": {
+          "result": 15,
+          "executionCount": 1
+        },
+        "cloneResult": {
+          "result": 15,
+          "executionCount": 2
+        },
+        "secondOriginalResult": {
+          "result": 15,
+          "executionCount": 2
+        },
+        "rehydratedResult": {
+          "result": 15,
+          "executionCount": 3
+        }
+      }
+    }
+  ],
+  "runtime_checks_rerun_during_sanitization": false,
+  "module_sha256": "cd7b296ea18077fd55416be3b0008bac398043c02038ec1d76ac17172459bc8e",
+  "example_sha256": "1c889c46fd06ec9d5a49f43663666a6d2d8495568d566bd4c681b25cd601a247",
+  "module_and_example_unchanged": true,
+  "privacy_checks": {
+    "personal_paths_removed": true,
+    "project_record_identifiers_removed": true,
+    "external_input_locations_removed": true,
+    "raw_runtime_logs_removed": true,
+    "archive_metadata_normalized": true
+  },
+  "unresolved": [
+    "Accessor option enforcement",
+    "Descriptor schema-version validation",
+    "Automatic metadata forwarding on descriptor reconstruction",
+    "Cross-field and repeated built-in graph identity",
+    "Registry admission and factory trust"
+  ],
+  "scope": "Saved bounded runtime results preserved as summaries; sanitization verifies content and byte integrity without executing packaged JavaScript."
+}

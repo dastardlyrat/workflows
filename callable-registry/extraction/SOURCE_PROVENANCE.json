@@ -1,0 +1,9 @@
+{
+  "packaged_source": "source/callable-registry.txt",
+  "source_sha256": "cd7b296ea18077fd55416be3b0008bac398043c02038ec1d76ac17172459bc8e",
+  "source_bytes": 41475,
+  "source_lines": 1138,
+  "byte_identity": "Preserved against the approved source profile.",
+  "reconstruction": "UTF-8 without BOM; LF line endings and final LF. Exact source hash retained.",
+  "privacy": "Origin-machine paths, external-record identifiers and external input references removed."
+}

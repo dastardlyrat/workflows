@@ -1,0 +1,2 @@
+# Preserve packaged bytes so source hashes and manifests remain reproducible.
+* -text

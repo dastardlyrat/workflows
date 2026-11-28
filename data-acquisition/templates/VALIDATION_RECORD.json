@@ -1,0 +1,19 @@
+{
+  "template_status": "UNFILLED",
+  "validation_id": null,
+  "job_id": null,
+  "batch_id": null,
+  "input_identity_checks": [],
+  "hash_and_byte_checks": [],
+  "source_to_capture_checks": null,
+  "selection_and_coverage_checks": null,
+  "record_and_locator_checks": null,
+  "transformation_checks": null,
+  "duplicate_and_variant_handling": null,
+  "negative_results_preserved": null,
+  "earlier_output_preservation": null,
+  "manifest_checks": null,
+  "result": null,
+  "unverified_limits": [],
+  "review_or_acceptance_reference": null
+}

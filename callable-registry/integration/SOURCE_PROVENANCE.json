@@ -1,0 +1,20 @@
+{
+  "module": {
+    "path": "callable-registry.mjs",
+    "bytes": 41475,
+    "sha256": "cd7b296ea18077fd55416be3b0008bac398043c02038ec1d76ac17172459bc8e",
+    "byte_identical_to_registered_source": true
+  },
+  "example": {
+    "path": "example.mjs",
+    "sha256": "1c889c46fd06ec9d5a49f43663666a6d2d8495568d566bd4c681b25cd601a247",
+    "status": "Generated local integration example derived from the source math.add.v1 pattern."
+  },
+  "reconstruction": "The module was reconstructed from verified line records using UTF-8 without BOM, LF line endings and a final LF; its original registered SHA-256 matched.",
+  "historical_static_report": {
+    "path": "STATIC_EXTRACTION_REPORT.md",
+    "status": "Sanitized historical static analysis; source-line references retained. Saved runtime results are separate."
+  },
+  "privacy": "Origin-machine paths, external record references, project identifiers, conversation-specific text and raw runtime logs omitted.",
+  "proof_limit": "Byte identity and saved bounded test results do not establish complete behavior, admission authority or ownership."
+}

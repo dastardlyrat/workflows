@@ -1,0 +1,23 @@
+{
+  "template_status": "UNFILLED",
+  "acquisition_id": null,
+  "job_id": null,
+  "batch_id": null,
+  "source_id": null,
+  "method_and_tool_version": null,
+  "approved_selection_or_query": null,
+  "locator_and_locator_scope": null,
+  "request_or_capture_parameters": null,
+  "pagination_or_resume_state": null,
+  "attempted_at_with_timezone": null,
+  "captured_at_with_timezone": null,
+  "raw_artifacts": [],
+  "observed_counts": {
+    "expected": null,
+    "acquired": null,
+    "unavailable": null
+  },
+  "status": null,
+  "errors_and_gap_references": [],
+  "assertions_and_limits": []
+}

@@ -1,0 +1,20 @@
+{
+  "template_status": "UNFILLED",
+  "source_id": null,
+  "source_kind": null,
+  "original_locator": null,
+  "attributed_provider_or_creator": null,
+  "access_basis_reference": null,
+  "reported_identity_or_version": null,
+  "observed_identity_or_version": null,
+  "date_assertions": [],
+  "reported_format": null,
+  "observed_format": null,
+  "reported_encoding": null,
+  "observed_encoding": null,
+  "acquired_artifact_ids": [],
+  "preserved_locations": [],
+  "duplicate_byte_group": null,
+  "access_status": null,
+  "constraints_and_limits": []
+}

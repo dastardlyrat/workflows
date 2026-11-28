@@ -1,0 +1,18 @@
+{
+  "template_status": "UNFILLED",
+  "job_id": null,
+  "purpose": null,
+  "requester_or_owner_reference": null,
+  "governing_requirements": [],
+  "source_roots_or_endpoints": [],
+  "access_boundaries": null,
+  "selection_criteria": null,
+  "excluded_sources_or_fields": [],
+  "data_sensitivity_and_handling": null,
+  "raw_storage_destination": null,
+  "derivative_destination": null,
+  "metadata_and_log_destination": null,
+  "retention_and_disposal_policy": null,
+  "approved_record_schema_reference": null,
+  "completion_criteria": null
+}

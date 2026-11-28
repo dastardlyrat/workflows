@@ -1,0 +1,16 @@
+{
+  "template_status": "UNFILLED",
+  "transformation_id": null,
+  "input_artifact_ids": [],
+  "input_hashes": [],
+  "rule_and_version": null,
+  "tool_and_version": null,
+  "operation": null,
+  "lossy": null,
+  "omitted_or_changed_fields": [],
+  "output_artifact_ids": [],
+  "output_hashes": [],
+  "generated_interpretation": null,
+  "validation_reference": null,
+  "limits": []
+}

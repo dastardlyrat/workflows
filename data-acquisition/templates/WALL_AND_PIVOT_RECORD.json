@@ -1,0 +1,15 @@
+{
+  "template_status": "UNFILLED",
+  "wall_id": null,
+  "job_id": null,
+  "batch_id": null,
+  "class": null,
+  "obstacle": null,
+  "observed_evidence_or_error_locator": null,
+  "attempts_within_scope": [],
+  "authorized_pivot": null,
+  "pivot_authority_reference": null,
+  "result": null,
+  "remaining_gap": null,
+  "stop_reason": null
+}
