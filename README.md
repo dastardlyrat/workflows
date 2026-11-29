@@ -21,6 +21,22 @@ This repository brings together practical tools, worked studies, and research re
 
 These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need. For governed work, [compare the checks for a build plan, artifact generation, and paper action review](atlas/governed-builds.md). A passing check is not permission to execute, deploy, or promote an artifact.
 
+## Try it in the lab
+
+Use copies, fictional records, or material you're authorized to handle. These are small experiments, not promises that the tools can settle every claim.
+
+- **Put a good-looking plan on trial.** Compare the [Three-Structure bootstrap](three-structure-generative-build/README.md) with the [Agentic Control paper exercise](agentic-control/HOWTO.md). What would you put in the blocked queue? What evidence would you ask for next? Nothing in the exercise authorizes execution.
+- **Make a field notebook someone else can check.** Capture two versions of a document you control with the [Data Acquisition templates](data-acquisition/README.md). Keep both originals and make a separate annotated copy. Can a second reader tell what you observed, changed, and left out?
+- **Build a digital mystery.** Split a fictional clue into parts and borrow the [delivery atlas's verification rules](atlas/delivery.md). Give players a trusted reference digest up front. The puzzle is to recover the intended bytes, not to prove who wrote them.
+- **Play spot the drift.** Use the [Kondar overlays](graphic-media/kondar-fidelity-verifier/README.md) to find a detail that moved, vanished, or lost contact with the frame. Then use the [synthetic same-view example](graphic-media/same-view-fidelity-workflow/README.md) as a starting point for your own authorized image.
+
+<details>
+<summary>Mini mystery: the clue matches its checksum. Is it authentic?</summary>
+
+Not from that alone. A match to a separately trusted digest tells you that you recovered the expected bytes. If the clue and the digest came from the same untrusted handoff, they could have been replaced together. Neither kind of check tells you who wrote the clue or whether its story is true.
+
+</details>
+
 ## Capture and preserve
 
 ### [Data acquisition](data-acquisition/README.md)
