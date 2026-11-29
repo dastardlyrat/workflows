@@ -1,0 +1,14 @@
+{
+  "phase_order": [
+    "P-Inventory",
+    "P-Report"
+  ],
+  "unit_order": [
+    "U-Inventory",
+    "U-Report",
+    "U-Review"
+  ],
+  "required_test_obligations": 6,
+  "queue_status": "BLOCKED",
+  "emission_allowed": false
+}

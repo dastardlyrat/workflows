@@ -1,0 +1,211 @@
+{
+  "format_version": "1.0",
+  "project_id": "DOCUMENT-INDEX-DEMO",
+  "status": "DECLARED",
+  "authorities": [
+    {
+      "id": "A-Inventory",
+      "description": "Fictional owner of the local inventory contract; not an authenticated principal."
+    },
+    {
+      "id": "A-Reporting",
+      "description": "Fictional owner of the derived report contract; not an authenticated principal."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "D-Local",
+      "status": "ACCEPTED",
+      "text": "For this fictional plan, use only invented filenames and labels. No filesystem discovery or network access is authorized."
+    },
+    {
+      "id": "D-Reports",
+      "status": "ACCEPTED",
+      "text": "Plan separate inventory, report, and review records. None changes a source item."
+    },
+    {
+      "id": "D-Remote",
+      "status": "QUARANTINED",
+      "text": "Remote discovery is explicitly not adopted and must not appear in any unit or contract."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "C-Inventory",
+      "owner": "A-Inventory",
+      "text": "Inventory records have a stable synthetic ID, label, and evidence status.",
+      "decisions": [
+        "D-Local"
+      ],
+      "resources": [
+        "demo.inventory"
+      ]
+    },
+    {
+      "id": "C-Report",
+      "owner": "A-Reporting",
+      "text": "Sort supplied inventory IDs and report missing records separately; do not infer absent metadata.",
+      "decisions": [
+        "D-Local",
+        "D-Reports"
+      ],
+      "resources": [
+        "demo.report"
+      ]
+    },
+    {
+      "id": "C-Review",
+      "owner": "A-Reporting",
+      "text": "Review compares counts and inputs, without granting release.",
+      "decisions": [
+        "D-Local",
+        "D-Reports"
+      ],
+      "resources": [
+        "demo.review"
+      ]
+    }
+  ],
+  "phases": [
+    {
+      "id": "P-Report",
+      "description": "Only after the inventory plan",
+      "depends_on": [
+        "P-Inventory"
+      ]
+    },
+    {
+      "id": "P-Inventory",
+      "description": "Declare the inert inventory boundary",
+      "depends_on": []
+    }
+  ],
+  "floors": [
+    {
+      "id": "F-Evidence",
+      "description": "Reports and review outputs"
+    },
+    {
+      "id": "F-Foundation",
+      "description": "Input contract and inventory records"
+    }
+  ],
+  "units": [
+    {
+      "id": "U-Review",
+      "owner": "A-Reporting",
+      "phase": "P-Report",
+      "floor": "F-Evidence",
+      "contracts": [
+        "C-Review"
+      ],
+      "decisions": [
+        "D-Local",
+        "D-Reports"
+      ],
+      "depends_on": [
+        "U-Report"
+      ],
+      "outputs": [
+        "GENERATED_TESTS/review-cases.json"
+      ],
+      "entry_gate": "Independent scope and prerequisite evidence required; not evaluated by bootstrap.",
+      "exit_gate": "Independent acceptance of positive and negative behavior required; not evaluated by bootstrap."
+    },
+    {
+      "id": "U-Report",
+      "owner": "A-Reporting",
+      "phase": "P-Report",
+      "floor": "F-Evidence",
+      "contracts": [
+        "C-Report"
+      ],
+      "decisions": [
+        "D-Local",
+        "D-Reports"
+      ],
+      "depends_on": [
+        "U-Inventory"
+      ],
+      "outputs": [
+        "GENERATED_REPORTS/document-index.md"
+      ],
+      "entry_gate": "Independent scope and prerequisite evidence required; not evaluated by bootstrap.",
+      "exit_gate": "Independent acceptance of positive and negative behavior required; not evaluated by bootstrap."
+    },
+    {
+      "id": "U-Inventory",
+      "owner": "A-Inventory",
+      "phase": "P-Inventory",
+      "floor": "F-Foundation",
+      "contracts": [
+        "C-Inventory"
+      ],
+      "decisions": [
+        "D-Local"
+      ],
+      "depends_on": [],
+      "outputs": [
+        "GENERATED_CONFIG/inventory.json"
+      ],
+      "entry_gate": "Independent scope and prerequisite evidence required; not evaluated by bootstrap.",
+      "exit_gate": "Independent acceptance of positive and negative behavior required; not evaluated by bootstrap."
+    }
+  ],
+  "tests": [
+    {
+      "id": "U-Review-POS",
+      "kind": "POSITIVE",
+      "units": [
+        "U-Review"
+      ],
+      "scenario": "Report counts match the inventory.",
+      "expected": "Record bounded consistency evidence."
+    },
+    {
+      "id": "U-Review-NEG",
+      "kind": "NEGATIVE",
+      "units": [
+        "U-Review"
+      ],
+      "scenario": "Inventory count differs from the report.",
+      "expected": "Hold the review and retain both records."
+    },
+    {
+      "id": "U-Report-POS",
+      "kind": "POSITIVE",
+      "units": [
+        "U-Report"
+      ],
+      "scenario": "Two complete records arrive in reverse order.",
+      "expected": "Return stable ID order."
+    },
+    {
+      "id": "U-Report-NEG",
+      "kind": "NEGATIVE",
+      "units": [
+        "U-Report"
+      ],
+      "scenario": "A metadata field is not supplied.",
+      "expected": "Record NOT_SHOWN; do not manufacture a value."
+    },
+    {
+      "id": "U-Inventory-POS",
+      "kind": "POSITIVE",
+      "units": [
+        "U-Inventory"
+      ],
+      "scenario": "Two records have distinct IDs.",
+      "expected": "Retain both records."
+    },
+    {
+      "id": "U-Inventory-NEG",
+      "kind": "NEGATIVE",
+      "units": [
+        "U-Inventory"
+      ],
+      "scenario": "Two labels claim the same ID.",
+      "expected": "Reject the duplicate ID."
+    }
+  ]
+}

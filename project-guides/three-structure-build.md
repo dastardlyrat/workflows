@@ -1,6 +1,6 @@
 # Three-Structure Generative Build: start with a check
 
-**Put a build plan on trial.** Begin with the master build guide, then use the unconfigured sample to see what the bootstrap actually produces: normalized declarations, a Shadow blueprint, and a blocked queue. Compare those outputs with the proposed Building boundary. A completed compile does not create product code.
+**Put a build plan on trial.** Begin with the master build guide, then use the [populated document-index example](../three-structure-generative-build/examples/document-index/README.md) to see what the bootstrap actually produces: normalized declarations, a Shadow blueprint, and a blocked queue. Compare those outputs with the proposed Building boundary. A completed compile does not create product code.
 
 ```mermaid
 flowchart TD
