@@ -10,6 +10,14 @@ Preserve an image, map visible details in pixel coordinates, and verify that the
 | [Kondar fidelity verifier](kondar-fidelity-verifier/README.md) | Ten same-view geometry checks with an exact-copy control and three deliberate failures. | [Verifier ZIP](kondar-fidelity-verifier/kondar-fidelity-verifier.zip) · [Evidence sheet](kondar-fidelity-verifier/kondar-fidelity-evidence.png) |
 | [Same-view fidelity workflow](same-view-fidelity-workflow/README.md) | A configurable comparison tool with source pinning, geometry probes, and a synthetic validation example. | [Workflow ZIP](same-view-fidelity-workflow/same-view-fidelity-workflow.zip) · [Example evidence](same-view-fidelity-workflow/evidence-sheet.png) |
 
+## Decide what you need to verify
+
+- **Exact restoration:** pin an authorized original and compare the restored file's encoded bytes.
+- **Evidence classes:** keep the original, photographic views, measured derivatives, and generated interpretations distinguishable.
+- **Same-view fidelity:** choose named features and a fixed pixel frame. Check the positive and negative controls before scoring a new candidate.
+
+The [illustrated Graphic Media chapter](../atlas/graphic-media.md) shows the separate routes, which checks belong to each, and when to stop.
+
 ## Make a study
 
 1. Choose one canonical image. Record its attribution and the scope of your use. Note the crop, silhouette, visible overlaps, and features the view conceals.

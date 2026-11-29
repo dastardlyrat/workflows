@@ -8,6 +8,19 @@ Start here when you need to collect data without losing its provenance, preserve
 [![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
 [![Image fidelity: Kondar fixture checks](https://img.shields.io/badge/image%20fidelity-Kondar%20fixtures-0f766e)](graphic-media/kondar-fidelity-verifier/README.md)
 
+## Explore the workflow atlas
+
+The [illustrated atlas](atlas/README.md) covers the whole repository. Pick a chapter by the decision you need to make:
+
+| Route | What the diagrams make explicit |
+| --- | --- |
+| [Acquisition and MAGE Core](atlas/acquisition.md) | Scope approval, raw capture, in-scope retries, and the boundary between inspection and operation |
+| [Callable registry](atlas/callables.md) | Exact source reconstruction versus local behavior and state independence |
+| [Graphic media](atlas/graphic-media.md) | Exact restoration, evidence classes, and same-view controls |
+| [Local records and catalogs](atlas/records.md) | Task checkpoints, optional content retention, and verified snapshot handoff |
+| [Omnifact lifecycle](atlas/omnifact.md) | Plan versus commit, authority checks, recovery, and later admission |
+| [Delivery and integrity](atlas/delivery.md) | Checkout checks, single ZIPs, and split-archive assembly |
+
 ## From source to a checkable result
 
 ```mermaid
