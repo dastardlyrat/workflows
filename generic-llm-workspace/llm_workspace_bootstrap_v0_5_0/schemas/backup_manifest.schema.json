@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:generic-llm-workspace:backup-manifest:0.5.0",
+  "title": "Generic LLM Workspace Backup Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "created_utc",
+    "source_name",
+    "files"
+  ],
+  "properties": {
+    "format": {
+      "const": "generic-llm-workspace-backup"
+    },
+    "version": {
+      "enum": [
+        "0.1.0",
+        "0.2.0",
+        "0.3.0",
+        "0.4.0",
+        "0.5.0"
+      ]
+    },
+    "created_utc": {
+      "type": "string"
+    },
+    "source_name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 255
+    },
+    "files": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "path",
+          "size",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "size": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        }
+      }
+    }
+  }
+}

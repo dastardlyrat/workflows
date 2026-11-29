@@ -1,0 +1,32 @@
+{
+  "workspace_format": "generic-llm-workspace",
+  "version": "0.5.0",
+  "records": {
+    "intent_journal": "INTENT_JOURNAL.md",
+    "todo": "TODO.md",
+    "notes": "NOTES.md",
+    "log": "LOG.md",
+    "error_log": "ERROR_LOG.md",
+    "ai_error_log": "AI_ERROR_LOG.md",
+    "state": "STATE.md"
+  },
+  "backup_policy": {
+    "format": "zip",
+    "integrity": "sha256",
+    "exclude_selected_backup_directory_from_snapshots": true,
+    "symlink_policy": "reject",
+    "restore_policy": "restore-to-new-location-before-promotion",
+    "restore_only_manifested_files": true,
+    "portable_archive_paths": true,
+    "staged_restore": true,
+    "hardlink_policy": "reject-multiple-links",
+    "backup_self_verify": true
+  },
+  "status_values": [
+    "OPEN",
+    "IN_PROGRESS",
+    "BLOCKED",
+    "DONE",
+    "CANCELLED"
+  ]
+}
