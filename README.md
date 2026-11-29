@@ -1,6 +1,8 @@
 # Workflows
 
-Start here when you need to collect data without losing its provenance, preserve source text exactly, or evaluate a reference implementation against its recorded checks. Pick the workflow that fits your task.
+A collection of independent research workflows, developer tools, reference implementations and templates for reproducible development, governed code generation, artifact provenance, data acquisition, knowledge management and digital preservation. Start with the workflow that fits your task and inspect its evidence and limitations.
+
+**Scope and authority.** These projects are at different stages of maturity. A passing check is not permission to execute, deploy or promote an artifact. The Three-Structure Generative Build is a planning bootstrap with production emission blocked; Agentic Control is paper-review research only. See [governed builds and action review](atlas/governed-builds.md) for the distinction between a validated plan, artifact evidence and an action claim.
 
 **Public repository.** The guides and downloads in this repository are publicly accessible. Where a ZIP is labeled `public-anonymous`, that describes the package contents; it does not anonymize the GitHub account or commit history.
 
@@ -51,6 +53,7 @@ Start with [data acquisition](data-acquisition/README.md) if scope or provenance
 | Exact source or download bytes | [Callable extraction](callable-registry/extraction/README.md) or [download checksums](#downloads-and-integrity) | Whether the reconstruction or archive matches its stated byte reference |
 | Recognizable features in a reconstructed view | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) and the [Kondar verifier](graphic-media/kondar-fidelity-verifier/README.md) | Whether selected visual features survive a same-view reconstruction, within the documented checks |
 | A handoff of ongoing local work | [Todo Workspace Local](todo-workspace/README.md) | What the recorded task history and master export contain |
+| A governed build proposal or action claim | [Governed builds and action review](atlas/governed-builds.md) | Which planning, artifact or paper-review evidence supports the claim; not authorization to execute |
 
 These are independent routes, not one bundled pipeline. A hash match does not establish visual fidelity, and a feature match does not establish byte identity. If the relevant check fails or evidence is missing, keep the source intact and record the gap before trying again on a copy.
 
@@ -89,6 +92,7 @@ The two callable guides use the same registered source. Read **extraction** for 
 | MAGE Core | [Browse the retained subset](magecore-1.7/) |
 | Knowledge Core Alpha 0.3.0a1 | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
 | Omnifact Reference v0.8.0 | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
+| Three-Structure Generative Build v1.0 | [Browse the source and package manifest](three-structure-generative-build/) (no separate ZIP in this repository) |
 | Forensic image reconstruction | [ZIP](downloads/forensic-image-reconstruction.zip) |
 | Kondar forensic 2D raster study | [ZIP parts and reassembly](downloads/kondar-forensic/README.md) |
 
@@ -104,4 +108,4 @@ Or in PowerShell, hash an individual archive and compare its result with the cor
 Get-FileHash ./downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip -Algorithm SHA256
 ```
 
-The [download checksums](downloads/SHA256SUMS) cover the original ZIP bytes. The per-folder `MANIFEST.sha256` files cover the corresponding repository checkout. A revised guide here does not change the copy inside a ZIP. A hash match confirms byte identity against the stated reference; it does not establish authorship, completeness, or permission to use source material.
+The [download checksums](downloads/SHA256SUMS) cover the original ZIP bytes. The per-folder `MANIFEST.sha256` files and the Three-Structure build's `PACKAGE_MANIFEST.sha256` cover their respective package contents. A revised guide here does not change the copy inside a ZIP. A hash match confirms byte identity against the stated reference; it does not establish authorship, completeness, or permission to use source material.
