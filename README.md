@@ -63,6 +63,7 @@ These are independent routes, not one bundled pipeline. A hash match does not es
 | Try callable creation, cloning, and reconstruction | [Callable registry integration](callable-registry/integration/README.md) | An unchanged ES module and a small Node example that demonstrates independent state. |
 | Inspect MAGE Core’s project attachment and mining contracts | [MAGE Core](magecore-1.7/README.md) | A sanitized prealpha subset with an unconfigured template and static validation. |
 | Build and restore a local catalog | [Knowledge Core Alpha 0.3.0a1](knowledge-core/README.md) | A Python CLI with opt-in content reads and verified snapshot restore. |
+| Study how a proposed agent action is evaluated without carrying it out | [Agentic Control v0.19](agentic-control/README.md) | Research notes only. Two high-severity release blockers remain open. Do not deploy. |
 | Evaluate artifact construction and governance | [Omnifact Reference v0.8.0](omnifact/README.md) | A Python reference for provenance, validation, authority, and profile/recipe composition. |
 | Archive and reconstruct an image from JSON | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) | Original-byte recovery, point and region annotations, and derived 2D rasters. |
 
