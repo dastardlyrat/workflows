@@ -6,6 +6,7 @@ Preserve an image, map visible details in pixel coordinates, and verify that the
 | --- | --- | --- |
 | [Forensic Image Reconstruction](forensic-image-reconstruction/README.md) | A blank annotation template and a Python tool to build a 2D raster study and restore the original image. | [Workflow ZIP](../downloads/forensic-image-reconstruction.zip) |
 | [Kondar forensic study](kondar-forensic/README.md) | A completed study of the artwork by Philippe L. Stuart, with 39 annotated regions, 24 landmarks, and 15 AI reference images. | [Original study ZIP parts and reassembly](../downloads/kondar-forensic/README.md) |
+| [Kondar fidelity verifier](kondar-fidelity-verifier/README.md) | Ten same-view geometry checks with an exact-copy control and three deliberate failures. | [Verifier ZIP](kondar-fidelity-verifier/kondar-fidelity-verifier.zip) · [Evidence sheet](kondar-fidelity-verifier/kondar-fidelity-evidence.png) |
 
 ## Make a study
 
