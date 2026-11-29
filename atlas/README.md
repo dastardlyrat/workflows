@@ -11,6 +11,7 @@ Choose the map by the question you need to answer. These workflows share a conce
 | Preserve an image, annotate it, or test a redraw | [Graphic media](graphic-media.md) | Identity mismatch, unsupported view, failed control, or uncertain rights |
 | Record task state or hand off a catalog | [Local records and catalogs](records.md) | Unreviewed source-pin change, interrupted write, or failed verification |
 | Compose and recover a governed artifact | [Omnifact lifecycle](omnifact.md) | Ambiguous input, missing grant, failed validation, or unproven recovery |
+| Choose the right workflow for a proposed build, artifact, or action | [Governed builds and action review](governed-builds.md) | Blocked generation, missing artifact grant, or any request to execute the paper example |
 | Verify a download or rebuild split parts | [Delivery and integrity](delivery.md) | Missing part, checksum mismatch, or sharing outside the approved scope |
 
 ## Which kind of check do you need?
