@@ -19,6 +19,7 @@ The [illustrated atlas](atlas/README.md) covers the whole repository. Pick a cha
 | [Graphic media](atlas/graphic-media.md) | Exact restoration, evidence classes, and same-view controls |
 | [Local records and catalogs](atlas/records.md) | Task checkpoints, optional content retention, and verified snapshot handoff |
 | [Omnifact lifecycle](atlas/omnifact.md) | Plan versus commit, authority checks, recovery, and later admission |
+| [Governed builds and action review](atlas/governed-builds.md) | Choose between a build plan, an artifact lifecycle, and a paper-only action review |
 | [Delivery and integrity](atlas/delivery.md) | Checkout checks, single ZIPs, and split-archive assembly |
 
 ## From source to a checkable result

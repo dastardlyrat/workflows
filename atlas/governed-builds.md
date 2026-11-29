@@ -1,0 +1,51 @@
+# Governed builds and action review
+
+[Workflow atlas](README.md) · [Repository index](../README.md)
+
+Start by naming what you need to establish: **a build plan, an artifact generation, or a review of an action claim.** All three routes separate evidence from permission, but they are independent projects, not successive stages of a bundled pipeline.
+
+## Choose the route by its output
+
+```mermaid
+flowchart TD
+  accTitle: Choose a workflow by the result you need
+  accDescr: A build proposal goes to the Three-Structure bootstrap, an artifact generation goes to Omnifact, and an action claim goes to a paper-only Agentic Control review. None grants permission to deploy.
+  Q{"What needs to be reviewed?"}
+  B["Build proposal<br/>Three-Structure bootstrap"]
+  O["Artifact generation<br/>Omnifact reference"]
+  A["Action claim<br/>Agentic Control paper review"]
+  Q -->|"what could be built"| B
+  Q -->|"what was staged or committed"| O
+  Q -->|"what the evidence supports"| A
+```
+
+| Route | Inspect | Stop when |
+| --- | --- | --- |
+| [Three-Structure Generative Build](../three-structure-generative-build/README.md) | The normalized Scaffold, the derived Shadow blueprint, and the blocked queue. The bootstrap does not emit product code to the Building. | A declaration or dependency is unresolved, or someone treats a compiled blueprint as permission to emit or promote. |
+| [Omnifact lifecycle](omnifact.md) | The difference between a resolved plan, a staged candidate, a committed generation, and a separately reviewed recovery. | A grant is missing, verification fails, or recovery evidence does not support admission. A commit is not permission to publish. |
+| [Agentic Control paper how-to](../agentic-control/HOWTO.md) | The difference between a well-formed proposal, evidence supporting a modeled judgment, and a record of a mock effect. | Evidence is missing, or the claim is about real authorization or completion. **Research only; do not deploy.** |
+
+## Worked review: “The plan validated, so the action is approved”
+
+Imagine a handoff that includes a build blueprint and a note reading “checks passed.” Nothing is run in this exercise. Ask which check was performed and what it can support before accepting the note.
+
+```mermaid
+flowchart TD
+  accTitle: What passing evidence can support
+  accDescr: Identify the exact record, then report only the corresponding planning, artifact integrity, or mock-effect claim. If the scope is missing, keep the claim open. None establishes authority for a real action.
+  R["Identify the check, its scope and its record"]
+  Q{"What can you actually inspect?"}
+  B["A build plan<br/>Record planning status only"]
+  O["An artifact check<br/>Record the exact verified claim"]
+  A["A paper mock record<br/>Report no real effect"]
+  H["No adequate record<br/>Leave the claim open"]
+  R --> Q
+  Q -->|"blueprint"| B
+  Q -->|"scoped artifact evidence"| O
+  Q -->|"fictional effect record"| A
+  Q -->|"unclear or missing"| H
+```
+
+A successfully compiled blueprint can support a **planning** claim. It cannot attest that product files were generated. An artifact hash can support an **identity** claim, not a claim that the artifact is authorized or correct. A paper mock record can support **only the modeled result**. If the handoff cannot name its check or supply its record, preserve what was received and ask for the missing evidence. Do not substitute a check from another route.
+
+For the implementation boundary, see the [master build guide](../three-structure-generative-build/000_MASTER_BUILD_GUIDE.md). For the public research limitations, see the [Agentic Control warning](../agentic-control/README.md#why-release-is-on-hold).
