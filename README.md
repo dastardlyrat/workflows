@@ -75,6 +75,10 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 
 **Artifact lifecycle research prototype · v0.8.0.** A payload keeps its native format while an envelope records its identity, construction, validation, provenance, and recovery evidence. Start with the distinction between a resolved plan, a staged candidate, and a committed generation. Recovery demonstrations are bounded. A recorded commit is not permission to publish. See the [lifecycle map](atlas/omnifact.md).
 
+### [Magic Box](magic-box/README.md)
+
+**Offline JSON semantic processing · 0.8.0 research candidate.** Submit a registered JSON request to the offline mock and inspect the candidate result and its evidence. Live execution and production authorization are not established.
+
 ### [Agentic Control](agentic-control/README.md)
 
 **v0.19 · frozen research · public documentation only.** The question is how to evaluate a proposed agent action without mistaking the proposal, a passing check, or a mock-effect record for authority. Use the [paper walkthrough](agentic-control/HOWTO.md).
@@ -149,6 +153,7 @@ When a check falls short, preserve the source and note what is missing. Do not s
 | Same-view fidelity workflow | [ZIP and project checksums](graphic-media/same-view-fidelity-workflow/README.md) |
 | African grey study | [Six parts and reassembly](graphic-media/african-grey-study/README.md#download-the-study) |
 | Generic LLM Workspace Bootstrap 0.5.0 | [ZIP](downloads/generic_llm_workspace_bootstrap_v0_5_0_hardened.zip) |
+| Magic Box v0.8.0 (MIT) | [ZIP](downloads/magicbox-v0.8.0-public-mit.zip) |
 | Todo Workspace Local | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
 | Knowledge Core Alpha | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
 | Three-Structure Generative Build | [Bootstrap guide](three-structure-generative-build/README.md) and [package manifest](three-structure-generative-build/PACKAGE_MANIFEST.sha256); no separate ZIP in this repository |
