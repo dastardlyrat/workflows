@@ -1,0 +1,16 @@
+{
+  "authorization_evidence": "UNRESOLVED",
+  "contract_ids": [],
+  "decision_ids": [],
+  "dependency_evidence": [],
+  "environment_sha256": "UNRESOLVED",
+  "generator_sha256": "UNRESOLVED",
+  "input_sha256": "UNRESOLVED",
+  "model_sha256": "UNRESOLVED",
+  "output_paths": [],
+  "prototype_evidence": "UNRESOLVED",
+  "status": "BLOCKED",
+  "template_sha256": "UNRESOLVED",
+  "test_evidence": [],
+  "unit_id": "UNRESOLVED"
+}

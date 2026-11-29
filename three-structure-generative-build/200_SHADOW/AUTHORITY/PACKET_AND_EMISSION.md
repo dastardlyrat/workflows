@@ -1,0 +1,3 @@
+# Generation packet and emission contract
+
+Packet binds project snapshot, normalized model, unit, accepted decisions, contracts, test obligations, approved generator and template bytes, dependency evidence, target environment, prototype results and exact destinations. A trusted external authorization must approve that exact scope. Revalidate at emission time. An emission record binds packet and authorization evidence to exact file inventory and hashes. Build validation must independently measure the emitted output. A packet with a missing, stale or unverifiable field is blocked. The supplied template is deliberately blocked and is not an approval credential. No emission consumer is implemented here.

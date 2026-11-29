@@ -1,0 +1,36 @@
+{
+  "scope": "generic reference bootstrap only",
+  "structural": {
+    "status": "PASS",
+    "checks": [
+      "empty registry compilation",
+      "declared fixture compilation",
+      "registry and graph consistency",
+      "package path portability",
+      "domain identifier scan"
+    ]
+  },
+  "semantic": {
+    "status": "PASS_LIMITED",
+    "checks": [
+      "ownership and decision references",
+      "test coverage mapping",
+      "phase/unit dependency agreement",
+      "deterministic bootstrap output"
+    ],
+    "limitation": "No target requirements or implementation exist; semantic truth and target behavior not attested."
+  },
+  "adversarial": {
+    "status": "PASS",
+    "unit_tests_passed": 18,
+    "additional_cli_checks": [
+      "fresh compile and verify",
+      "altered output rejected",
+      "existing output directory rejected"
+    ],
+    "limitation": "No security isolation, signature verification or production emission executor implemented."
+  },
+  "target_compilation": "NOT_APPLICABLE",
+  "product_emission": "BLOCKED",
+  "promotion": "BLOCKED"
+}

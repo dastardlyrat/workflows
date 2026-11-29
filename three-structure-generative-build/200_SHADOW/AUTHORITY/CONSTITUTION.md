@@ -1,0 +1,3 @@
+# Shadow constitution
+
+Derive only from declared inputs. Do not infer missing semantics, elevate permissions, use historical source as generator input, or write into Building from prototypes. One owner per unit; cross-owner prerequisites are explicit dependencies. A unit may not claim contracts owned by another owner. Separate prototype and production emission. Generator and adapter registrations declare versions, exact executable and dependency digests, permitted inputs and output zones. No ambient execution or mutation authority. Determinism requires pinned environment and canonical input; disclose nondeterministic dependencies rather than waive them.

@@ -65,6 +65,7 @@ These are independent routes, not one bundled pipeline. A hash match does not es
 | Build and restore a local catalog | [Knowledge Core Alpha 0.3.0a1](knowledge-core/README.md) | A Python CLI with opt-in content reads and verified snapshot restore. |
 | Study how a proposed agent action is evaluated without carrying it out | [Agentic Control v0.19](agentic-control/README.md) | Research notes only. Two high-severity release blockers remain open. Do not deploy. |
 | Evaluate artifact construction and governance | [Omnifact Reference v0.8.0](omnifact/README.md) | A Python reference for provenance, validation, authority, and profile/recipe composition. |
+| Plan governed generative development | [Three-Structure Generative Build v1.0](three-structure-generative-build/README.md) | Domain-neutral Scaffold → Shadow → Building reference bootstrap. Production code emission and promotion are blocked; not a production execution system. |
 | Archive and reconstruct an image from JSON | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) | Original-byte recovery, point and region annotations, and derived 2D rasters. |
 
 The two callable guides use the same registered source. Read **extraction** for evidence that the source bytes were preserved. Read **integration** to see what the local example does with those bytes. Their validation results answer different questions.
