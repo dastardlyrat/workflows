@@ -19,4 +19,4 @@ Expect exactly three planning JSON files. Check the [expected summary](200_SHADO
 
 **Checked in a disposable checkout:** compile and verify matched the expected order, six declared test obligations, and three blocked units. Quarantining the required decision caused refusal without creating outputs. The v1.0 bootstrap's 18 tests also passed. These are planning checks only.
 
-This example is not listed in the original [v1.0 package manifest](../../PACKAGE_MANIFEST.sha256). [Return to the project README](../../README.md) or the [checkout reading guide](../../../project-guides/three-structure-build.md).
+This example was added after the [original v1.0 snapshot](https://github.com/dastardlyrat/workflows/tree/611e2321746a8ba65bd66e8f3a3693a9a0567949/three-structure-generative-build) and is now covered by the [refreshed checkout manifest](../../PACKAGE_MANIFEST.sha256). [Return to the project README](../../README.md) or the [checkout reading guide](../../../project-guides/three-structure-build.md).

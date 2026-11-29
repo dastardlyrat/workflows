@@ -27,4 +27,4 @@ See the [master build guide](../three-structure-generative-build/000_MASTER_BUIL
 
 [Project README](../three-structure-generative-build/README.md) · [Published integrity list](../three-structure-generative-build/PACKAGE_MANIFEST.sha256) · [All project guides](README.md)
 
-This is a checkout-side companion. The project README and its published integrity list are unchanged; this guide is not part of the packaged snapshot.
+This is a checkout-side companion. The [refreshed project README](../three-structure-generative-build/README.md) links directly to the layer guides. The [pinned v1.0 snapshot](https://github.com/dastardlyrat/workflows/tree/611e2321746a8ba65bd66e8f3a3693a9a0567949/three-structure-generative-build) preserves the original README and manifest.
