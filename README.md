@@ -1,107 +1,151 @@
 # Workflows
 
-Start here when you need to collect data without losing its provenance, preserve source text exactly, or evaluate a reference implementation against its recorded checks. Pick the workflow that fits your task.
+**Keep the original. Make changes on a copy. Leave evidence someone else can check.**
 
-**Public repository.** The guides and downloads in this repository are publicly accessible. Where a ZIP is labeled `public-anonymous`, that describes the package contents; it does not anonymize the GitHub account or commit history.
+This repository brings together practical tools, worked studies, and research references for handling digital artifacts. A source archive can prove that bytes survived. A visual comparison can show which details survived. A task log can explain what changed and why. None of those, by itself, gives someone permission to act.
 
 [![Guides and templates](https://img.shields.io/badge/resources-guides%20and%20templates-2563eb)](#choose-a-starting-point)
 [![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
 [![Image fidelity: Kondar fixture checks](https://img.shields.io/badge/image%20fidelity-Kondar%20fixtures-0f766e)](graphic-media/kondar-fidelity-verifier/README.md)
 
-## Explore the workflow atlas
-
-The [illustrated atlas](atlas/README.md) covers the whole repository. Pick a chapter by the decision you need to make:
-
-| Route | What the diagrams make explicit |
-| --- | --- |
-| [Acquisition and MAGE Core](atlas/acquisition.md) | Scope approval, raw capture, in-scope retries, and the boundary between inspection and operation |
-| [Callable registry](atlas/callables.md) | Exact source reconstruction versus local behavior and state independence |
-| [Graphic media](atlas/graphic-media.md) | Exact restoration, evidence classes, and same-view controls |
-| [Local records and catalogs](atlas/records.md) | Task checkpoints, optional content retention, and verified snapshot handoff |
-| [Omnifact lifecycle](atlas/omnifact.md) | Plan versus commit, authority checks, recovery, and later admission |
-| [Governed builds and action review](atlas/governed-builds.md) | Choose between a build plan, an artifact lifecycle, and a paper-only action review |
-| [Delivery and integrity](atlas/delivery.md) | Checkout checks, single ZIPs, and split-archive assembly |
-
-## From source to a checkable result
-
-```mermaid
-flowchart TD
-  S["Scope the job and preserve the source"]
-  Q{"What needs to survive the handoff?"}
-  B["Exact bytes: preserve or reconstruct"]
-  D["Visual features: create a separate derivative"]
-  T["Task state: keep local records and history"]
-  E["Read the evidence next to the result"]
-  X["Keep the source; document what did not verify"]
-  S --> Q
-  Q -->|"source or package"| B
-  Q -->|"same-view image"| D
-  Q -->|"ongoing work"| T
-  B -->|"compare bytes or SHA-256"| E
-  D -->|"check named features"| E
-  T -->|"inspect history and export"| E
-  E -->|"missing evidence or mismatch"| X
-  X -.->|"rescope or retry on a copy"| S
-```
-
-Start with [data acquisition](data-acquisition/README.md) if scope or provenance is still missing. Then choose the check that fits the claim:
-
-| If your handoff needs… | Use | What the check can tell you |
-| --- | --- | --- |
-| Exact source or download bytes | [Callable extraction](callable-registry/extraction/README.md) or [download checksums](#downloads-and-integrity) | Whether the reconstruction or archive matches its stated byte reference |
-| Recognizable features in a reconstructed view | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) and the [Kondar verifier](graphic-media/kondar-fidelity-verifier/README.md) | Whether selected visual features survive a same-view reconstruction, within the documented checks |
-| A handoff of ongoing local work | [Todo Workspace Local](todo-workspace/README.md) | What the recorded task history and master export contain |
-
-These are independent routes, not one bundled pipeline. A hash match does not establish visual fidelity, and a feature match does not establish byte identity. If the relevant check fails or evidence is missing, keep the source intact and record the gap before trying again on a copy.
+[Project guides](#choose-a-starting-point) · [Illustrated atlas](atlas/README.md) · [Downloads and integrity](#downloads-and-integrity)
 
 ## Choose a starting point
 
-| If you need to… | Start here | What to expect |
+| Your job | Go here | What you leave with |
 | --- | --- | --- |
-| Maintain local task records and explicit state history | [Todo Workspace Local](todo-workspace/README.md) | An empty Python workflow with source pins, checklist alignment, reports, and master export. No network transport is bundled. |
-| Collect and hand off a bounded set of data | [Data acquisition](data-acquisition/README.md) | Seven blank templates for scope, raw captures, transformations, exceptions, and validation. No connector or dataset is bundled. |
-| Preserve and verify exact source text | [Callable source extraction](callable-registry/extraction/README.md) | All 1,138 lines of the registered source, with an independent byte-for-byte reconstruction check. The JavaScript is not executed. |
-| Try callable creation, cloning, and reconstruction | [Callable registry integration](callable-registry/integration/README.md) | An unchanged ES module and a small Node example that demonstrates independent state. |
-| Inspect MAGE Core’s project attachment and mining contracts | [MAGE Core](magecore-1.7/README.md) | A sanitized prealpha subset with an unconfigured template and static validation. |
-| Build and restore a local catalog | [Knowledge Core Alpha 0.3.0a1](knowledge-core/README.md) | A Python CLI with opt-in content reads and verified snapshot restore. |
-| Study how a proposed agent action is evaluated without carrying it out | [Agentic Control v0.19](agentic-control/README.md) | Research notes only. Two high-severity release blockers remain open. Do not deploy. |
-| Evaluate artifact construction and governance | [Omnifact Reference v0.8.0](omnifact/README.md) | A Python reference for provenance, validation, authority, and profile/recipe composition. |
-| Plan governed generative development | [Three-Structure Generative Build v1.0](three-structure-generative-build/README.md) | Domain-neutral Scaffold → Shadow → Building reference bootstrap. Production code emission and promotion are blocked; not a production execution system. |
-| Archive and reconstruct an image from JSON | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) | Original-byte recovery, point and region annotations, and derived 2D rasters. |
+| Collect material and keep track of its source | [Capture and preserve](#capture-and-preserve) | A bounded capture, an exact source record, or a separately tested callable example |
+| Restore an image or evaluate a redraw | [Graphic media](#graphic-media) | A recoverable raster archive, annotated study, or same-view comparison |
+| Keep a project or file collection inspectable | [Local records and catalogs](#local-records-and-catalogs) | Task history, searchable metadata, or a verified catalog snapshot |
+| Review how a build, artifact, or action acquires evidence | [Governed construction and action review](#governed-construction-and-action-review) | A blocked build plan, a reference artifact generation, or a paper-only action review |
 
-The two callable guides use the same registered source. Read **extraction** for evidence that the source bytes were preserved. Read **integration** to see what the local example does with those bytes. Their validation results answer different questions.
+These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need.
 
-## African grey study
+## Capture and preserve
+
+### [Data acquisition](data-acquisition/README.md)
+
+**Templates and procedure.** Use this when a batch needs a handoff that says what was collected, from where, what changed, and what was missed. Seven blank records cover job scope, source, batch plan, raw capture, transformation, exceptions, and validation. Start with the job setup and batch plan. The templates do not connect to sources or grant access.
+
+### [MAGE Core](magecore-1.7/README.md)
+
+**Sanitized inspection subset · 0.1.7-prealpha.** Review how project attachment, staged mining, and portability are specified under the OSG-3 contract. Start with the core definition, attachment schema, and blank template. No project or mining source is configured. The retained helpers may write local records if run; reading the package does not activate them.
+
+### Callable registry: [exact extraction](callable-registry/extraction/README.md) and [local integration](callable-registry/integration/README.md)
+
+**Two guides using the same registered source, with different checks.** The Python extraction route reconstructs all **1,138 lines** and verifies the bytes without executing JavaScript. The Node integration example uses the unchanged ES module to create, clone, and rebuild a callable. Follow the execution counts to see which local state changes. That example does not prove arbitrary descriptors safe or all forms of shared state preserved.
+
+## Graphic media
+
+### [Forensic Image Reconstruction](graphic-media/forensic-image-reconstruction/README.md)
+
+**Reusable 2D raster workflow.** Build a study from one authorized image: preserve the original container, record observations in source-pixel coordinates, and produce separate contours, tones, swatches, and previews. Start with the blank study template. The JSON archive can restore the original file byte for byte; that does not make the derived views or annotations part of the original.
+
+### [Kondar forensic study](graphic-media/kondar-forensic/README.md)
+
+**Worked study · original artwork by Philippe L. Stuart.** The study documents 39 regions and 24 landmarks. Its source PNG governs measurements; the separately retained AI reference images do not. Start with the landmark view and the raster archive. Use the [split-package guide](downloads/kondar-forensic/README.md) for the original study download.
+
+### [Kondar fidelity verifier](graphic-media/kondar-fidelity-verifier/README.md) and [Same-view fidelity workflow](graphic-media/same-view-fidelity-workflow/README.md)
+
+**Test the redraw, not just the file.** Kondar's exact-copy control passed ten named checks; the verifier rejected the supplied horizontal shift, loss of the shin's bottom-edge contact, and erased ear loop. The reusable workflow ships a separate synthetic fixture and lets you define a source-specific comparison profile. Both checks are bounded: they do not judge arbitrary new angles or overall artistic quality.
+
+<a href="graphic-media/kondar-fidelity-verifier/README.md"><img src="graphic-media/kondar-fidelity-verifier/kondar-fidelity-evidence.png" alt="Kondar feature map and difference overlays for the copy and three deliberate changes" width="720"></a>
+
+### [African grey study](graphic-media/african-grey-study/README.md)
+
+**Five photographic views and a separate AI interpretation.** Explore the transparent cutouts, masks, landmarks, sampled colors, and source-view overlays. Each JSON archive restores its corresponding isolated cutout byte for byte. The AI portrait is not photographic evidence. [Personal use only; all rights reserved.](graphic-media/african-grey-study/README.md#usage-notice)
 
 <a href="graphic-media/african-grey-study/README.md#photographic-views"><img src="graphic-media/african-grey-study/images/five-view-overview.png" alt="Five isolated photographic views of an African grey parrot" width="520"></a>
-<a href="graphic-media/african-grey-study/README.md#ai-generated-portrait"><img src="graphic-media/african-grey-study/images/ai-generated-portrait.png" alt="AI-generated portrait of an African grey parrot perched on a branch" width="180"></a>
+<a href="graphic-media/african-grey-study/README.md#ai-generated-portrait"><img src="graphic-media/african-grey-study/images/ai-generated-portrait.png" alt="Separate AI-generated interpretation of an African grey parrot on a branch" width="180"></a>
 
-[Study and download instructions](graphic-media/african-grey-study/README.md) · [All rights reserved. Personal use only.](graphic-media/african-grey-study/README.md#usage-notice)
+[Graphic Media index](graphic-media/README.md) · [Graphic Media atlas](atlas/graphic-media.md)
+
+## Local records and catalogs
+
+### [Todo Workspace Local](todo-workspace/README.md)
+
+**Local task records · 1.0.0-local.1.** Keep source pins, task states, checklist synchronization, and master exports together. A checkbox is not implementation proof or permission. Start with the empty shipped workspace in a fresh directory. The optional mailbox and network component is not included.
+
+### [Knowledge Core Alpha](knowledge-core/README.md)
+
+**Local file catalog · 0.3.0a1.** Record where a file was encountered separately from which bytes it contained. Start with a metadata-only scan of the bundled sample, then decide explicitly whether you need content hashing or extraction. It can export, verify, and restore a catalog snapshot. It does not infer relationships or synthesize knowledge.
+
+## Governed construction and action review
+
+### [Three-Structure Generative Build](three-structure-generative-build/README.md)
+
+**Domain-neutral reference bootstrap · v1.0.** The **Scaffold** declares what may be built, the **Shadow** derives the plan and specifies how it would be checked, and the **Building** is where independently accepted outputs would go. The supplied bootstrap produces a normalized model, blueprint, and blocked queue. It does not emit product code or promote anything. Start with the [master build guide](three-structure-generative-build/000_MASTER_BUILD_GUIDE.md).
+
+### [Omnifact Reference](omnifact/README.md)
+
+**Artifact lifecycle research prototype · v0.8.0.** A payload keeps its native format while an envelope records its identity, construction, validation, provenance, and recovery evidence. Start with the distinction between a resolved plan, a staged candidate, and a committed generation. Recovery demonstrations are bounded. A recorded commit is not permission to publish. See the [lifecycle map](atlas/omnifact.md).
+
+### [Agentic Control](agentic-control/README.md)
+
+**v0.19 · frozen research · public documentation only.** The question is how to evaluate a proposed agent action without mistaking the proposal, a passing check, or a mock-effect record for authority. Use the [paper walkthrough](agentic-control/HOWTO.md).
+
+> [!CAUTION]
+> **Agentic Control: research only. Do not deploy.** Two high-severity release blockers remain open. The public Workflows entry includes no runtime, archive, or executable tests.
+
+## Explore the workflow atlas
+
+```mermaid
+flowchart TD
+  accTitle: Match the check to the claim
+  accDescr: Compare bytes for identity, use a same-view control for fidelity, inspect state records for continuity, and check authorization separately. If evidence is missing, keep the claim open.
+  Q{"What are you claiming?"}
+  B["Same bytes<br/>Compare the stated hashes"]
+  F["Same features<br/>Use a same-view control"]
+  C["Known history<br/>Inspect states and records"]
+  A["Permitted use<br/>Check authority separately"]
+  H["Missing evidence?<br/>Keep the claim open"]
+  Q --> B
+  Q --> F
+  Q --> C
+  Q --> A
+  B -.-> H
+  F -.-> H
+  C -.-> H
+  A -.-> H
+```
+
+When a check falls short, preserve the source and note what is missing. Do not substitute a checksum for a fidelity check, or a passing validation for permission.
+
+- **Preserve and inspect:** [Acquisition and MAGE Core](atlas/acquisition.md) · [Callable registry](atlas/callables.md) · [Graphic media](atlas/graphic-media.md)
+- **Record and review:** [Local records and catalogs](atlas/records.md) · [Omnifact lifecycle](atlas/omnifact.md) · [Governed builds and action review](atlas/governed-builds.md)
+- **Deliver and verify:** [Delivery and integrity](atlas/delivery.md)
 
 ## Downloads and integrity
 
-| Package | Download |
+| Package | Download or start |
 | --- | --- |
-| Todo Workspace Local 1.0.0-local.1 | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
 | Data acquisition | [ZIP](downloads/generic-data-acquisition-workflow-2026-11-28.zip) |
 | Callable source extraction | [ZIP](downloads/repeatable-callable-extraction-workflow-sanitized.zip) |
 | Callable registry integration | [ZIP](downloads/callable-registry-integration-workflow-sanitized.zip) |
-| MAGE Core | [Browse the retained subset](magecore-1.7/) |
-| Knowledge Core Alpha 0.3.0a1 | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
-| Omnifact Reference v0.8.0 | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
-| Forensic image reconstruction | [ZIP](downloads/forensic-image-reconstruction.zip) |
-| Kondar forensic 2D raster study | [ZIP parts and reassembly](downloads/kondar-forensic/README.md) |
+| MAGE Core | [Browse the retained subset](magecore-1.7/README.md) |
+| Forensic Image Reconstruction | [ZIP](downloads/forensic-image-reconstruction.zip) |
+| Kondar forensic study | [Sixteen parts and reassembly](downloads/kondar-forensic/README.md) |
+| Kondar fidelity verifier | [ZIP and project checksums](graphic-media/kondar-fidelity-verifier/README.md) |
+| Same-view fidelity workflow | [ZIP and project checksums](graphic-media/same-view-fidelity-workflow/README.md) |
+| African grey study | [Six parts and reassembly](graphic-media/african-grey-study/README.md#download-the-study) |
+| Todo Workspace Local | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
+| Knowledge Core Alpha | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
+| Three-Structure Generative Build | [Checkout and bootstrap guide](three-structure-generative-build/README.md) |
+| Omnifact Reference | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
+| Agentic Control | [Read only; no package](agentic-control/README.md) |
 
-From a checkout at the repository root, verify the downloads against [SHA256SUMS](downloads/SHA256SUMS):
+From the repository root, verify the files listed in [downloads/SHA256SUMS](downloads/SHA256SUMS):
 
 ```sh
 sha256sum --check downloads/SHA256SUMS
 ```
 
-Or in PowerShell, hash an individual archive and compare its result with the corresponding entry:
+Or on Windows, compare an individual file's digest against its matching entry:
 
 ```powershell
 Get-FileHash ./downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip -Algorithm SHA256
 ```
 
-The [download checksums](downloads/SHA256SUMS) cover the original ZIP bytes. The per-folder `MANIFEST.sha256` files cover the corresponding repository checkout. A revised guide here does not change the copy inside a ZIP. A hash match confirms byte identity against the stated reference; it does not establish authorship, completeness, or permission to use source material.
+Use the relevant project's checksums for files outside the root list and follow the matching split-archive guide. A package manifest describes the files it lists, not every file on this page. Checkout guides can differ from the copies inside preserved ZIPs. A matching digest confirms byte identity against the stated reference, not authorship, completeness, safety, or usage rights.
+
+**Public access is not a license.** Check each project's terms. An archive labeled `public-anonymous` does not anonymize the hosting account or commit history.
