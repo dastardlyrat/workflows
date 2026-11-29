@@ -12,6 +12,12 @@ Five isolated photographic views of an African grey parrot. The kit includes tra
 
 <img src="images/ai-generated-portrait.png" alt="AI-generated portrait of an African grey parrot perched on a branch" width="440">
 
+## Read the evidence in order
+
+1. Start with the five isolated photographic views. Each is its own reference, not another frame of a measured 3D model.
+2. Use masks, landmark overlays, and sampled colors to inspect what is visible in each view. An exact JSON restore is a check of the **isolated cutout**, not the unprocessed photograph.
+3. Compare the portrait last. It is a generated interpretation, not an additional observation or a source of new measurements.
+
 ## Download the study
 
 Download the six raw part files and [reassemble.py](reassemble.py) to the same folder. Run `python3 reassemble.py` on macOS or Linux, or `py -3 reassemble.py` on Windows. The script verifies the parts and writes `african-grey-anonymous-study-kit.zip`.

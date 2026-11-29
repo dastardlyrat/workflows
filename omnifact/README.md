@@ -10,6 +10,16 @@ The objective is persistent intelligibility: an artifact should remain inspectab
 
 This copy is publicly downloadable from Workflows. The archive omits personal author attribution; this does not anonymize hosting accounts or commit metadata.
 
+## Pick the receipt that answers your question
+
+| Question | Inspect first | Do not infer |
+| --- | --- | --- |
+| What would be constructed? | The resolved plan and its profile, recipe, and grants | That a generation was written |
+| What was committed? | The generation, payload identity, and its validation evidence | That the payload is correct for every use or approved for release |
+| What survived a failure? | The recovery record and the resulting generation's checks | That recovery proves independent attestation or grants admission |
+
+The [illustrated lifecycle](../atlas/omnifact.md) shows the hold paths when composition, authority, or recovery evidence is incomplete.
+
 ## Architecture
 
 ```text

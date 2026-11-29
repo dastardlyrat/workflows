@@ -18,6 +18,10 @@ Preserve an image, map visible details in pixel coordinates, and verify that the
 
 The [illustrated Graphic Media chapter](../atlas/graphic-media.md) shows the separate routes, which checks belong to each, and when to stop.
 
+## Which output should travel?
+
+Send the **study index** when the reader only needs observations. Keep or transfer the **raster archive** when the job actually requires exact-byte recovery and the recipient may receive the embedded original. For a proposed redraw, send the **measurements and overlays** with the named controls. Never use a visual pass as proof that bytes match, or a hash match as proof that an interpretation is faithful.
+
 ## Make a study
 
 1. Choose one canonical image. Record its attribution and the scope of your use. Note the crop, silhouette, visible overlaps, and features the view conceals.
