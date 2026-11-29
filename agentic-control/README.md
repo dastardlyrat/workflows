@@ -3,33 +3,47 @@
 > [!CAUTION]
 > ## SECURITY WARNING: RESEARCH ONLY. DO NOT DEPLOY.
 >
-> **Two high-severity release blockers remain open.** This prototype is not a security sandbox, production authorization gateway, or ready-made tool.
+> **Two high-severity release blockers remain open.** This prototype is not a sandbox, a production authorization gateway, or a ready-made tool.
 >
-> **Do not connect it to real tools, accounts, credentials, personal data, production services, or irreversible operations.** The research uses synthetic inputs and mock effects. A passing test, signed record, or matching hash does not prove a real action was authorized or completed.
+> **Do not connect it to real tools, accounts, credentials, personal data, production services, or irreversible operations.** The research uses synthetic inputs and mock effects only.
 >
-> This public folder contains **documentation only**. The frozen tranche 55 archive, source, executable tests, and detailed reproduction material are not distributed here.
+> This folder contains **documentation only**. No frozen archive, runtime, executable tests, reproduction material, or inspector package is distributed here.
 
-## The research question
+**Status:** frozen at tranche 55 · production release on hold · public reading guide only
 
-How can a system evaluate a machine-proposed action without treating the proposal, a passing check, or a signed record as authority on its own?
+## Start here
 
-The prototype separates proposal, evidence, judgment, commitment, and completion. A contract and policy constrain the action; deterministic checks report what they found. The prototype studies whether a mock action can be recorded under those constraints. It does not establish control of real external effects.
+- **New to the project?** Read the [system boundary](#system-boundary) to see where a proposal stops being just data and where this research stops short of real effects.
+- **Reviewing a claim or handoff?** Use the [how-to](HOWTO.md) to work through a paper example and record what the evidence can support.
+- **Considering deployment?** Stop at the [release blockers](#why-release-is-on-hold). Neither this guide nor the standalone inspector clears them.
 
-| Stage | What it can establish | What it cannot establish |
-| --- | --- | --- |
-| Proposal inspection | Whether input matches a declared structure | Whether the action is permitted or safe |
-| Evidence and judgment | Whether the supplied evidence meets the modeled criteria | Whether the evidence is complete beyond the model or authorizes a real action |
-| Mock-effect record | What the reference model recorded | Whether anything happened in an external system |
+## System boundary
+
+Agentic Control asks what evidence is needed before a machine-proposed action can be recorded as a **mock effect**, without treating the proposal or any single check as authority. The contract and policy state the modeled constraints. Deterministic checks report evidence; judgment evaluates it. Even a mock commitment and a mock-effect record are different claims.
+
+```text
+Proposal (data)
+  → Structure inspection
+  → Contract, policy and evidence review
+      ├─ Missing, conflicting or insufficient → Stop and record the gap
+      └─ Meets the modeled criteria → Candidate judgment
+           → Mock commitment and mock-effect record, if modeled
+           ║ Research boundary: no real-world action
+```
+
+This is a conceptual map, not an executable pipeline. Proposal inspection checks shape. Review asks whether the supplied evidence meets the modeled criteria. A mock record describes what the model recorded, not what happened in an external system. A passing check, matching hash, or signed record is not proof of authority, correctness, or completion.
 
 ## Why release is on hold
 
-- **H55-E01:** The final witness does not reliably bind validation and commitment to the same predecessor state.
-- **H55-E02:** The prototype does not fully enforce separation between signing roles.
+| Finding | Unresolved concern |
+| --- | --- |
+| **H55-E01** | The final witness does not reliably bind validation and commitment to the same predecessor state. |
+| **H55-E02** | The prototype does not fully enforce separation between signing roles. |
 
 Neither finding is repaired by this documentation. Source redistribution terms for the frozen archive have not been settled.
 
-## Separate tools
+## Separate tools and related reading
 
-The Action Envelope Inspector is a separate, offline structure checker, not an installer or reduced runtime for Agentic Control. Its private review build is not included here. A valid envelope or its fingerprint is never permission to act.
+The Action Envelope Inspector is a separate offline structure checker. It is not an installer or a reduced Agentic Control runtime, and its review build is not distributed here. A valid envelope or fingerprint is never permission to act.
 
-[Back to Workflows](../README.md) · [Related: the Omnifact lifecycle](../atlas/omnifact.md)
+[How to review an example without running anything](HOWTO.md) · [Back to Workflows](../README.md) · [Related: the Omnifact lifecycle](../atlas/omnifact.md)
