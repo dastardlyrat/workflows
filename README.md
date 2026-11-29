@@ -4,6 +4,22 @@ Start here when you need to collect data without losing its provenance, preserve
 
 **Public repository.** The guides and downloads in this repository are publicly accessible. Where a ZIP is labeled `public-anonymous`, that describes the package contents; it does not anonymize the GitHub account or commit history.
 
+[![Guides and templates](https://img.shields.io/badge/resources-guides%20and%20templates-2563eb)](#choose-a-starting-point)
+[![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
+[![Image fidelity: Kondar fixture checks](https://img.shields.io/badge/image%20fidelity-Kondar%20fixtures-0f766e)](graphic-media/kondar-fidelity-verifier/README.md)
+
+## From source to a checkable result
+
+```mermaid
+flowchart TD
+  A["1. Set the scope and preserve the input"]
+  B["2. Work on a copy or create a separate artifact"]
+  C["3. Check the result against the original or a stated baseline"]
+  A --> B --> C
+```
+
+Use this as a reading map, not a single runnable pipeline. Start with [data acquisition](data-acquisition/README.md) for scope and intake, [source extraction](callable-registry/extraction/README.md) for exact text, or [image reconstruction](graphic-media/forensic-image-reconstruction/README.md) for exact original bytes and separate visual derivatives. Match the check to the claim: a matching download hash confirms the archive bytes, while the [Kondar fidelity verifier](graphic-media/kondar-fidelity-verifier/README.md) checks whether selected visual features survive a same-view reconstruction. Its results are limited to the documented features and fixtures.
+
 ## Choose a starting point
 
 | If you need to… | Start here | What to expect |
