@@ -19,6 +19,13 @@ Start here when you need to collect data without losing its provenance, preserve
 
 The two callable guides use the same registered source. Read **extraction** for evidence that the source bytes were preserved. Read **integration** to see what the local example does with those bytes. Their validation results answer different questions.
 
+## African grey study
+
+<a href="graphic-media/african-grey-study/README.md#photographic-views"><img src="graphic-media/african-grey-study/images/five-view-overview.png" alt="Five isolated photographic views of an African grey parrot" width="520"></a>
+<a href="graphic-media/african-grey-study/README.md#ai-generated-portrait"><img src="graphic-media/african-grey-study/images/ai-generated-portrait.png" alt="AI-generated portrait of an African grey parrot perched on a branch" width="180"></a>
+
+[Study and download instructions](graphic-media/african-grey-study/README.md) · [All rights reserved. Personal use only.](graphic-media/african-grey-study/README.md#usage-notice)
+
 ## Downloads and integrity
 
 | Package | Download |

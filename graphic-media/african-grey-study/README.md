@@ -4,6 +4,14 @@ Five isolated photographic views of an African grey parrot. The kit includes tra
 
 [Download the six ZIP parts](#download-the-study) · [Part checksums](SHA256SUMS)
 
+## Photographic views
+
+![Five isolated photographic views of an African grey parrot](images/five-view-overview.png)
+
+## AI-generated portrait
+
+<img src="images/ai-generated-portrait.png" alt="AI-generated portrait of an African grey parrot perched on a branch" width="440">
+
 ## Download the study
 
 Download the six raw part files and [reassemble.py](reassemble.py) to the same folder. Run `python3 reassemble.py` on macOS or Linux, or `py -3 reassemble.py` on Windows. The script verifies the parts and writes `african-grey-anonymous-study-kit.zip`.
