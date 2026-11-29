@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:generic-llm-workspace:tool-contract:0.5.0",
+  "title": "Generic LLM Workspace Tool Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "version",
+    "principles",
+    "operations"
+  ],
+  "properties": {
+    "name": {
+      "const": "generic_llm_workspace_toolset"
+    },
+    "version": {
+      "const": "0.5.0"
+    },
+    "principles": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "operations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "destructive",
+          "cli"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "destructive": {
+            "oneOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "const": "conditional"
+              }
+            ]
+          },
+          "record": {
+            "type": "string"
+          },
+          "cli": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "implemented"
+            ],
+            "properties": {
+              "implemented": {
+                "type": "boolean"
+              },
+              "command": {
+                "type": "string"
+              }
+            }
+          },
+          "host_mapping_required": {
+            "type": "boolean"
+          },
+          "requires_backup_when_material": {
+            "type": "boolean"
+          },
+          "algorithm": {
+            "type": "string"
+          },
+          "default_destination": {
+            "type": "string"
+          },
+          "restore_only_manifested_files": {
+            "type": "boolean"
+          },
+          "symlink_policy": {
+            "type": "string"
+          },
+          "exclude_selected_backup_directory": {
+            "type": "boolean"
+          },
+          "derived_from_todo": {
+            "type": "boolean"
+          },
+          "supports_expected_sha256": {
+            "type": "boolean"
+          },
+          "streaming": {
+            "type": "boolean"
+          },
+          "resource_limited": {
+            "type": "boolean"
+          },
+          "staged": {
+            "type": "boolean"
+          },
+          "hardlink_policy": {
+            "type": "string"
+          },
+          "self_verifying": {
+            "type": "boolean"
+          },
+          "valid_workspace_required": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

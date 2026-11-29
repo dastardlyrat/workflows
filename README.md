@@ -57,6 +57,10 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 
 **Local task records · 1.0.0-local.1.** Keep source pins, task states, checklist synchronization, and master exports together. A checkbox is not implementation proof or permission. Start with the empty shipped workspace in a fresh directory. The optional mailbox and network component is not included.
 
+### [Generic LLM Workspace Bootstrap](generic-llm-workspace/README.md)
+
+**Local continuity and recovery · 0.5.0.** Keep intent, task state, work evidence, and error records separate, then restore a verified snapshot into a new location. Unlike Todo Workspace, this covers the wider workspace record set. The package includes local Python utilities, not an LLM runtime. Archive integrity checked; bundled runtime tests not rerun.
+
 ### [Knowledge Core Alpha](knowledge-core/README.md)
 
 **Local file catalog · 0.3.0a1.** Record where a file was encountered separately from which bytes it contained. Start with a metadata-only scan of the bundled sample, then decide explicitly whether you need content hashing or extraction. It can export, verify, and restore a catalog snapshot. It does not infer relationships or synthesize knowledge.
@@ -144,6 +148,7 @@ When a check falls short, preserve the source and note what is missing. Do not s
 | Kondar fidelity verifier | [ZIP and project checksums](graphic-media/kondar-fidelity-verifier/README.md) |
 | Same-view fidelity workflow | [ZIP and project checksums](graphic-media/same-view-fidelity-workflow/README.md) |
 | African grey study | [Six parts and reassembly](graphic-media/african-grey-study/README.md#download-the-study) |
+| Generic LLM Workspace Bootstrap 0.5.0 | [ZIP](downloads/generic_llm_workspace_bootstrap_v0_5_0_hardened.zip) |
 | Todo Workspace Local | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
 | Knowledge Core Alpha | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
 | Three-Structure Generative Build | [Bootstrap guide](three-structure-generative-build/README.md) and [package manifest](three-structure-generative-build/PACKAGE_MANIFEST.sha256); no separate ZIP in this repository |

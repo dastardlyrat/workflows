@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:generic-llm-workspace:workspace-manifest:0.5.0",
+  "title": "Generic LLM Workspace Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "workspace_format",
+    "version",
+    "records",
+    "backup_policy",
+    "status_values"
+  ],
+  "properties": {
+    "workspace_format": {
+      "const": "generic-llm-workspace"
+    },
+    "version": {
+      "const": "0.5.0"
+    },
+    "records": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "intent_journal",
+        "todo",
+        "notes",
+        "log",
+        "error_log",
+        "ai_error_log",
+        "state"
+      ],
+      "properties": {
+        "intent_journal": {
+          "const": "INTENT_JOURNAL.md"
+        },
+        "todo": {
+          "const": "TODO.md"
+        },
+        "notes": {
+          "const": "NOTES.md"
+        },
+        "log": {
+          "const": "LOG.md"
+        },
+        "state": {
+          "const": "STATE.md"
+        },
+        "error_log": {
+          "const": "ERROR_LOG.md"
+        },
+        "ai_error_log": {
+          "const": "AI_ERROR_LOG.md"
+        }
+      }
+    },
+    "backup_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "format",
+        "integrity",
+        "exclude_selected_backup_directory_from_snapshots",
+        "symlink_policy",
+        "restore_policy",
+        "restore_only_manifested_files",
+        "portable_archive_paths",
+        "staged_restore",
+        "hardlink_policy",
+        "backup_self_verify"
+      ],
+      "properties": {
+        "format": {
+          "const": "zip"
+        },
+        "integrity": {
+          "const": "sha256"
+        },
+        "exclude_selected_backup_directory_from_snapshots": {
+          "const": true
+        },
+        "symlink_policy": {
+          "const": "reject"
+        },
+        "restore_policy": {
+          "const": "restore-to-new-location-before-promotion"
+        },
+        "restore_only_manifested_files": {
+          "const": true
+        },
+        "portable_archive_paths": {
+          "const": true
+        },
+        "staged_restore": {
+          "const": true
+        },
+        "hardlink_policy": {
+          "const": "reject-multiple-links"
+        },
+        "backup_self_verify": {
+          "const": true
+        }
+      }
+    },
+    "status_values": {
+      "const": [
+        "OPEN",
+        "IN_PROGRESS",
+        "BLOCKED",
+        "DONE",
+        "CANCELLED"
+      ]
+    }
+  }
+}

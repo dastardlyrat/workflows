@@ -1,0 +1,19 @@
+{
+  "package": "generic-llm-workspace-bootstrap",
+  "version": "0.5.0",
+  "status": "STATIC_INTEGRITY_VERIFIED_RUNTIME_NOT_TESTED",
+  "archive_sha256": "695e631fa517d8af8080dfc4999335524d29f158076b768ca74e81b4e7c02305",
+  "archive_bytes": 60036,
+  "archive_files": 42,
+  "manifest_payload_files": 41,
+  "zip_crc": "PASS",
+  "manifest_closure": "PASS",
+  "manifest_sizes_and_sha256": "PASS",
+  "python_ast_parse": "PASS",
+  "normalized_zip_metadata": "PASS",
+  "symlink_members": 0,
+  "source_modified": false,
+  "bundled_code_executed": false,
+  "regression_tests": "NOT_RUN",
+  "remote_publication": "NOT_VERIFIED"
+}

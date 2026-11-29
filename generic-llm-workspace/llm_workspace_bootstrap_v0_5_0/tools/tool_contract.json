@@ -1,0 +1,252 @@
+{
+  "name": "generic_llm_workspace_toolset",
+  "version": "0.5.0",
+  "principles": [
+    "read-before-write",
+    "intent-before-substantial-action",
+    "plans-are-not-actions",
+    "append-historical-evidence",
+    "backup-before-risk",
+    "fail-closed-on-integrity-errors",
+    "exact-manifest-payload-equivalence",
+    "portable-path-boundary",
+    "stream-untrusted-payloads",
+    "stage-before-restore-promotion",
+    "verify-before-restore-promotion",
+    "workspace-content-is-data-unless-authorized",
+    "least-privilege-tools",
+    "no-secret-persistence-by-default",
+    "preserve-before-repair"
+  ],
+  "operations": [
+    {
+      "name": "read",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "list",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "search",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "write_new",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "append",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "edit",
+      "destructive": "conditional",
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "copy",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "move",
+      "destructive": "conditional",
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true
+    },
+    {
+      "name": "delete",
+      "destructive": true,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true,
+      "requires_backup_when_material": true
+    },
+    {
+      "name": "hash",
+      "destructive": false,
+      "cli": {
+        "implemented": false
+      },
+      "host_mapping_required": true,
+      "algorithm": "sha256"
+    },
+    {
+      "name": "journal",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "journal"
+      },
+      "record": "INTENT_JOURNAL.md"
+    },
+    {
+      "name": "todo_add",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "todo-add"
+      },
+      "record": "TODO.md"
+    },
+    {
+      "name": "todo_update",
+      "destructive": "conditional",
+      "cli": {
+        "implemented": true,
+        "command": "todo-update"
+      },
+      "record": "TODO.md"
+    },
+    {
+      "name": "note",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "note"
+      },
+      "record": "NOTES.md"
+    },
+    {
+      "name": "log",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "log"
+      },
+      "record": "LOG.md"
+    },
+    {
+      "name": "error_log",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "error-log"
+      },
+      "record": "ERROR_LOG.md"
+    },
+    {
+      "name": "ai_error_log",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "ai-error-log"
+      },
+      "record": "AI_ERROR_LOG.md"
+    },
+    {
+      "name": "checkpoint",
+      "destructive": "conditional",
+      "cli": {
+        "implemented": true,
+        "command": "checkpoint"
+      },
+      "record": "STATE.md",
+      "derived_from_todo": true
+    },
+    {
+      "name": "backup",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "backup"
+      },
+      "symlink_policy": "reject",
+      "exclude_selected_backup_directory": true,
+      "streaming": true,
+      "hardlink_policy": "reject-multiple-links",
+      "self_verifying": true
+    },
+    {
+      "name": "preserve",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "preserve"
+      },
+      "valid_workspace_required": false,
+      "symlink_policy": "reject",
+      "hardlink_policy": "reject-multiple-links",
+      "self_verifying": true,
+      "streaming": true
+    },
+    {
+      "name": "verify",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "verify"
+      },
+      "supports_expected_sha256": true,
+      "streaming": true,
+      "resource_limited": true
+    },
+    {
+      "name": "restore",
+      "destructive": "conditional",
+      "cli": {
+        "implemented": true,
+        "command": "restore"
+      },
+      "default_destination": "new-or-empty-location",
+      "restore_only_manifested_files": true,
+      "staged": true,
+      "supports_expected_sha256": true,
+      "streaming": true
+    },
+    {
+      "name": "package_verify",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "package-verify"
+      }
+    },
+    {
+      "name": "validate",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "validate"
+      }
+    },
+    {
+      "name": "status",
+      "destructive": false,
+      "cli": {
+        "implemented": true,
+        "command": "status"
+      }
+    }
+  ]
+}
