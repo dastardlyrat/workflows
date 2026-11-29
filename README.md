@@ -19,7 +19,7 @@ This repository brings together practical tools, worked studies, and research re
 | Keep a project or file collection inspectable | [Local records and catalogs](#local-records-and-catalogs) | Task history, searchable metadata, or a verified catalog snapshot |
 | Review how a build, artifact, or action acquires evidence | [Governed construction and action review](#governed-construction-and-action-review) | A blocked build plan, a reference artifact generation, or a paper-only action review |
 
-These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need.
+These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need. For governed work, [compare the checks for a build plan, artifact generation, and paper action review](atlas/governed-builds.md). A passing check is not permission to execute, deploy, or promote an artifact.
 
 ## Capture and preserve
 
@@ -74,7 +74,7 @@ These are **independent routes**, not an installed pipeline. Start with the guid
 
 ### [Three-Structure Generative Build](three-structure-generative-build/README.md)
 
-**Domain-neutral reference bootstrap · v1.0.** The **Scaffold** declares what may be built, the **Shadow** derives the plan and specifies how it would be checked, and the **Building** is where independently accepted outputs would go. The supplied bootstrap produces a normalized model, blueprint, and blocked queue. It does not emit product code or promote anything. Start with the [master build guide](three-structure-generative-build/000_MASTER_BUILD_GUIDE.md).
+**Domain-neutral planning bootstrap · v1.0.** The **Scaffold** declares what may be built, the **Shadow** derives the plan and specifies how it would be checked, and the **Building** is where independently accepted outputs would go. The supplied bootstrap produces a normalized model, blueprint, and blocked queue. It does not emit product code or promote anything. Start with the [master build guide](three-structure-generative-build/000_MASTER_BUILD_GUIDE.md).
 
 ### [Omnifact Reference](omnifact/README.md)
 
@@ -130,7 +130,7 @@ When a check falls short, preserve the source and note what is missing. Do not s
 | African grey study | [Six parts and reassembly](graphic-media/african-grey-study/README.md#download-the-study) |
 | Todo Workspace Local | [ZIP](downloads/todo-workspace-1.0.0-local.1.zip) |
 | Knowledge Core Alpha | [ZIP](downloads/knowledge-core-alpha-0.3.0a1-public-anonymous.zip) |
-| Three-Structure Generative Build | [Checkout and bootstrap guide](three-structure-generative-build/README.md) |
+| Three-Structure Generative Build | [Bootstrap guide](three-structure-generative-build/README.md) and [package manifest](three-structure-generative-build/PACKAGE_MANIFEST.sha256); no separate ZIP in this repository |
 | Omnifact Reference | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
 | Agentic Control | [Read only; no package](agentic-control/README.md) |
 
@@ -146,6 +146,6 @@ Or on Windows, compare an individual file's digest against its matching entry:
 Get-FileHash ./downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip -Algorithm SHA256
 ```
 
-Use the relevant project's checksums for files outside the root list and follow the matching split-archive guide. A package manifest describes the files it lists, not every file on this page. Checkout guides can differ from the copies inside preserved ZIPs. A matching digest confirms byte identity against the stated reference, not authorship, completeness, safety, or usage rights.
+Use the relevant project's checksums for files outside the root list and follow the matching split-archive guide. The per-folder `MANIFEST.sha256` files and the Three-Structure build's `PACKAGE_MANIFEST.sha256` cover their respective listed package contents, not every file on this page. Checkout guides can differ from the copies inside preserved ZIPs. A matching digest confirms byte identity against the stated reference, not authorship, completeness, safety, or usage rights.
 
 **Public access is not a license.** Check each project's terms. An archive labeled `public-anonymous` does not anonymize the hosting account or commit history.
