@@ -15,9 +15,9 @@ This repository brings together practical tools, worked studies, and research re
 | Your job | Go here | What you leave with |
 | --- | --- | --- |
 | Collect material and keep track of its source | [Capture and preserve](#capture-and-preserve) | A bounded capture, an exact source record, or a separately tested callable example |
-| Restore an image or evaluate a redraw | [Graphic media](#graphic-media) | A recoverable raster archive, annotated study, or same-view comparison |
 | Keep a project or file collection inspectable | [Local records and catalogs](#local-records-and-catalogs) | Task history, searchable metadata, or a verified catalog snapshot |
 | Review how a build, artifact, or action acquires evidence | [Governed construction and action review](#governed-construction-and-action-review) | A blocked build plan, a reference artifact generation, or a paper-only action review |
+| Restore an image or evaluate a redraw | [Graphic media](#graphic-media) | A recoverable raster archive, annotated study, or same-view comparison |
 
 These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need. For governed work, [compare the checks for a build plan, artifact generation, and paper action review](atlas/governed-builds.md). A passing check is not permission to execute, deploy, or promote an artifact.
 
@@ -34,31 +34,6 @@ These are **independent routes**, not an installed pipeline. Start with the guid
 ### Callable registry: [exact extraction](callable-registry/extraction/README.md) and [local integration](callable-registry/integration/README.md)
 
 **Two guides using the same registered source, with different checks.** The Python extraction route reconstructs all **1,138 lines** and verifies the bytes without executing JavaScript. The Node integration example uses the unchanged ES module to create, clone, and rebuild a callable. Follow the execution counts to see which local state changes. That example does not prove arbitrary descriptors safe or all forms of shared state preserved.
-
-## Graphic media
-
-### [Forensic Image Reconstruction](graphic-media/forensic-image-reconstruction/README.md)
-
-**Reusable 2D raster workflow.** Build a study from one authorized image: preserve the original container, record observations in source-pixel coordinates, and produce separate contours, tones, swatches, and previews. Start with the blank study template. The JSON archive can restore the original file byte for byte; that does not make the derived views or annotations part of the original.
-
-### [Kondar forensic study](graphic-media/kondar-forensic/README.md)
-
-**Worked study · original artwork by Philippe L. Stuart.** The study documents 39 regions and 24 landmarks. Its source PNG governs measurements; the separately retained AI reference images do not. Start with the landmark view and the raster archive. Use the [split-package guide](downloads/kondar-forensic/README.md) for the original study download.
-
-### [Kondar fidelity verifier](graphic-media/kondar-fidelity-verifier/README.md) and [Same-view fidelity workflow](graphic-media/same-view-fidelity-workflow/README.md)
-
-**Test the redraw, not just the file.** Kondar's exact-copy control passed ten named checks; the verifier rejected the supplied horizontal shift, loss of the shin's bottom-edge contact, and erased ear loop. The reusable workflow ships a separate synthetic fixture and lets you define a source-specific comparison profile. Both checks are bounded: they do not judge arbitrary new angles or overall artistic quality.
-
-<a href="graphic-media/kondar-fidelity-verifier/README.md"><img src="graphic-media/kondar-fidelity-verifier/kondar-fidelity-evidence.png" alt="Kondar feature map and difference overlays for the copy and three deliberate changes" width="720"></a>
-
-### [African grey study](graphic-media/african-grey-study/README.md)
-
-**Five photographic views and a separate AI interpretation.** Explore the transparent cutouts, masks, landmarks, sampled colors, and source-view overlays. Each JSON archive restores its corresponding isolated cutout byte for byte. The AI portrait is not photographic evidence. [Personal use only; all rights reserved.](graphic-media/african-grey-study/README.md#usage-notice)
-
-<a href="graphic-media/african-grey-study/README.md#photographic-views"><img src="graphic-media/african-grey-study/images/five-view-overview.png" alt="Five isolated photographic views of an African grey parrot" width="520"></a>
-<a href="graphic-media/african-grey-study/README.md#ai-generated-portrait"><img src="graphic-media/african-grey-study/images/ai-generated-portrait.png" alt="Separate AI-generated interpretation of an African grey parrot on a branch" width="180"></a>
-
-[Graphic Media index](graphic-media/README.md) · [Graphic Media atlas](atlas/graphic-media.md)
 
 ## Local records and catalogs
 
@@ -86,6 +61,31 @@ These are **independent routes**, not an installed pipeline. Start with the guid
 
 > [!CAUTION]
 > **Agentic Control: research only. Do not deploy.** Two high-severity release blockers remain open. The public Workflows entry includes no runtime, archive, or executable tests.
+
+## Graphic media
+
+### [Forensic Image Reconstruction](graphic-media/forensic-image-reconstruction/README.md)
+
+**Reusable 2D raster workflow.** Build a study from one authorized image: preserve the original container, record observations in source-pixel coordinates, and produce separate contours, tones, swatches, and previews. Start with the blank study template. The JSON archive can restore the original file byte for byte; that does not make the derived views or annotations part of the original.
+
+### [Kondar forensic study](graphic-media/kondar-forensic/README.md)
+
+**Worked study · original artwork by Philippe L. Stuart.** The study documents 39 regions and 24 landmarks. Its source PNG governs measurements; the separately retained AI reference images do not. Start with the landmark view and the raster archive. Use the [split-package guide](downloads/kondar-forensic/README.md) for the original study download.
+
+### [Kondar fidelity verifier](graphic-media/kondar-fidelity-verifier/README.md) and [Same-view fidelity workflow](graphic-media/same-view-fidelity-workflow/README.md)
+
+**Test the redraw, not just the file.** Kondar's exact-copy control passed ten named checks; the verifier rejected the supplied horizontal shift, loss of the shin's bottom-edge contact, and erased ear loop. The reusable workflow ships a separate synthetic fixture and lets you define a source-specific comparison profile. Both checks are bounded: they do not judge arbitrary new angles or overall artistic quality.
+
+<a href="graphic-media/kondar-fidelity-verifier/README.md"><img src="graphic-media/kondar-fidelity-verifier/kondar-fidelity-evidence.png" alt="Kondar feature map and difference overlays for the copy and three deliberate changes" width="720"></a>
+
+### [African grey study](graphic-media/african-grey-study/README.md)
+
+**Five photographic views and a separate AI interpretation.** Explore the transparent cutouts, masks, landmarks, sampled colors, and source-view overlays. Each JSON archive restores its corresponding isolated cutout byte for byte. The AI portrait is not photographic evidence. [Personal use only; all rights reserved.](graphic-media/african-grey-study/README.md#usage-notice)
+
+<a href="graphic-media/african-grey-study/README.md#photographic-views"><img src="graphic-media/african-grey-study/images/five-view-overview.png" alt="Five isolated photographic views of an African grey parrot" width="520"></a>
+<a href="graphic-media/african-grey-study/README.md#ai-generated-portrait"><img src="graphic-media/african-grey-study/images/ai-generated-portrait.png" alt="Separate AI-generated interpretation of an African grey parrot on a branch" width="180"></a>
+
+[Graphic Media index](graphic-media/README.md) · [Graphic Media atlas](atlas/graphic-media.md)
 
 ## Explore the workflow atlas
 
