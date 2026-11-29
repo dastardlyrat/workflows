@@ -17,6 +17,10 @@ python kc.py search --db sample.sqlite3 "sample.md"
 
 This sequence catalogs metadata without requesting file-content hashes or text indexing. On Windows use `py -3` if appropriate; Windows was not exercised in the recorded release validation. Use the included README for content-read flags, explicit schema migration, supported formats, snapshot commands, and filesystem requirements.
 
+## Read the first result
+
+Treat the search result as an observation of a path, not an attestation about its bytes. For example, if a sample is renamed, the path to inspect changes; a metadata-only scan has not established that the underlying content stayed the same. Decide whether you need that extra claim before enabling hashing. Keep the database outside the scanned tree and use a fresh database for a restore.
+
 ## Choose how much data to retain
 
 - **Metadata only:** record file occurrences and search the catalog without retaining file text.

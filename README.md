@@ -8,7 +8,7 @@ This repository brings together practical tools, worked studies, and research re
 [![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
 [![Image fidelity: Kondar fixture checks](https://img.shields.io/badge/image%20fidelity-Kondar%20fixtures-0f766e)](graphic-media/kondar-fidelity-verifier/README.md)
 
-[Project guides](#choose-a-starting-point) · [Illustrated atlas](atlas/README.md) · [Downloads and integrity](#downloads-and-integrity)
+[Project guides](#choose-a-starting-point) · [Project reading guides](project-guides/README.md) · [Illustrated atlas](atlas/README.md) · [Downloads and integrity](#downloads-and-integrity)
 
 ## Choose a starting point
 

@@ -33,6 +33,10 @@ Proposal (data)
 
 This is a conceptual map, not an executable pipeline. Proposal inspection checks shape. Review asks whether the supplied evidence meets the modeled criteria. A mock record describes what the model recorded, not what happened in an external system. A passing check, matching hash, or signed record is not proof of authority, correctness, or completion.
 
+## What to write in the review
+
+A useful review note separates the claim from the record. If all you have is a well-formed proposal, record **structure checked; authority not shown**. If the required review evidence is missing or conflicts with the declared scope, stop there. If a fictional record shows a mock effect, report only what the model recorded. The [paper walkthrough](HOWTO.md) includes all three cases and a copyable note. No setup or execution is part of it.
+
 ## Why release is on hold
 
 | Finding | Unresolved concern |
