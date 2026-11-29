@@ -4,6 +4,55 @@ Start here when you need to collect data without losing its provenance, preserve
 
 **Public repository.** The guides and downloads in this repository are publicly accessible. Where a ZIP is labeled `public-anonymous`, that describes the package contents; it does not anonymize the GitHub account or commit history.
 
+[![Guides and templates](https://img.shields.io/badge/resources-guides%20and%20templates-2563eb)](#choose-a-starting-point)
+[![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
+[![Image fidelity: Kondar fixture checks](https://img.shields.io/badge/image%20fidelity-Kondar%20fixtures-0f766e)](graphic-media/kondar-fidelity-verifier/README.md)
+
+## Explore the workflow atlas
+
+The [illustrated atlas](atlas/README.md) covers the whole repository. Pick a chapter by the decision you need to make:
+
+| Route | What the diagrams make explicit |
+| --- | --- |
+| [Acquisition and MAGE Core](atlas/acquisition.md) | Scope approval, raw capture, in-scope retries, and the boundary between inspection and operation |
+| [Callable registry](atlas/callables.md) | Exact source reconstruction versus local behavior and state independence |
+| [Graphic media](atlas/graphic-media.md) | Exact restoration, evidence classes, and same-view controls |
+| [Local records and catalogs](atlas/records.md) | Task checkpoints, optional content retention, and verified snapshot handoff |
+| [Omnifact lifecycle](atlas/omnifact.md) | Plan versus commit, authority checks, recovery, and later admission |
+| [Delivery and integrity](atlas/delivery.md) | Checkout checks, single ZIPs, and split-archive assembly |
+
+## From source to a checkable result
+
+```mermaid
+flowchart TD
+  S["Scope the job and preserve the source"]
+  Q{"What needs to survive the handoff?"}
+  B["Exact bytes: preserve or reconstruct"]
+  D["Visual features: create a separate derivative"]
+  T["Task state: keep local records and history"]
+  E["Read the evidence next to the result"]
+  X["Keep the source; document what did not verify"]
+  S --> Q
+  Q -->|"source or package"| B
+  Q -->|"same-view image"| D
+  Q -->|"ongoing work"| T
+  B -->|"compare bytes or SHA-256"| E
+  D -->|"check named features"| E
+  T -->|"inspect history and export"| E
+  E -->|"missing evidence or mismatch"| X
+  X -.->|"rescope or retry on a copy"| S
+```
+
+Start with [data acquisition](data-acquisition/README.md) if scope or provenance is still missing. Then choose the check that fits the claim:
+
+| If your handoff needs… | Use | What the check can tell you |
+| --- | --- | --- |
+| Exact source or download bytes | [Callable extraction](callable-registry/extraction/README.md) or [download checksums](#downloads-and-integrity) | Whether the reconstruction or archive matches its stated byte reference |
+| Recognizable features in a reconstructed view | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) and the [Kondar verifier](graphic-media/kondar-fidelity-verifier/README.md) | Whether selected visual features survive a same-view reconstruction, within the documented checks |
+| A handoff of ongoing local work | [Todo Workspace Local](todo-workspace/README.md) | What the recorded task history and master export contain |
+
+These are independent routes, not one bundled pipeline. A hash match does not establish visual fidelity, and a feature match does not establish byte identity. If the relevant check fails or evidence is missing, keep the source intact and record the gap before trying again on a copy.
+
 ## Choose a starting point
 
 | If you need to… | Start here | What to expect |
