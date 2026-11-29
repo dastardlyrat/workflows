@@ -12,13 +12,33 @@ Start here when you need to collect data without losing its provenance, preserve
 
 ```mermaid
 flowchart TD
-  A["1. Set the scope and preserve the input"]
-  B["2. Work on a copy or create a separate artifact"]
-  C["3. Check the result against the original or a stated baseline"]
-  A --> B --> C
+  S["Scope the job and preserve the source"]
+  Q{"What needs to survive the handoff?"}
+  B["Exact bytes: preserve or reconstruct"]
+  D["Visual features: create a separate derivative"]
+  T["Task state: keep local records and history"]
+  E["Read the evidence next to the result"]
+  X["Keep the source; document what did not verify"]
+  S --> Q
+  Q -->|"source or package"| B
+  Q -->|"same-view image"| D
+  Q -->|"ongoing work"| T
+  B -->|"compare bytes or SHA-256"| E
+  D -->|"check named features"| E
+  T -->|"inspect history and export"| E
+  E -->|"missing evidence or mismatch"| X
+  X -.->|"rescope or retry on a copy"| S
 ```
 
-Use this as a reading map, not a single runnable pipeline. Start with [data acquisition](data-acquisition/README.md) for scope and intake, [source extraction](callable-registry/extraction/README.md) for exact text, or [image reconstruction](graphic-media/forensic-image-reconstruction/README.md) for exact original bytes and separate visual derivatives. Match the check to the claim: a matching download hash confirms the archive bytes, while the [Kondar fidelity verifier](graphic-media/kondar-fidelity-verifier/README.md) checks whether selected visual features survive a same-view reconstruction. Its results are limited to the documented features and fixtures.
+Start with [data acquisition](data-acquisition/README.md) if scope or provenance is still missing. Then choose the check that fits the claim:
+
+| If your handoff needs… | Use | What the check can tell you |
+| --- | --- | --- |
+| Exact source or download bytes | [Callable extraction](callable-registry/extraction/README.md) or [download checksums](#downloads-and-integrity) | Whether the reconstruction or archive matches its stated byte reference |
+| Recognizable features in a reconstructed view | [Forensic image reconstruction](graphic-media/forensic-image-reconstruction/README.md) and the [Kondar verifier](graphic-media/kondar-fidelity-verifier/README.md) | Whether selected visual features survive a same-view reconstruction, within the documented checks |
+| A handoff of ongoing local work | [Todo Workspace Local](todo-workspace/README.md) | What the recorded task history and master export contain |
+
+These are independent routes, not one bundled pipeline. A hash match does not establish visual fidelity, and a feature match does not establish byte identity. If the relevant check fails or evidence is missing, keep the source intact and record the gap before trying again on a copy.
 
 ## Choose a starting point
 
