@@ -4,7 +4,7 @@
 
 Magic Box separates semantic candidate generation from deterministic validation, execution control and external authority. A caller selects a registered, versioned operation rather than supplying arbitrary provider instructions. A schema-valid result is not proof of truth or permission.
 
-> Staging status: documentation review. The sanitized source package has been prepared and tested separately but has not yet been transferred to this repository. Do not merge this draft as a complete source release.
+**[Download the MIT-licensed ZIP](../downloads/magicbox-v0.8.0-public-mit.zip)** · [SHA-256 checksums](../downloads/SHA256SUMS) · [Magic Box license](LICENSE)
 
 ## Architecture
 
@@ -29,7 +29,7 @@ The public inference contract remains v0.1. Model identity equality is not authe
 
 ## Try the offline package
 
-Once the source package has been transferred, run from its extracted root in a clean Python environment:
+Extract the ZIP to a fresh directory. From its root, run in a clean Python environment:
 
 ```sh
 python -m pip install 'jsonschema>=4.23,<5'
@@ -56,4 +56,4 @@ Read [Boundary overview](BOUNDARY.md). The three external adapter ports are deli
 
 [Verification and staging record](STAGING.md). The source release recorded 124 passing methods across nine separate module runs, 34 scripted simulation scenarios and 128 fault-matrix transactions. An interrupted combined run is not counted as a pass. Public-copy smoke test and 13 boundary tests passed. These are local reference tests, not independent attestation, live inference, model accuracy, billing or physical durability evidence.
 
-No license grant is asserted here. Source transfer and final disclosure review remain open.
+The [MIT License](LICENSE) covers the Magic Box software and accompanying Magic Box documentation only. The license does not apply to the rest of Workflows or to third-party dependencies. The licensed ZIP was checked for byte integrity; no fresh runtime tests or live calls were made.

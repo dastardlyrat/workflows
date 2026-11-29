@@ -41,4 +41,4 @@ Receives journal_id, transaction_key, response_hash, byte_count and data_class (
 
 The inference adapter is separate. Adapters can execute arbitrary trusted Python; they are not sandboxed. Identity pins and scope hashes are not authenticated approval. Credits are simulated. No live execution, independent trust deployment, automatic repair, durable result delivery or independent semantic admission has been established.
 
-The full boundary specification is retained in the prepared public source package, which is not yet present in this repository.
+The full boundary specification is included in the [public source ZIP](../downloads/magicbox-v0.8.0-public-mit.zip).
