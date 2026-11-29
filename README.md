@@ -55,7 +55,7 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 
 ### [Todo Workspace Local](todo-workspace/README.md)
 
-**Local task records · 1.0.0-local.1.** Keep source pins, task states, checklist synchronization, and master exports together. A checkbox is not implementation proof or permission. Start with the empty shipped workspace in a fresh directory. The optional mailbox and network component is not included.
+**Local task records · 1.0.0-local.1.** Keep source pins, task states, checklist synchronization, and master exports together. A checkbox is not implementation proof or permission. Start with the empty shipped workspace in a fresh directory. The optional mailbox and network component is not included. [Try the checkbox drift lab](project-guides/todo-workspace.md).
 
 ### [Generic LLM Workspace Bootstrap](generic-llm-workspace/README.md)
 
