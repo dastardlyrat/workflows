@@ -2,7 +2,13 @@
 
 [Workflow atlas](README.md) · [Repository index](../README.md)
 
-Todo Workspace tracks work decisions. Knowledge Core catalogs file occurrences and can hand off a verified snapshot. Neither one executes a task described by its records.
+Choose the record you need to inspect or recover. None of these workflows executes tasks described in the records.
+
+| What are you handling? | Route | Output |
+| --- | --- | --- |
+| Task decisions and a board | [Todo Workspace](#todo-workspace-decide-record-reconcile) | A reconciled board and task history |
+| A file catalog | [Knowledge Core](#knowledge-core-choose-what-is-retained) | Searchable occurrences or a verified catalog snapshot |
+| A whole local workspace | [Generic LLM Workspace Bootstrap](#generic-llm-workspace-bootstrap-preserve-and-restore) | A separate copy of workspace records, pending review |
 
 ## Todo Workspace: decide, record, reconcile
 
@@ -22,6 +28,8 @@ flowchart TD
   Q -->|"clear"| R --> S --> E
   A -.->|"reviewed outcome supports a new state record"| R
 ```
+
+For a worked example, [try the checkbox drift lab](../project-guides/todo-workspace.md).
 
 The rules prioritize board identity, source-pin problems and uncertain origin before ordinary state decisions. A checkpoint and lock support local write checks but do not provide automatic rollback or distributed synchronization. A done mark is a record of a decision, not proof of action. Generated records may contain private paths and task text.
 
@@ -69,3 +77,25 @@ flowchart TD
 
 Verify the snapshot before attempting restoration and use a fresh target. The included checks do not prove historical authenticity, crash durability or multiwriter safety. A consistent restored database is not an independent attestation of its sources.
 
+## Generic LLM Workspace Bootstrap: preserve and restore
+
+The [bootstrap](../generic-llm-workspace/README.md) keeps intent, work evidence, and errors alongside task and state records. That is a different recovery scope from syncing a Todo board or restoring a Knowledge Core catalog.
+
+```mermaid
+flowchart TD
+  accTitle: Recover a workspace without editing the original
+  accDescr: Preserve an invalid workspace before repair. Verify the selected snapshot, restore only into a separate destination, then review it before any promotion.
+  Q{"Is the current workspace valid?"}
+  B["Back up a valid workspace"]
+  P["Preserve the invalid bytes"]
+  V{"Does the selected snapshot verify?"}
+  H["Hold; keep the source and inspect the fault"]
+  R["Restore into a separate destination"]
+  I["Inspect restored records before promotion"]
+  Q -->|"yes"| B --> V
+  Q -->|"no"| P --> V
+  V -->|"no"| H
+  V -->|"yes"| R --> I
+```
+
+A valid workspace can follow the normal backup path. If the workspace is already invalid, preserve its bytes before attempting repair. Verify the snapshot, restore to a separate destination, and inspect the recovered records before promoting them. A byte-verified snapshot can faithfully restore a defect. The published [validation record](../generic-llm-workspace/VALIDATION.json) covers archive integrity and Python syntax; it does not report a runtime recovery test.

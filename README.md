@@ -19,7 +19,7 @@ This repository brings together practical tools, worked studies, and research re
 | Review how a build, artifact, or action acquires evidence | [Governed construction and action review](#governed-construction-and-action-review) | A blocked build plan, a reference artifact generation, or a paper-only action review |
 | Restore an image or evaluate a redraw | [Graphic media](#graphic-media) | A recoverable raster archive, annotated study, or same-view comparison |
 
-These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need. For governed work, [compare the checks for a build plan, artifact generation, and paper action review](atlas/governed-builds.md). A passing check is not permission to execute, deploy, or promote an artifact.
+These are **independent routes**, not an installed pipeline. Start with the guide for the result you actually need. For governed work, [compare the checks for a build plan, artifact generation, semantic candidate, and paper action review](atlas/governed-builds.md). A passing check is not permission to execute, deploy, or promote an artifact.
 
 ## Try it in the lab
 

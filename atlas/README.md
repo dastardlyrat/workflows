@@ -9,9 +9,9 @@ Choose the map by the question you need to answer. These workflows share a conce
 | Collect a bounded batch or carry out a scoped inspection | [Acquisition and MAGE Core](acquisition.md) | New access, changed batch scope, or no approved route |
 | Prove exact source bytes or understand callable state | [Callable registry](callables.md) | Hash, quotation, identity, or state witness fails |
 | Preserve an image, annotate it, or test a redraw | [Graphic media](graphic-media.md) | Identity mismatch, unsupported view, failed control, or uncertain rights |
-| Record task state or hand off a catalog | [Local records and catalogs](records.md) | Unreviewed source-pin change, interrupted write, or failed verification |
+| Record task state, hand off a catalog, or recover a local workspace | [Local records and catalogs](records.md) | Unreviewed source-pin change, interrupted write, or failed verification |
 | Compose and recover a governed artifact | [Omnifact lifecycle](omnifact.md) | Ambiguous input, missing grant, failed validation, or unproven recovery |
-| Choose the right workflow for a proposed build, artifact, or action | [Governed builds and action review](governed-builds.md) | Blocked generation, missing artifact grant, or any request to execute the paper example |
+| Choose a route for a proposed build, artifact, semantic candidate, or action claim | [Governed builds and action review](governed-builds.md) | Blocked generation, missing artifact grant, or a claim that needs live execution or independent authority |
 | Verify a download or rebuild split parts | [Delivery and integrity](delivery.md) | Missing part, checksum mismatch, or sharing outside the approved scope |
 
 ## Which kind of check do you need?
