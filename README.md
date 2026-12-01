@@ -67,6 +67,10 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 
 ## Governed construction and action review
 
+### [Software Stack Language](software-stack-language/README.md)
+
+**Human-readable software specification example.** Describe system intent, component coordination, constraints, workflows, and equivalence without requiring source-code fragments. Start with the specification and the completed library-checkout example. Structural completeness does not establish implemented behavior, exact-code reconstruction, or behavioral equivalence.
+
 ### [Three-Structure Generative Build](three-structure-generative-build/README.md)
 
 **Domain-neutral planning bootstrap · v1.0.** The **Scaffold** declares what may be built, the **Shadow** derives the plan and specifies how it would be checked, and the **Building** is where independently accepted outputs would go. The supplied bootstrap produces a normalized model, blueprint, and blocked queue. It does not emit product code or promote anything. Start with the [master build guide](three-structure-generative-build/000_MASTER_BUILD_GUIDE.md). Then try the [populated document-index example](three-structure-generative-build/examples/document-index/README.md).
