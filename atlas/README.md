@@ -11,6 +11,7 @@ Choose the map by the question you need to answer. These workflows share a conce
 | Preserve an image, annotate it, or test a redraw | [Graphic media](graphic-media.md) | Identity mismatch, unsupported view, failed control, or uncertain rights |
 | Record task state, hand off a catalog, or recover a local workspace | [Local records and catalogs](records.md) | Unreviewed source-pin change, interrupted write, or failed verification |
 | Compose and recover a governed artifact | [Omnifact lifecycle](omnifact.md) | Ambiguous input, missing grant, failed validation, or unproven recovery |
+| Describe software before building it | [Software Stack Language example](governed-builds.md#worked-example-local-library-checkout) | A document check is mistaken for a working implementation or proof of equivalence |
 | Choose a route for a proposed build, artifact, semantic candidate, or action claim | [Governed builds and action review](governed-builds.md) | Blocked generation, missing artifact grant, or a claim that needs live execution or independent authority |
 | Verify a download or rebuild split parts | [Delivery and integrity](delivery.md) | Missing part, checksum mismatch, or sharing outside the approved scope |
 
