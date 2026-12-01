@@ -50,4 +50,6 @@ Neither finding is repaired by this documentation. Source redistribution terms f
 
 The Action Envelope Inspector is a separate offline structure checker. It is not an installer or a reduced Agentic Control runtime, and its review build is not distributed here. A valid envelope or fingerprint is never permission to act.
 
+The [Control Draft questionnaire study](control-draft/README.md) is a separate documentation-only exploration of how eight plain-language questions could produce reviewable semantic candidates and a non-executing draft. It is not part of the frozen v0.19 runtime, does not repair the release blockers, and distributes no parser, schema, test corpus, archive, or deployable interface.
+
 [How to review an example without running anything](HOWTO.md) · [Back to Workflows](../README.md) · [Related: the Omnifact lifecycle](../atlas/omnifact.md)
