@@ -1,5 +1,7 @@
 # Workflows
 
+**Public discovery:** [Research directory](https://dastardlyrat.github.io/research.html) · [Machine index](https://dastardlyrat.github.io/machine.html) · [Component map](https://dastardlyrat.github.io/repositories/workflows/index.json). Reference-only navigation; no execution or production authority.
+
 **Keep the original. Make changes on a copy. Leave evidence someone else can check.**
 
 This repository brings together practical tools, worked studies, and research references for handling digital artifacts. A source archive can prove that bytes survived. A visual comparison can show which details survived. A task log can explain what changed and why. None of those, by itself, gives someone permission to act.
