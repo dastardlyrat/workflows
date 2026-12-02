@@ -1,0 +1,230 @@
+[
+  {
+    "identifier": "sf-Program-Access",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      7,
+      7
+    ],
+    "original_excerpt": "| `sf-Program-Access` | User-established project | Capabilities, exact target, parameters, policy invocation | Deny outside explicitly authorized scope |",
+    "source_provenance_class": "User-established project",
+    "source_scope": "Capabilities, exact target, parameters, policy invocation",
+    "source_constraints": "Deny outside explicitly authorized scope",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Governed program access",
+    "parent_status_as_reported": "HISTORICAL_PROPOSAL",
+    "review_note": "Project establishment reported by source; individual operation contract authority remains unresolved. Do not overwrite historical proposal classification.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Fail",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      8,
+      8
+    ],
+    "original_excerpt": "| `sf-Fail` | Historical action family | Controlled fail/terminal dispositions | Preserve evidence; no implicit retry |",
+    "source_provenance_class": "Historical action family",
+    "source_scope": "Controlled fail/terminal dispositions",
+    "source_constraints": "Preserve evidence; no implicit retry",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Enforces non-success. Cannot independently authorize retry or recovery.",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Candidate source adds preservation of evidence and explicit no implicit retry.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Snapshot",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      9,
+      9
+    ],
+    "original_excerpt": "| `sf-Snapshot` | Prior proposal | Capture point-in-time state | Not backup, not integrity certification |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Capture point-in-time state",
+    "source_constraints": "Not backup, not integrity certification",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Capture a bounded state",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Candidate source distinguishes point-in-time capture from backup and integrity certification.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Backup",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      10,
+      10
+    ],
+    "original_excerpt": "| `sf-Backup` | Prior proposal | Retain copies and provenance | Backup complete != restore verified |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Retain copies and provenance",
+    "source_constraints": "Backup complete != restore verified",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Preserve a recovery candidate",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Candidate source distinguishes retained copies from verified restore.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Restore",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      11,
+      11
+    ],
+    "original_excerpt": "| `sf-Restore` | Prior proposal | Materialize retained content onto destination | Never assume execution authority |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Materialize retained content onto destination",
+    "source_constraints": "Never assume execution authority",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Restore a preserved candidate into isolation",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Retain parent isolation boundary; candidate source adds no assumed execution authority.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Reconstruct",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      12,
+      12
+    ],
+    "original_excerpt": "| `sf-Reconstruct` | Prior proposal | Derive missing state from independent witnesses | Ambiguous evidence blocks promotion |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Derive missing state from independent witnesses",
+    "source_constraints": "Ambiguous evidence blocks promotion",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Reconstitute an object while preserving provenance and uncertainty",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Retain provenance and uncertainty; candidate source requires independent witnesses and blocks promotion on ambiguity.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Recover",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      13,
+      13
+    ],
+    "original_excerpt": "| `sf-Recover` | Prior proposal | Coordinate recovery requests | Coordinator is not a permission oracle |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Coordinate recovery requests",
+    "source_constraints": "Coordinator is not a permission oracle",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Conduct governed recovery",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Candidate source limits coordinator: not a permission oracle.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-RecoveryDrill",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      14,
+      14
+    ],
+    "original_excerpt": "| `sf-RecoveryDrill` | Prior proposal | Simulate/measure bounded recovery cases | Only test fixtures; no original mutation |",
+    "source_provenance_class": "Prior proposal",
+    "source_scope": "Simulate/measure bounded recovery cases",
+    "source_constraints": "Only test fixtures; no original mutation",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Exercise and evaluate recovery mechanisms",
+    "parent_status_as_reported": "DRAFT_RECOVERED",
+    "review_note": "Candidate source restricts to test fixtures and forbids original mutation.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-QualifyBench",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      15,
+      15
+    ],
+    "original_excerpt": "| `sf-QualifyBench` | **New** | Independently test controller/tool chain without original | Block original attachment until critical proofs pass |",
+    "source_provenance_class": "New",
+    "source_scope": "Independently test controller/tool chain without original",
+    "source_constraints": "Block original attachment until critical proofs pass",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Qualify the acquisition environment",
+    "parent_status_as_reported": "HISTORICAL_CANDIDATE",
+    "review_note": "Candidate source requires original absent until critical proofs pass.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-DivertWrite",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      20,
+      20
+    ],
+    "original_excerpt": "| `sf-DivertWrite` | **New** | Redirect permitted writes to separate domain | Never report false success; preserve ordering |",
+    "source_provenance_class": "New",
+    "source_scope": "Redirect permitted writes to separate domain",
+    "source_constraints": "Never report false success; preserve ordering",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Divert prohibited writes",
+    "parent_status_as_reported": "HISTORICAL_CANDIDATE",
+    "review_note": "SUBSTANTIVE_CONFLICT: prohibited writes versus permitted writes redirected to separate domain. Denial cannot grant an overlay write. Keep both historical statements; proposed correction requires review.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-ResolveRead",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      21,
+      21
+    ],
+    "original_excerpt": "| `sf-ResolveRead` | **New** | Resolve operational read to overlay / clean substitute / exception | Forensic source view remains separate |",
+    "source_provenance_class": "New",
+    "source_scope": "Resolve operational read to overlay / clean substitute / exception",
+    "source_constraints": "Forensic source view remains separate",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Resolve permitted reads",
+    "parent_status_as_reported": "HISTORICAL_CANDIDATE",
+    "review_note": "Candidate source specifies operational overlay, clean substitute or guarded exception; forensic source view is separate. See full Read contract.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-AttestCoverage",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      23,
+      23
+    ],
+    "original_excerpt": "| `sf-AttestCoverage` | **New** | Observe and report which I/O paths are genuinely mediated | Unknown/unmeasured path prevents full coverage claim |",
+    "source_provenance_class": "New",
+    "source_scope": "Observe and report which I/O paths are genuinely mediated",
+    "source_constraints": "Unknown/unmeasured path prevents full coverage claim",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "parent_meaning": "Attest protective coverage",
+    "parent_status_as_reported": "HISTORICAL_CANDIDATE",
+    "review_note": "Candidate source explicitly prevents full coverage claims when paths are unknown or unmeasured.",
+    "disposition": "OPEN_REVIEW_NO_CANONICAL_AMENDMENT",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  }
+]

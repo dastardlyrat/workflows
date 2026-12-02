@@ -1,0 +1,23 @@
+{
+  "schema": "staging.sf-family.research-ledger/0.1",
+  "date_utc": "DATE_WITHHELD",
+  "status": "HANDOFF_PREPARED_NOT_SENT",
+  "source": "sf-family-reference/",
+  "source_proof_ceiling": "INTERNAL_BYTES_AND_DOCUMENTARY_BINDINGS_ONLY",
+  "correction_recorded": "SF_FAMILY_NOT_EQUIVALENT_TO_LEGACY_TRANSPORT_PROFILE_SF",
+  "source_counts": {"zip_entries": 39, "declared_manifest_members": 38, "members_verified": 38, "registry_entries": 88, "unique_ids": 88, "new_unadmitted_candidates": 10, "overlap_rows": 12, "open_issues": 13, "hard_walls": ["C11"], "historical_failed_assertions_reported": 40},
+  "open_items": [
+    {"id": "S01", "priority": "BLOCKER", "task": "Independent trust provider; terminal authority, monotonic state, protected keys and CAS", "status": "HARD_WALL"},
+    {"id": "S02", "priority": "BLOCKER", "task": "Revision-verify six remaining referenced primary source artifacts", "status": "OPEN"},
+    {"id": "S03", "priority": "BLOCKER", "task": "Reconcile C01-C13 without aliases or canon promotions", "status": "OPEN"},
+    {"id": "S04", "priority": "HIGH", "task": "Specify delivery unknown versus execution effect unknown; prohibit blind retries", "status": "OPEN"},
+    {"id": "S05", "priority": "HIGH", "task": "Prove separate four storage I/O contracts and source protection before acquisition", "status": "OPEN"},
+    {"id": "S06", "priority": "HIGH", "task": "Bind sf-ObjectID and sf-Bounds independently of packet UUID and storage location", "status": "OPEN"},
+    {"id": "S07", "priority": "HIGH", "task": "Typed evidence, logging, attestation and demonstration-vs-execution contracts", "status": "OPEN"},
+    {"id": "M01", "priority": "HIGH", "task": "Native Windows named pipe and permitted Linux Unix-socket tests", "status": "OPEN"},
+    {"id": "M02", "priority": "HIGH", "task": "Separate isolated dry-run route, validated endpoint owner, receipt and dedup", "status": "OPEN"},
+    {"id": "M03", "priority": "MEDIUM", "task": "Cross-OS WSL SMB SSH SFTP WinRM TLS with provider-specific permission gates", "status": "DESIGN_ONLY"}
+  ],
+  "lesson_categories": ["lesson", "anti_lesson", "null_lesson", "pattern", "anti_pattern", "error", "anti_error", "null_error", "motion_bias", "meta_monitor"],
+  "transition": {"current": "DOCUMENTARY_RECONCILIATION", "next": "PEER_REVIEW", "prohibited": ["PRODUCTION_RELEASE", "PUBLIC_TRANSFER", "RUNTIME_SF_ADMISSION", "AUTOMATIC_SPOOL_SEND"]}
+}
