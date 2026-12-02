@@ -1,0 +1,21 @@
+{
+  "schema": "staging.research.open-items/0.1",
+  "project": "legacy spool/legacy peer messaging multi-pipe generalization",
+  "candidate_version": "0.1.0",
+  "date_utc": "DATE_WITHHELD",
+  "status": "prototype_local_tested_not_integrated",
+  "test_summary": {"total": 36, "passed": 35, "skipped": 1, "failed": 0},
+  "known_unknowns": [
+    "Windows to Linux path authority and exact drive/share mapping",
+    "Native Windows AF_PIPE and Win32 ACL/reparse validation",
+    "AF_UNIX environment validation outside the host sandbox",
+    "Cross-machine authenticated receipt and duplicate reconciliation",
+    "legacy spool protocol bridge approval and controller boundary",
+    "Radix-9 semantic mapping and mutation authority",
+    "Voxel memory and GPU execution policy",
+    "SSH/TLS/SFTP/SMB/WinRM transport-specific tests"
+  ],
+  "delivery_assertions": {"real_cross_machine_send": false, "legacy_spool_admission": false, "source_mutation": false},
+  "promotion_gate": "blocked_on_os_endpoint_identity_permissions_bridge_ack_dedup_and_dry_run",
+  "authority": "operator_and_peer_review_required"
+}

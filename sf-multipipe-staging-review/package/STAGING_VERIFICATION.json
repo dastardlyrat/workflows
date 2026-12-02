@@ -1,0 +1,166 @@
+{
+  "status": "LOCAL_STAGING_CHECKS_PASSED",
+  "registry_identifiers": 88,
+  "registry_branches": 11,
+  "review_issues": 13,
+  "overlap_observations": 12,
+  "canonical_admissions": 0,
+  "sf_runtime_invocations": 0,
+  "historical_failed_assertions_open_as_reported": 40,
+  "multipipe_test_results": {
+    "passed": 36,
+    "failed": 0,
+    "skipped": 0,
+    "scope": "isolated local suite on current host only",
+    "tests": [
+      {
+        "test": "test_dry_run_and_explicit_stage (test_multipipe.CLITests.test_dry_run_and_explicit_stage)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_registry_and_factory (test_multipipe.FactoryTests.test_registry_and_factory)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_authenticated_local_tcp (test_multipipe.IPCTests.test_authenticated_local_tcp)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_authenticated_unix_socket (test_multipipe.IPCTests.test_authenticated_unix_socket)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_loopback_only (test_multipipe.IPCTests.test_loopback_only)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_named_pipe_guarded_off_windows (test_multipipe.IPCTests.test_named_pipe_guarded_off_windows)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_requires_key (test_multipipe.IPCTests.test_requires_key)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_hash_chain_and_tamper_detection (test_multipipe.JournalTests.test_hash_chain_and_tamper_detection)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_exception_never_auto_retries_other_pipe (test_multipipe.RoutingTests.test_exception_never_auto_retries_other_pipe)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_explicit_selection_and_separate_state_axes (test_multipipe.RoutingTests.test_explicit_selection_and_separate_state_axes)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_unsupported_route_rejected (test_multipipe.RoutingTests.test_unsupported_route_rejected)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_foreign_legacy_lane_never_initialized (test_multipipe.SpoolTests.test_foreign_legacy_lane_never_initialized)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_immediate_entry_limit (test_multipipe.SpoolTests.test_immediate_entry_limit)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_invalid_lane_rejected (test_multipipe.SpoolTests.test_invalid_lane_rejected)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_marker_without_payload_is_not_ready (test_multipipe.SpoolTests.test_marker_without_payload_is_not_ready)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_no_implicit_directory_creation (test_multipipe.SpoolTests.test_no_implicit_directory_creation)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_orphan_payload_is_not_ready (test_multipipe.SpoolTests.test_orphan_payload_is_not_ready)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_path_traversal_rejected (test_multipipe.SpoolTests.test_path_traversal_rejected)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_payload_tamper_is_quarantinable (test_multipipe.SpoolTests.test_payload_tamper_is_quarantinable)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_preexisting_marker_prevents_write (test_multipipe.SpoolTests.test_preexisting_marker_prevents_write)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_publish_and_verify_without_consumption (test_multipipe.SpoolTests.test_publish_and_verify_without_consumption)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_ready_tamper_is_quarantinable (test_multipipe.SpoolTests.test_ready_tamper_is_quarantinable)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_replay_collides_without_overwrite (test_multipipe.SpoolTests.test_replay_collides_without_overwrite)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_symlink_lane_refused (test_multipipe.SpoolTests.test_symlink_lane_refused)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_symlink_payload_refused (test_multipipe.SpoolTests.test_symlink_payload_refused)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_stdio_oversize (test_multipipe.StreamTests.test_stdio_oversize)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_stdio_round_trip (test_multipipe.StreamTests.test_stdio_round_trip)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_stdio_truncation (test_multipipe.StreamTests.test_stdio_truncation)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_binary_round_trip (test_multipipe.WireTests.test_binary_round_trip)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_duplicate_json_key_fails_closed (test_multipipe.WireTests.test_duplicate_json_key_fails_closed)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_identity_is_hint_not_name (test_multipipe.WireTests.test_identity_is_hint_not_name)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_no_json_bool_length (test_multipipe.WireTests.test_no_json_bool_length)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_payload_limit (test_multipipe.WireTests.test_payload_limit)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_tamper_detected (test_multipipe.WireTests.test_tamper_detected)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_unknown_fields_fail_closed (test_multipipe.WireTests.test_unknown_fields_fail_closed)",
+        "result": "PASS"
+      },
+      {
+        "test": "test_wire_over_limit (test_multipipe.WireTests.test_wire_over_limit)",
+        "result": "PASS"
+      }
+    ]
+  },
+  "production": "LOCKED",
+  "public_transfer": "HOLD",
+  "transfer_status": "NOT_SENT",
+  "private_lineage_embedded": false
+}

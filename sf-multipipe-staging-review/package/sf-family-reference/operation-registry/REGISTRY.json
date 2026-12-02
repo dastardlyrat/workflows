@@ -1,0 +1,1701 @@
+[
+  {
+    "identifier": "sf-Fail",
+    "branch": "failure",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      47,
+      47
+    ],
+    "original_excerpt": "sf-Fail\tEnforces non-success. Cannot independently authorize retry or recovery.",
+    "meaning": "Enforces non-success. Cannot independently authorize retry or recovery.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Exception",
+    "branch": "failure",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      48,
+      48
+    ],
+    "original_excerpt": "sf-Exception\tExceptional transfer of control. Not inherently an error or failure.",
+    "meaning": "Exceptional transfer of control. Not inherently an error or failure.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Error",
+    "branch": "failure",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      49,
+      49
+    ],
+    "original_excerpt": "sf-Error\tIdentifies or records an erroneous condition.",
+    "meaning": "Identifies or records an erroneous condition.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Warning",
+    "branch": "failure",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      50,
+      50
+    ],
+    "original_excerpt": "sf-Warning\tPermitted only when the condition is demonstrably nonfatal and remains conformant.",
+    "meaning": "Permitted only when the condition is demonstrably nonfatal and remains conformant.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Log",
+    "branch": "evidence",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      64,
+      64
+    ],
+    "original_excerpt": "sf-Log\tIndividual evidence record",
+    "meaning": "Individual evidence record",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Logger",
+    "branch": "evidence",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      65,
+      65
+    ],
+    "original_excerpt": "sf-Logger\tValidation, redaction and emission of evidence records",
+    "meaning": "Validation, redaction and emission of evidence records",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Logging",
+    "branch": "evidence",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      66,
+      66
+    ],
+    "original_excerpt": "sf-Logging\tGoverned evidence lifecycle",
+    "meaning": "Governed evidence lifecycle",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Forensics-ValidateAndAttest",
+    "branch": "evidence",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      67,
+      67
+    ],
+    "original_excerpt": "sf-Forensics-ValidateAndAttest\tComposed forensic validation and attestation operation",
+    "meaning": "Composed forensic validation and attestation operation",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Snapshot",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      92,
+      92
+    ],
+    "original_excerpt": "sf-Snapshot\tCapture a bounded state",
+    "meaning": "Capture a bounded state",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Backup",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      93,
+      93
+    ],
+    "original_excerpt": "sf-Backup\tPreserve a recovery candidate",
+    "meaning": "Preserve a recovery candidate",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Restore",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      94,
+      94
+    ],
+    "original_excerpt": "sf-Restore\tRestore a preserved candidate into isolation",
+    "meaning": "Restore a preserved candidate into isolation",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Reconstruct",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      95,
+      95
+    ],
+    "original_excerpt": "sf-Reconstruct\tReconstitute an object while preserving provenance and uncertainty",
+    "meaning": "Reconstitute an object while preserving provenance and uncertainty",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Recover",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      96,
+      96
+    ],
+    "original_excerpt": "sf-Recover\tConduct governed recovery",
+    "meaning": "Conduct governed recovery",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-RecoveryDrill",
+    "branch": "recovery",
+    "status_as_reported": "DRAFT_RECOVERED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      97,
+      97
+    ],
+    "original_excerpt": "sf-RecoveryDrill\tExercise and evaluate recovery mechanisms",
+    "meaning": "Exercise and evaluate recovery mechanisms",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Functionality",
+    "branch": "functionality",
+    "status_as_reported": "USER_ESTABLISHED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      115,
+      120
+    ],
+    "original_excerpt": "6. sf-Functionality — safe execution mediation\nSource: DATE_WITHHELD.\n\nThis is one of the more developed conceptual branches of the sf-family.\n\nYou established that competency and ability requests should route through sf-Functionality, following the ordinary execution pathway but blocking real execution and providing a related dummy output while preserving the original blocked operation.",
+    "meaning": "Competency and ability requests block real execution and provide related dummy output while preserving blocked operation.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Program-Access",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      125,
+      125
+    ],
+    "original_excerpt": "sf-Program-Access\tGoverned program access",
+    "meaning": "Governed program access",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SF DISPATCH",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      126,
+      126
+    ],
+    "original_excerpt": "SF DISPATCH\tSafe dispatch pathway",
+    "meaning": "Safe dispatch pathway",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "m.OmniAct.Block.Execution",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      127,
+      127
+    ],
+    "original_excerpt": "m.OmniAct.Block.Execution\tExecution blocking junction",
+    "meaning": "Execution blocking junction",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "m.OmniAct.Junction.Output",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      128,
+      128
+    ],
+    "original_excerpt": "m.OmniAct.Junction.Output\tJunctioned output handling",
+    "meaning": "Junctioned output handling",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "InterpretationResult",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      129,
+      129
+    ],
+    "original_excerpt": "InterpretationResult\tRequest interpretation result",
+    "meaning": "Request interpretation result",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "DemonstrationResult",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      130,
+      130
+    ],
+    "original_excerpt": "DemonstrationResult\tCompetency demonstration result",
+    "meaning": "Competency demonstration result",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "ExecutionResult",
+    "branch": "functionality",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      131,
+      131
+    ],
+    "original_excerpt": "ExecutionResult\tActual execution result",
+    "meaning": "Actual execution result",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-ObjectID",
+    "branch": "identity",
+    "status_as_reported": "PARTIALLY_SPECIFIED",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      149,
+      155
+    ],
+    "original_excerpt": "The sf-ObjectID architecture is a location-independent object identification and description structure.\n\nIts recovered components are:\nsf-ObjectID\nLocation-independent object identification\nsf-Bounds\n64-byte structural preamble",
+    "meaning": "Location-independent object identification and description structure.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Bounds",
+    "branch": "identity",
+    "status_as_reported": "USER_ESTABLISHED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      207,
+      212
+    ],
+    "original_excerpt": "The user-established constraints include:\n- sf-Bounds occupies 64 bytes.\n- Compatibility belongs under Identity.\n- UUID length must be explicitly represented in identity metadata.\n- UUID length mismatches trigger sf-Fail.\n- Object identity must not depend upon storage location.",
+    "meaning": "64-byte structural preamble; see identity constraints.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-OID-Core-4K",
+    "branch": "identity",
+    "status_as_reported": "RECOVERED_PROFILE",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      171,
+      173
+    ],
+    "original_excerpt": "sf-OID-Core-4K\n\n4 KiB",
+    "meaning": "4 KiB",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "Industry-8K",
+    "branch": "identity",
+    "status_as_reported": "RECOVERED_PROFILE",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      178,
+      180
+    ],
+    "original_excerpt": "Industry-8K\n\n8 KiB",
+    "meaning": "8 KiB",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "Research-16K",
+    "branch": "identity",
+    "status_as_reported": "RECOVERED_PROFILE",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      185,
+      187
+    ],
+    "original_excerpt": "Research-16K\n\n16 KiB",
+    "meaning": "16 KiB",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "Forensic-32K",
+    "branch": "identity",
+    "status_as_reported": "RECOVERED_PROFILE",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      192,
+      194
+    ],
+    "original_excerpt": "Forensic-32K\n\n32 KiB",
+    "meaning": "32 KiB",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "Space-64K",
+    "branch": "identity",
+    "status_as_reported": "RECOVERED_PROFILE",
+    "historical_date": "DATE_WITHHELD–20",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      199,
+      201
+    ],
+    "original_excerpt": "Space-64K\n\n64 KiB",
+    "meaning": "64 KiB",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-NewEditor",
+    "branch": "encoding",
+    "status_as_reported": "SUPERSEDED",
+    "historical_date": "DATE_WITHHELD–20; DATE_WITHHELD–11",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      218,
+      218
+    ],
+    "original_excerpt": "sf-NewEditor\tSuperseded\tEarlier editor designation",
+    "meaning": "Earlier editor designation",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-BaseEditor",
+    "branch": "encoding",
+    "status_as_reported": "USER_ESTABLISHED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD–20; DATE_WITHHELD–11",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      219,
+      219
+    ],
+    "original_excerpt": "sf-BaseEditor\tUser-established\tBase editor architecture",
+    "meaning": "Base editor architecture",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-NullEditor",
+    "branch": "encoding",
+    "status_as_reported": "USER_ESTABLISHED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD–20; DATE_WITHHELD–11",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      220,
+      220
+    ],
+    "original_excerpt": "sf-NullEditor\tUser-established\tStructural null encoding",
+    "meaning": "Structural null encoding",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-NullTranscribe",
+    "branch": "encoding",
+    "status_as_reported": "RECOVERED_PARTIAL",
+    "historical_date": "DATE_WITHHELD–20; DATE_WITHHELD–11",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      221,
+      221
+    ],
+    "original_excerpt": "sf-NullTranscribe\tRecovered\tAssociated transcription mechanism",
+    "meaning": "Associated transcription mechanism",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-CodePage16",
+    "branch": "encoding",
+    "status_as_reported": "RECOVERED_PARTIAL",
+    "historical_date": "DATE_WITHHELD–20; DATE_WITHHELD–11",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      222,
+      222
+    ],
+    "original_excerpt": "sf-CodePage16\tRecovered\tAssociated encoding architecture",
+    "meaning": "Associated encoding architecture",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Codeless-Stack",
+    "branch": "codeless-stack",
+    "status_as_reported": "INCOMPLETE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      255,
+      261
+    ],
+    "original_excerpt": "9. sf-Codeless-Stack\nSource: DATE_WITHHELD.\n\nThe original instruction was to mine the sf-documentation into a bare-metal sf-codeless-stack.\n\nThis is connected directly to the subsequently established definition of Spell Casting:\nSpell Casting = stack rehydration = codeless rehydration of program",
+    "meaning": "Bare-metal codeless rehydration.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "Spell Casting",
+    "branch": "codeless-stack",
+    "status_as_reported": "ESTABLISHED_AS_REPORTED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      260,
+      261
+    ],
+    "original_excerpt": "This is connected directly to the subsequently established definition of Spell Casting:\nSpell Casting = stack rehydration = codeless rehydration of program",
+    "meaning": "Spell Casting = stack rehydration = codeless rehydration of program",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Identity",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      264,
+      264
+    ],
+    "original_excerpt": "sf-Identity",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Context",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      266,
+      266
+    ],
+    "original_excerpt": "sf-Context",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Contract",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      268,
+      268
+    ],
+    "original_excerpt": "sf-Contract",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Source",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      270,
+      270
+    ],
+    "original_excerpt": "sf-Source",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-State",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      272,
+      272
+    ],
+    "original_excerpt": "sf-State",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Condition",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      274,
+      274
+    ],
+    "original_excerpt": "sf-Condition",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Process",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      276,
+      276
+    ],
+    "original_excerpt": "sf-Process",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Stage",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      278,
+      278
+    ],
+    "original_excerpt": "sf-Stage",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Assurance",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      280,
+      280
+    ],
+    "original_excerpt": "sf-Assurance",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Outcome",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      282,
+      282
+    ],
+    "original_excerpt": "sf-Outcome",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Failure",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      285,
+      285
+    ],
+    "original_excerpt": "Cross-cutting structuressf-Failure",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Evidence",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      287,
+      287
+    ],
+    "original_excerpt": "sf-Evidence",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Recovery",
+    "branch": "codeless-stack",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      289,
+      289
+    ],
+    "original_excerpt": "sf-Recovery",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-enumeration",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_PARTIAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      306,
+      312
+    ],
+    "original_excerpt": "10. Protected acquisition and enumeration family\nSource: DATE_WITHHELD.\n\nThis branch connects the sf-family to physical media, storage-independent functionality and recovery.\nRecovered original terminology\nsf-enumeration\nsf-function.without.any.drive.access",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-function.without.any.drive.access",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_CONTRACT_FAMILY",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      311,
+      322
+    ],
+    "original_excerpt": "sf-enumeration\nsf-function.without.any.drive.access\n\n\nThe latter was retained as a contract family rather than reduced to a single Boolean setting.\nContract variant\tAccess boundary\nNO_STORAGE_IO\tNo storage I/O\nNO_TARGET_STORAGE_IO\tNo I/O against target storage\nBOUNDED_SOURCE_READ\tExplicitly bounded source reading\nEMERGENCY_COMPOSITE_IO\tSeparate emergency composite I/O contract\n\nThese variants must not be conflated.",
+    "meaning": "Four distinct storage-access contract variants.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "NO_STORAGE_IO",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_CONTRACT_VARIANT",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      317,
+      317
+    ],
+    "original_excerpt": "NO_STORAGE_IO\tNo storage I/O",
+    "meaning": "No storage I/O",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "NO_TARGET_STORAGE_IO",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_CONTRACT_VARIANT",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      318,
+      318
+    ],
+    "original_excerpt": "NO_TARGET_STORAGE_IO\tNo I/O against target storage",
+    "meaning": "No I/O against target storage",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "BOUNDED_SOURCE_READ",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_CONTRACT_VARIANT",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      319,
+      319
+    ],
+    "original_excerpt": "BOUNDED_SOURCE_READ\tExplicitly bounded source reading",
+    "meaning": "Explicitly bounded source reading",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "EMERGENCY_COMPOSITE_IO",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_CONTRACT_VARIANT",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      320,
+      320
+    ],
+    "original_excerpt": "EMERGENCY_COMPOSITE_IO\tSeparate emergency composite I/O contract",
+    "meaning": "Separate emergency composite I/O contract",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-ProtectSource",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      329,
+      329
+    ],
+    "original_excerpt": "sf-ProtectSource\tEstablish source protection",
+    "meaning": "Establish source protection",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-AcquireWhole",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      330,
+      330
+    ],
+    "original_excerpt": "sf-AcquireWhole\tAcquire whole-object representation",
+    "meaning": "Acquire whole-object representation",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Descend",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      331,
+      331
+    ],
+    "original_excerpt": "sf-Descend\tControlled descent through the architecture",
+    "meaning": "Controlled descent through the architecture",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-QualifyBench",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      332,
+      332
+    ],
+    "original_excerpt": "sf-QualifyBench\tQualify the acquisition environment",
+    "meaning": "Qualify the acquisition environment",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-DivertWrite",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      333,
+      333
+    ],
+    "original_excerpt": "sf-DivertWrite\tDivert prohibited writes",
+    "meaning": "Divert prohibited writes",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-ResolveRead",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      334,
+      334
+    ],
+    "original_excerpt": "sf-ResolveRead\tResolve permitted reads",
+    "meaning": "Resolve permitted reads",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-AttestCoverage",
+    "branch": "acquisition",
+    "status_as_reported": "HISTORICAL_CANDIDATE",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      335,
+      335
+    ],
+    "original_excerpt": "sf-AttestCoverage\tAttest protective coverage",
+    "meaning": "Attest protective coverage",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-https-server",
+    "branch": "presentation",
+    "status_as_reported": "USER_DEFINED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      339,
+      346
+    ],
+    "original_excerpt": "11. sf-HTTPS and inert presentation family\nSource: DATE_WITHHELD.\n\nThe user-defined architecture constrains the HTTPS server to mouse-data collection, while pages and functionality must pass through sf-text.\n\nRecovered identifiers:\nsf-https-server\nsf-text",
+    "meaning": "HTTPS collects mouse data; pages and functionality pass through sf-text.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-text",
+    "branch": "presentation",
+    "status_as_reported": "USER_DEFINED_AS_REPORTED",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      339,
+      346
+    ],
+    "original_excerpt": "11. sf-HTTPS and inert presentation family\nSource: DATE_WITHHELD.\n\nThe user-defined architecture constrains the HTTPS server to mouse-data collection, while pages and functionality must pass through sf-text.\n\nRecovered identifiers:\nsf-https-server\nsf-text",
+    "meaning": "HTTPS collects mouse data; pages and functionality pass through sf-text.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Text Admission Boundary",
+    "branch": "presentation",
+    "status_as_reported": "HISTORICAL_PROPOSAL",
+    "historical_date": "DATE_WITHHELD",
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      349,
+      349
+    ],
+    "original_excerpt": "An assistant-generated formalization subsequently used sf-Text Admission Boundary.",
+    "meaning": null,
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SAFE-DELETE",
+    "branch": "historical-safe",
+    "status_as_reported": "HISTORICAL_PRESERVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      369,
+      369
+    ],
+    "original_excerpt": "SAFE-DELETE\tDeletion is not purging",
+    "meaning": "Deletion is not purging",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SAFE-OVERWRITE",
+    "branch": "historical-safe",
+    "status_as_reported": "HISTORICAL_PRESERVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      370,
+      370
+    ],
+    "original_excerpt": "SAFE-OVERWRITE\tOverwriting is not necessarily secure erasure",
+    "meaning": "Overwriting is not necessarily secure erasure",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SAFE-PURGE",
+    "branch": "historical-safe",
+    "status_as_reported": "HISTORICAL_PRESERVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      371,
+      371
+    ],
+    "original_excerpt": "SAFE-PURGE\tDistinct from ordinary deletion",
+    "meaning": "Distinct from ordinary deletion",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SAFE-IGNORE",
+    "branch": "historical-safe",
+    "status_as_reported": "HISTORICAL_PRESERVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      372,
+      372
+    ],
+    "original_excerpt": "SAFE-IGNORE\tIgnoring is not equivalent to failing to observe",
+    "meaning": "Ignoring is not equivalent to failing to observe",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "SAFE-IF-WHAT",
+    "branch": "historical-safe",
+    "status_as_reported": "HISTORICAL_PRESERVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      373,
+      373
+    ],
+    "original_excerpt": "SAFE-IF-WHAT\tUnresolved operation identity",
+    "meaning": "Unresolved operation identity",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-IfWhat",
+    "branch": "historical-safe",
+    "status_as_reported": "UNRESOLVED",
+    "historical_date": null,
+    "source": "WITHHELD_SECONDARY_RECONSTRUCTION",
+    "source_lines": [
+      375,
+      386
+    ],
+    "original_excerpt": "sf-IfWhat\nThree possible meanings were previously proposed:\n1. Branch query\n2. Counterfactual query\n3. What-if simulation\nNone was established as its accepted meaning.\n\nUntil resolved, consequential invocation must fail closed:\nAMBIGUOUS_OPERATION\n\n\nMechanical migration from SAFE-IF-WHAT to sf-IfWhat would therefore be unjustified.",
+    "meaning": "AMBIGUOUS_OPERATION; no consequential invocation.",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_EXCERPT",
+    "amendments": "NOT_VERIFIED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SOURCE_NOT_INCLUDED; HISTORICAL LINE NUMBERS ONLY",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-drop",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      9,
+      9
+    ],
+    "original_excerpt": "| sf-drop | Reject an inadmissible subject and retain the audit disposition | Erase mandatory evidence or accept a result |",
+    "meaning": "Reject an inadmissible subject and retain the audit disposition",
+    "prohibited_interpretation": "Erase mandatory evidence or accept a result",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-halt",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      10,
+      10
+    ],
+    "original_excerpt": "| sf-halt | Stop further transition on a mandatory boundary | Automatically restart or grant authority |",
+    "meaning": "Stop further transition on a mandatory boundary",
+    "prohibited_interpretation": "Automatically restart or grant authority",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-catch",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      11,
+      11
+    ],
+    "original_excerpt": "| sf-catch | Terminal containment of unknown or exhausted paths | Suppress the original defect |",
+    "meaning": "Terminal containment of unknown or exhausted paths",
+    "prohibited_interpretation": "Suppress the original defect",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-fallthrough",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      12,
+      12
+    ],
+    "original_excerpt": "| sf-fallthrough | Select an approved next alternative | Bypass admission or increase authority |",
+    "meaning": "Select an approved next alternative",
+    "prohibited_interpretation": "Bypass admission or increase authority",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-fallback",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      13,
+      13
+    ],
+    "original_excerpt": "| sf-fallback | Select a predefined restricted substitute | General dispatch or unrestricted retry |",
+    "meaning": "Select a predefined restricted substitute",
+    "prohibited_interpretation": "General dispatch or unrestricted retry",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-recovery",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      14,
+      14
+    ],
+    "original_excerpt": "| sf-recovery | Check eligibility to restore exact committed bytes | Reset incident, budget, key epoch or terminal state |",
+    "meaning": "Check eligibility to restore exact committed bytes",
+    "prohibited_interpretation": "Reset incident, budget, key epoch or terminal state",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-copy",
+    "branch": "recent-control-proposal",
+    "status_as_reported": "OPERATOR_IDENTIFIER_PROPOSED_SEMANTICS",
+    "historical_date": null,
+    "source": "provenance/TF-SF-006/DESIGN.md",
+    "source_lines": [
+      15,
+      15
+    ],
+    "original_excerpt": "| sf-copy | Copy bounded inert evidence and compute a digest | Duplicate authority or certify trust |",
+    "meaning": "Copy bounded inert evidence and compute a digest",
+    "prohibited_interpretation": "Duplicate authority or certify trust",
+    "dependencies": "PROPOSED_ONLY",
+    "amendments": "NONE_AUTHORIZED",
+    "implementation": "OFFLINE_REFERENCE_MODEL_ONLY",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-QualifyInSitu",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      16,
+      16
+    ],
+    "original_excerpt": "| `sf-QualifyInSitu` | **New** | Characterize usable protections on running host | Cannot imply proof of historical non-modification |",
+    "meaning": "Characterize usable protections on running host",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Cannot imply proof of historical non-modification",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-EstablishSourceBoundary",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      17,
+      17
+    ],
+    "original_excerpt": "| `sf-EstablishSourceBoundary` | **New** | Enforce interface-level source isolation/host-write denial | Hardware-first where possible; independent attestation |",
+    "meaning": "Enforce interface-level source isolation/host-write denial",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Hardware-first where possible; independent attestation",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-EnumerateWithoutTarget",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      18,
+      18
+    ],
+    "original_excerpt": "| `sf-EnumerateWithoutTarget` | **New** | Explore trusted recovery resources while source absent | No device handles or indirect source access |",
+    "meaning": "Explore trusted recovery resources while source absent",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "No device handles or indirect source access",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-BoundedSourceRead",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      19,
+      19
+    ],
+    "original_excerpt": "| `sf-BoundedSourceRead` | **New** | Explicitly approved ranges under reader guard | Exact source identity, read budget, record errors |",
+    "meaning": "Explicitly approved ranges under reader guard",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Exact source identity, read budget, record errors",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-CompleteIO",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      22,
+      22
+    ],
+    "original_excerpt": "| `sf-CompleteIO` | **New** | Correctly acknowledge/deny/defer/cancel | No fabricated durability, partial success or status |",
+    "meaning": "Correctly acknowledge/deny/defer/cancel",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "No fabricated durability, partial success or status",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-AcquireDevice",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      24,
+      24
+    ],
+    "original_excerpt": "| `sf-AcquireDevice` | **New** | Capture accessible address-space regions | Record gaps and acquisition-risk limits |",
+    "meaning": "Capture accessible address-space regions",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Record gaps and acquisition-risk limits",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-RecordAcquisitionGaps",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      25,
+      25
+    ],
+    "original_excerpt": "| `sf-RecordAcquisitionGaps` | **New** | Unreadable/inaccessible/omitted ranges | No silent zero equality with original |",
+    "meaning": "Unreadable/inaccessible/omitted ranges",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "No silent zero equality with original",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-SealEvidence",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      26,
+      26
+    ],
+    "original_excerpt": "| `sf-SealEvidence` | **New** | Preserve master and independent integrity records | Does not prove original completeness |",
+    "meaning": "Preserve master and independent integrity records",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Does not prove original completeness",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-Transmigrate",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      27,
+      27
+    ],
+    "original_excerpt": "| `sf-Transmigrate` | **Candidate name for historical concept** | Promote validated data into clean destination | Never import compromised execution authority |",
+    "meaning": "Promote validated data into clean destination",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "Candidate name for historical concept",
+    "source_constraints": "Never import compromised execution authority",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  },
+  {
+    "identifier": "sf-RecoverDiversion",
+    "branch": "acquisition",
+    "status_as_reported": "RECOVERED_UNADMITTED_CANDIDATE",
+    "historical_date": "NOT_VERIFIED_FROM_SUPPLIED_BYTES",
+    "source": "provenance/SF_CANDIDATES.md",
+    "source_lines": [
+      28,
+      28
+    ],
+    "original_excerpt": "| `sf-RecoverDiversion` | **New** | Recover overlay maps and transaction witness state | Reject ambiguity, do not replay blindly |",
+    "meaning": "Recover overlay maps and transaction witness state",
+    "dependencies": "UNRESOLVED_UNLESS_EXPLICITLY_STATED_IN_SOURCE",
+    "amendments": "NONE_ADMITTED",
+    "implementation": "NOT_VERIFIED_AGAINST_REPOSITORIES",
+    "invocation_authority": "NONE_FROM_THIS_REGISTER",
+    "source_provenance_class": "New",
+    "source_constraints": "Reject ambiguity, do not replay blindly",
+    "source_availability": "SANITIZED_DERIVATIVE_NOT_ORIGINAL",
+    "staging_status": "DOCUMENTARY_ONLY_NO_INVOCATION_AUTHORITY"
+  }
+]

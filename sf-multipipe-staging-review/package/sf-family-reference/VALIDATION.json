@@ -1,0 +1,22 @@
+{
+  "schema": "sf-family.documentary-reconciliation/1",
+  "parent_manifest_entries_verified": 34,
+  "parent_registry_entries_retained": 78,
+  "new_unadmitted_candidates": 10,
+  "overlap_observations": 12,
+  "registry_entries": 88,
+  "exact_source_bindings_verified": 88,
+  "overlap_bindings_verified": 12,
+  "issues_reviewed": 13,
+  "issues_closed": 0,
+  "authorized_aliases_created": 0,
+  "canonical_admissions": 0,
+  "candidate_runtime_tests": 0,
+  "historical_failures_open": 40,
+  "independent_provider": "NOT_IMPLEMENTED_AS_REPORTED",
+  "production": "LOCKED",
+  "public_transfer": "HOLD",
+  "sf_doc_002": "IN_PROGRESS",
+  "proof_ceiling": "INTERNAL_BYTES_AND_DOCUMENTARY_BINDINGS_ONLY",
+  "scope": "HISTORICAL_SOURCE_VALIDATION_REPORT_NOT_DERIVATIVE_ATTESTATION"
+}

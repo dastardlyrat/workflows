@@ -1,0 +1,93 @@
+[
+  {
+    "id": "C01",
+    "topic": "NAMING",
+    "status": "OPEN",
+    "observation": "Historical sf-<TypedCamelName> vs recent lowercase literals, and historical exceptions sf-text and sf-https-server.",
+    "required_review": "No automatic renaming or aliasing; unknown/malformed runtime ID fails closed."
+  },
+  {
+    "id": "C02",
+    "topic": "RECOVERY",
+    "status": "OPEN",
+    "observation": "TF-SF-006 checks recovery eligibility only; historical recovered object is RECOVERED_NOT_ADMITTED. Earlier SF-005 committed-state restoration is not live admission.",
+    "required_review": "Require separate admission; never let locked instance authorize replacement."
+  },
+  {
+    "id": "C03",
+    "topic": "UNKNOWN_EFFECT",
+    "status": "OPEN",
+    "observation": "TF-SF-006 unknown Boolean is not an explicit EFFECT_UNKNOWN classification across retry/replay/recovery/promotion.",
+    "required_review": "Introduce explicit unknown-effect obligation before future integration; no blind retry."
+  },
+  {
+    "id": "C04",
+    "topic": "AUTHORITY",
+    "status": "OPEN",
+    "observation": "Historical draft separates error, failure, warning, exception; recent halt/drop/catch terminal phases do not implement those distinctions.",
+    "required_review": "Retain separate failure and authority decisions; no downgrade into warning."
+  },
+  {
+    "id": "C05",
+    "topic": "EVIDENCE",
+    "status": "OPEN",
+    "observation": "Digest and log existence are not truth, attestation or authorization; TF-SF-006 copy is bounded byte preservation only.",
+    "required_review": "Evidence lifecycle, access, redaction and independent validation remain separate."
+  },
+  {
+    "id": "C06",
+    "topic": "DEMONSTRATION",
+    "status": "OPEN",
+    "observation": "sf-Functionality competency requests block real operation; alternate computation is not automatically a permitted demonstration.",
+    "required_review": "Separate demonstration and execution output types; no promotion of dummy output."
+  },
+  {
+    "id": "C07",
+    "topic": "IDENTITY",
+    "status": "OPEN",
+    "observation": "Store-bound ticket identity is not sf-ObjectID location-independent object identity.",
+    "required_review": "Separate object, store, incident, subject and deployment identity; UUID mismatch invokes sf-Fail in recovered profile."
+  },
+  {
+    "id": "C08",
+    "topic": "STORAGE",
+    "status": "OPEN",
+    "observation": "SQLite and byte-copy reference designs cannot satisfy NO_STORAGE_IO by assumption.",
+    "required_review": "Select one explicit storage contract; protection must precede target acquisition."
+  },
+  {
+    "id": "C09",
+    "topic": "PRESENTATION",
+    "status": "OPEN",
+    "observation": "No verified binding to inert sf-text or mouse-only HTTPS; interpretation is not execution.",
+    "required_review": "Do not route UI events directly into execution."
+  },
+  {
+    "id": "C10",
+    "topic": "MIGRATION",
+    "status": "OPEN",
+    "observation": "SAFE-IF-WHAT vs sf-IfWhat is unresolved; other SAFE distinctions preserved.",
+    "required_review": "AMBIGUOUS_OPERATION; no automatic semantic migration."
+  },
+  {
+    "id": "C11",
+    "topic": "TRUST_ROOT",
+    "status": "HARD_WALL",
+    "observation": "Joint authority rollback and compromised issuer remain unmitigated; no independent provider.",
+    "required_review": "Keep deny-only adapter; no simulated trust substitution."
+  },
+  {
+    "id": "C12",
+    "topic": "UNITS",
+    "status": "OPEN",
+    "observation": "Upper structural-null 4K unit unspecified; complete OID layout and editor relations absent.",
+    "required_review": "Preserve literal units and uncertainty; no inferred layout."
+  },
+  {
+    "id": "C13",
+    "topic": "SOURCE_AUTHORITY",
+    "status": "OPEN",
+    "observation": "Seven named source artifacts are references only; unified authoritative registry unverified.",
+    "required_review": "Retrieve originals, compare revisions, check contradictions, re-attest before canonical adoption."
+  }
+]

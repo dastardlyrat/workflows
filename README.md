@@ -90,6 +90,10 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 > [!CAUTION]
 > **Agentic Control: research only. Do not deploy.** Two high-severity release blockers remain open. The public Workflows entry includes no runtime, archive, or executable tests.
 
+### [SF-family / multi-pipe staging review](sf-multipipe-staging-review/README.md)
+
+**Sanitized review snapshot · v0.1.0.** Inspect a non-normative SF-family documentary reconstruction, a candidate crosswalk, and an isolated Python multi-pipe prototype. The snapshot preserves unresolved walls and pre-publication state labels; hosting it here does not grant canon, invocation authority, runtime admission, or production readiness.
+
 ## Graphic media
 
 ### [Forensic Image Reconstruction](graphic-media/forensic-image-reconstruction/README.md)
@@ -163,6 +167,7 @@ When a check falls short, preserve the source and note what is missing. Do not s
 | Three-Structure Generative Build | [Bootstrap guide](three-structure-generative-build/README.md) and [package manifest](three-structure-generative-build/PACKAGE_MANIFEST.sha256); no separate ZIP in this repository |
 | Omnifact Reference | [ZIP](downloads/omnifact_ref_v0_8_0_PUBLIC_ANONYMOUS.zip) |
 | Agentic Control | [Read only; no package](agentic-control/README.md) |
+| SF-family / multi-pipe staging review 0.1.0 | [Browse the preserved snapshot](sf-multipipe-staging-review/README.md) or [download the original ZIP](downloads/SF_MULTIPIPE_STAGING_REVIEW_v0_1_0.zip) |
 
 From the repository root, verify the files listed in [downloads/SHA256SUMS](downloads/SHA256SUMS):
 

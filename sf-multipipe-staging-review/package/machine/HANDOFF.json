@@ -1,0 +1,103 @@
+{
+  "schema": "staging.peer.corrective-review-handoff/0.1",
+  "packet_id": "SF_MULTIPIPE_STAGING_REVIEW_v0_1_0",
+  "date_utc": "DATE_WITHHELD",
+  "from_identity": "Peer_A",
+  "to_identity_hint": "Peer_B",
+  "operator_authority": "User",
+  "transfer_status": "NOT_SENT",
+  "privacy": "SANITIZED_PRIVATE_STAGING",
+  "canonical_status": "NON_NORMATIVE",
+  "production_status": "LOCKED",
+  "public_transfer": "HOLD",
+  "opcode": null,
+  "bitcode": null,
+  "radix_mutation_authority": "NONE",
+  "purpose": "Correction, documentary review and candidate multipipe crosswalk; not runtime execution",
+  "correction": {
+    "retracted_claim": "sf-family == LEGACY_TRANSPORT_SAFETY_PROFILE",
+    "reason": "Unsupported equivalence contradicted by directly supplied sf-family consolidation",
+    "replacement": "sf-family is a separately sourced architecture with cross-cutting safety contracts, identity, evidence, execution mediation and recovery; no equivalence with LEGACY_TRANSPORT_SAFETY_PROFILE asserted"
+  },
+  "source_artifacts": [
+    {
+      "file": "sf-family-reference/",
+      "status": "SOURCE_BOUND_SECONDARY_RECONSTRUCTION",
+      "manifest_members_verified": 38,
+      "registry_records": 88,
+      "unique_registry_ids": 88,
+      "invocation_authority": "NONE_FROM_THIS_REGISTER",
+      "canonical_admissions": 0,
+      "open_issues": 13,
+      "historical_failed_assertions_reported": 40,
+      "integrity_scope": "HISTORICAL_SOURCE_REPORT_ONLY; STAGING CHECKSUMS SEPARATE"
+    },
+    {
+      "file": "multipipe-core/",
+      "status": "ISOLATED_CANDIDATE_NOT_SF_VALIDATED",
+      "tests_passed": 35,
+      "tests_skipped": 1,
+      "tests_failed": 0,
+      "integrity_scope": "HISTORICAL_SOURCE_REPORT_ONLY; STAGING CHECKSUMS SEPARATE"
+    }
+  ],
+  "submessages": [
+    {
+      "id": "SFM-01",
+      "topic": "source-and-authority",
+      "file": "01_SOURCE_DISPOSITION.md"
+    },
+    {
+      "id": "SFM-02",
+      "topic": "sf-architecture",
+      "file": "02_SF_ARCHITECTURE_AND_BRANCHES.md"
+    },
+    {
+      "id": "SFM-03",
+      "topic": "nonalias-crosswalk",
+      "file": "03_MULTIPIPE_CROSSWALK.md"
+    },
+    {
+      "id": "SFM-04",
+      "topic": "control-and-recovery-gates",
+      "file": "04_CONTROL_AND_RECOVERY_GATES.md"
+    },
+    {
+      "id": "SFM-05",
+      "topic": "contradictions-and-walls",
+      "file": "05_OPEN_WALLS_AND_RISKS.md"
+    },
+    {
+      "id": "SFM-06",
+      "topic": "reply-contract",
+      "file": "06_PEER_REQUEST_AND_REPLY.md"
+    },
+    {
+      "id": "SFM-07",
+      "topic": "next-trial",
+      "file": "07_NEXT_TRIAL_PLAN.md"
+    }
+  ],
+  "admission_policy": {
+    "default": "DENY",
+    "foreign_registry_identity_aliases": "NOT_ADMITTED",
+    "uncertain_effect": "BLOCK_REPLAY_AND_PROMOTION",
+    "recovered_state": "RECOVERED_NOT_ADMITTED",
+    "independent_provider": "HARD_WALL_NOT_IMPLEMENTED",
+    "legacy_source_mutation": false,
+    "sf_runtime_dispatch": false,
+    "legacy_spool_board_admission": false
+  },
+  "reply_contract": "staging.peer.sf-multipipe.review-reply/0.1",
+  "required_review": [
+    "C01-C13",
+    "independent_trust_provider",
+    "source_revision_authority",
+    "four_storage_io_contracts",
+    "identity_boundaries",
+    "effect_unknown",
+    "composition_failures"
+  ],
+  "operator_approval_to_send": "NOT_RECORDED",
+  "stage_status": "REVIEW_ONLY_NOT_DEPLOYED"
+}

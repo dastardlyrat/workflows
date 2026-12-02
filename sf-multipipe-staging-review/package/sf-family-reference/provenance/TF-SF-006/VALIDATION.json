@@ -1,0 +1,30 @@
+{
+  "schema": "tf.sf.provider-admission.validation/1",
+  "python": "3.13.5",
+  "baseline_entries": 75,
+  "normal": true,
+  "optimized": true,
+  "test_methods": 26,
+  "routing_grid": 1280,
+  "provider_grid": 1024,
+  "mutation_controls": {
+    "admit_reviewed": true,
+    "claim_is_review": true,
+    "ignore_trust": true,
+    "ignore_commit": true,
+    "ignore_halt": true,
+    "ignore_drop": true,
+    "ignore_unknown": true,
+    "allow_route_repeat": true,
+    "budget_reset": true,
+    "unchecked_initial_result": true,
+    "reopen_terminal": true,
+    "ignore_recovery_commitment": true,
+    "ignore_recovery_grant": true,
+    "copy_authority": true
+  },
+  "live_provider": "NOT_IMPLEMENTED",
+  "historical_failures_open": 40,
+  "production": "LOCKED",
+  "public_transfer": "HOLD"
+}

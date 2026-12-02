@@ -1,0 +1,105 @@
+{
+  "schema": "staging.sf-multipipe.crosswalk-candidate/0.1",
+  "disposition": "PROPOSAL_ONLY_NO_ALIAS_NO_EXECUTION",
+  "provenance": "Sanitized documentary reference and isolated multipipe derivative; originals held separately",
+  "relationships": [
+    {
+      "multipipe": "Packet.packet_id",
+      "sf_family": [
+        "sf-ObjectID",
+        "sf-Bounds"
+      ],
+      "relation": "identity_boundary",
+      "equivalent": false,
+      "gate": "complete_object_layout_and_independent_attestation"
+    },
+    {
+      "multipipe": "FileSpool.publish",
+      "sf_family": [
+        "sf-EstablishSourceBoundary",
+        "sf-DivertWrite",
+        "sf-CompleteIO"
+      ],
+      "relation": "storage_operation_obligations",
+      "equivalent": false,
+      "gate": "explicit_storage_contract_and_enforcement"
+    },
+    {
+      "multipipe": "FileSpool.read",
+      "sf_family": [
+        "sf-BoundedSourceRead",
+        "sf-SealEvidence"
+      ],
+      "relation": "bounded_source_and_evidence_obligations",
+      "equivalent": false,
+      "gate": "source_identity_and_acquisition_coverage"
+    },
+    {
+      "multipipe": "Router.submit_once",
+      "sf_family": [
+        "sf-fallthrough",
+        "sf-fallback",
+        "sf-catch"
+      ],
+      "relation": "uncertain_effect_and_route_admission",
+      "equivalent": false,
+      "gate": "recipient_reconciliation_and_independent_authorization"
+    },
+    {
+      "multipipe": "Receiver and send_one",
+      "sf_family": [
+        "sf-Contract",
+        "sf-Program-Access"
+      ],
+      "relation": "authenticated_transport_not_admission",
+      "equivalent": false,
+      "gate": "independent_provider_and_deployment_identity"
+    },
+    {
+      "multipipe": "HashJournal",
+      "sf_family": [
+        "sf-Log",
+        "sf-Logger",
+        "sf-Logging",
+        "sf-Forensics-ValidateAndAttest"
+      ],
+      "relation": "evidence_lifecycle",
+      "equivalent": false,
+      "gate": "external_anchor_redaction_validation_and_attestation"
+    },
+    {
+      "multipipe": "HolonSpec",
+      "sf_family": [
+        "sf-Codeless-Stack",
+        "sf-Assurance"
+      ],
+      "relation": "construction_and_rehydration",
+      "equivalent": false,
+      "gate": "formal_stack_semantics_and_safe_execution_constraints"
+    },
+    {
+      "multipipe": "cli",
+      "sf_family": [
+        "sf-Functionality",
+        "sf-text"
+      ],
+      "relation": "inert_ui_and_demonstration",
+      "equivalent": false,
+      "gate": "separate_interpretation_demonstration_execution"
+    }
+  ],
+  "preserved_independent_contracts": [
+    "NO_STORAGE_IO",
+    "NO_TARGET_STORAGE_IO",
+    "BOUNDED_SOURCE_READ",
+    "EMERGENCY_COMPOSITE_IO"
+  ],
+  "do_not_alias": [
+    "sf-drop to SAFE-DELETE",
+    "sf-recovery to sf-Recover",
+    "sf-copy to sf-Backup",
+    "Router.submit_once to sf-fallthrough",
+    "Packet.packet_id to sf-ObjectID",
+    "sf-family to LEGACY_TRANSPORT_SAFETY_PROFILE"
+  ]
+}

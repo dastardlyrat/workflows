@@ -1,0 +1,80 @@
+[
+  {
+    "id": "C01",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Ten exact identifiers appended without aliases; existing spelling collision remains open."
+  },
+  {
+    "id": "C02",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Candidate source explicitly prohibits assumed execution authority on restore; separate admission retained."
+  },
+  {
+    "id": "C03",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Write contract blocks unknown execution effect pending safe replay resolution; no runtime implementation established."
+  },
+  {
+    "id": "C04",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "sf-DivertWrite conflict recorded; permitted overlay writes are not prohibited writes."
+  },
+  {
+    "id": "C05",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Evidence contract separates master and derivatives; sealing does not prove original completeness."
+  },
+  {
+    "id": "C06",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "No new direct source in this pass; previous distinction retained."
+  },
+  {
+    "id": "C07",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Source requires independently attested source identity and separate controller/overlay/output identities; object format not reconciled here."
+  },
+  {
+    "id": "C08",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Ten candidates recovered; four drive-access variants remain distinct; no enforcement proof."
+  },
+  {
+    "id": "C09",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "No new direct source in this pass."
+  },
+  {
+    "id": "C10",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "No aliases admitted; historical migration remains unresolved."
+  },
+  {
+    "id": "C11",
+    "prior_status": "HARD_WALL",
+    "current_status": "HARD_WALL",
+    "review_note": "Independent provider absent in archived validation; hard wall retained."
+  },
+  {
+    "id": "C12",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "No direct encoding source bytes incorporated in this pass; unit ambiguity preserved."
+  },
+  {
+    "id": "C13",
+    "prior_status": "OPEN",
+    "current_status": "OPEN",
+    "review_note": "Candidate source bytes captured and bound; remaining six sources not incorporated or independently revision-verified in child."
+  }
+]
