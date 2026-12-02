@@ -19,7 +19,7 @@ This is a sanitized, non-normative review snapshot. It is useful for inspection,
 | [Review packet](package/00_READ_ME_FIRST.md) | Source disposition, architecture map, crosswalk, gates, risks, peer-review request, and next-trial plan | Acceptance, canon, or closure of the recorded walls |
 | [SF-family reference](package/sf-family-reference/README.md) | 88 documentary operation records across 11 branches, selected source excerpts, provenance notes, and contradiction records | A runnable allowlist, complete primary-source reconstruction, or invocation authority |
 | [Multi-pipe prototype](package/multipipe-core/00_READ_ME_FIRST.md) | Packet encoding, bounded local spool publication, scan/inspect operations, framed streams, local IPC primitives, routing state, and a hash journal | Cross-host delivery, payload execution, durable acknowledgment, or production trust |
-| [Integrity evidence](package/CHECKSUMS.sha256) | Checksums for 66 supplied members plus the staging verification record | Authorship, truth of documentary claims, or safety outside the tested scope |
+| [Integrity evidence](package/CHECKSUMS.sha256) | Current hosted checksums for 66 package members plus the staging verification record | Authorship, truth of documentary claims, or safety outside the tested scope |
 | [Original ZIP](../downloads/SF_MULTIPIPE_STAGING_REVIEW_v0_1_0.zip) | The exact supplied archive, preserved for download | Independent attestation of withheld private lineage |
 
 ## How the local spool behaves
@@ -202,8 +202,9 @@ These labels are deliberately narrower than “sent,” “received,” “execu
 
 Publication checks:
 
-- all 77 hosted package files matched the extracted source files byte-for-byte;
-- all 66 supplied member checksums passed;
+- at initial publication, all 67 archive members matched the hosted package files byte-for-byte;
+- after the documented SF-family README repair, 65 of those 67 files remain byte-identical while the README and hosted checksum ledger intentionally differ;
+- all 66 current hosted member checksums pass; the original checksum ledger remains in the preserved ZIP;
 - every retained JSON document parsed;
 - the Windows unit run completed 36 tests: 35 passed and the AF_UNIX test was skipped by its platform guard;
 - the preserved ZIP is 99,218 bytes and has SHA-256 `d616af94047b1a44bc7b69f36b7e5c5ab9511c3b837de4a6cae7b214b195f641`.
@@ -212,12 +213,14 @@ The package's [staging verification](package/STAGING_VERIFICATION.json) records 
 
 The independent trust provider remains unimplemented, 13 documentary review issues remain open, and 40 historical failed assertions remain reported as unresolved. See [Open walls and risks](package/05_OPEN_WALLS_AND_RISKS.md) before proposing integration.
 
+Post-publication editorial changes are recorded in [`PUBLICATION_CHANGES.md`](PUBLICATION_CHANGES.md).
+
 ## Source inventory
 
 | Identifier | Location | Type | Version/status | Authority | Accessibility | Integrity | Relevance |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `source-zip` | [Download](../downloads/SF_MULTIPIPE_STAGING_REVIEW_v0_1_0.zip) | ZIP archive | 0.1.0; sanitized pre-publication review snapshot | User-supplied source artifact | Full | SHA-256 above | Preserved publication payload |
-| `source-members` | [Package](package/00_READ_ME_FIRST.md) | Markdown, JSON, and Python | 0.1.0; non-normative and production-locked | Exact extracted source members | Full | [66 listed member checksums](package/CHECKSUMS.sha256); 77/77 hosted files matched the extraction | Browsable review and isolated tests |
+| `source-members` | [Package](package/00_READ_ME_FIRST.md) | Markdown, JSON, and Python | 0.1.0 source with documented publication overlay | Original archive plus two declared hosted-file changes | Full | [66 current hosted member checksums](package/CHECKSUMS.sha256); original ledger remains in the ZIP | Browsable review and isolated tests |
 | `hosting-readme` | This page | Markdown | Publication guide | Generated synthesis; not package canon | Full | Git history | Orientation and reproducible local walkthroughs |
 
 Public access is not a license or an authority grant. Review the package's source disposition and the repository's usage notices before reuse.
