@@ -4,7 +4,7 @@
 
 **Keep the original. Make changes on a copy. Leave evidence someone else can check.**
 
-This repository brings together practical tools, worked studies, and research references for handling digital artifacts. A source archive can prove that bytes survived. A visual comparison can show which details survived. A task log can explain what changed and why. None of those, by itself, gives someone permission to act.
+This repository brings together practical tools, worked studies, and research references for handling digital artifacts. Comparing recovered bytes with a trusted reference can show what survived. A visual comparison can show which details survived. A task log can explain what changed and why. None of those, by itself, gives someone permission to act.
 
 [![Guides and templates](https://img.shields.io/badge/resources-guides%20and%20templates-2563eb)](#choose-a-starting-point)
 [![Download checksums: SHA-256](https://img.shields.io/badge/downloads-SHA--256-475569)](#downloads-and-integrity)
@@ -49,7 +49,7 @@ Not from that alone. A match to a separately trusted digest tells you that you r
 
 **Sanitized inspection subset · 0.1.7-prealpha.** Review how project attachment, staged mining, and portability are specified under the OSG-3 contract. Start with the core definition, attachment schema, and blank template. No project or mining source is configured. The retained helpers may write local records if run; reading the package does not activate them.
 
-### Callable registry: [exact extraction](callable-registry/extraction/README.md) and [local integration](callable-registry/integration/README.md)
+### Callable registry: [start here](callable-registry/README.md)
 
 **Two guides using the same registered source, with different checks.** The Python extraction route reconstructs all **1,138 lines** and verifies the bytes without executing JavaScript. The Node integration example uses the unchanged ES module to create, clone, and rebuild a callable. Follow the execution counts to see which local state changes. That example does not prove arbitrary descriptors safe or all forms of shared state preserved.
 
