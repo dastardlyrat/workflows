@@ -10,6 +10,8 @@ Preserve an image, map visible details in pixel coordinates, and verify that the
 | [Kondar fidelity verifier](kondar-fidelity-verifier/README.md) | Ten same-view geometry checks with an exact-copy control and three deliberate failures. | [Verifier ZIP](kondar-fidelity-verifier/kondar-fidelity-verifier.zip) · [Evidence sheet](kondar-fidelity-verifier/kondar-fidelity-evidence.png) |
 | [Same-view fidelity workflow](same-view-fidelity-workflow/README.md) | A configurable comparison tool with source pinning, geometry probes, and a synthetic validation example. | [Workflow ZIP](same-view-fidelity-workflow/same-view-fidelity-workflow.zip) · [Example evidence](same-view-fidelity-workflow/evidence-sheet.png) |
 
+For the broader process that connects source registration, visual examination, preservation, and controlled reconstruction, see the [Visual Analysis Workflow research preview](https://github.com/dastardlyrat/visual-analysis-workflow). The examples above remain independent starting points.
+
 ## Decide what you need to verify
 
 - **Exact restoration:** pin an authorized original and compare the restored file's encoded bytes.
